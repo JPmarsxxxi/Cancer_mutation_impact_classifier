@@ -9191,5 +9191,3257 @@
   "end": 7676154,
   "seq_region_name": "17",
   "strand": 1
+ },
+ "7:551991822:T:G": {
+  "input": "7 551991822 551991822 N/G 1",
+  "start": 551991822,
+  "most_severe_consequence": "intergenic_variant",
+  "seq_region_name": "7",
+  "strand": 1,
+  "id": "7_551991822_N/G",
+  "intergenic_consequences": [
+   {
+    "variant_allele": "G",
+    "impact": "MODIFIER",
+    "consequence_terms": [
+     "intergenic_variant"
+    ]
+   }
+  ],
+  "allele_string": "N/G",
+  "end": 551991822,
+  "assembly_name": "GRCh38"
+ },
+ "13:32340301:A:G": {
+  "seq_region_name": "13",
+  "start": 32340301,
+  "allele_string": "T/G",
+  "strand": 1,
+  "colocated_variants": [
+   {
+    "allele_string": "HGMD_MUTATION",
+    "id": "CD126349",
+    "end": 32340301,
+    "start": 32340301,
+    "phenotype_or_disease": 1,
+    "seq_region_name": "13",
+    "strand": 1
+   },
+   {
+    "allele_string": "HGMD_MUTATION",
+    "id": "CD961857",
+    "end": 32340301,
+    "start": 32340301,
+    "phenotype_or_disease": 1,
+    "strand": 1,
+    "seq_region_name": "13"
+   },
+   {
+    "phenotype_or_disease": 1,
+    "start": 32340301,
+    "seq_region_name": "13",
+    "strand": 1,
+    "end": 32340301,
+    "id": "CD994374",
+    "allele_string": "HGMD_MUTATION"
+   },
+   {
+    "start": 32340301,
+    "phenotype_or_disease": 1,
+    "seq_region_name": "13",
+    "strand": 1,
+    "var_synonyms": {
+     "COSMIC": [
+      "COSM26515"
+     ]
+    },
+    "somatic": 1,
+    "allele_string": "COSMIC_MUTATION",
+    "id": "COSV66447676",
+    "end": 32340301
+   },
+   {
+    "strand": 1,
+    "seq_region_name": "13",
+    "clin_sig_allele": "C:likely_benign",
+    "start": 32340301,
+    "phenotype_or_disease": 1,
+    "allele_string": "T/C/G",
+    "end": 32340301,
+    "id": "rs2137522551",
+    "clin_sig_ref_allele": "T",
+    "var_synonyms": {
+     "ClinVar": [
+      "RCV001430842",
+      "VCV001106205"
+     ]
+    },
+    "clin_sig": [
+     "likely_benign"
+    ]
+   }
+  ],
+  "assembly_name": "GRCh38",
+  "end": 32340301,
+  "id": "13_32340301_T/G",
+  "transcript_consequences": [
+   {
+    "gene_id": "ENSG00000139618",
+    "gene_symbol_source": "HGNC",
+    "amino_acids": "S/R",
+    "polyphen_prediction": "possibly_damaging",
+    "gene_symbol": "BRCA2",
+    "codons": "agT/agG",
+    "canonical": 1,
+    "polyphen_score": 0.887,
+    "protein_start": 1982,
+    "impact": "MODERATE",
+    "biotype": "protein_coding",
+    "sift_prediction": "deleterious",
+    "cdna_end": 6145,
+    "protein_end": 1982,
+    "domains": [
+     {
+      "db": "Pfam",
+      "name": "PF00634"
+     },
+     {
+      "db": "PIRSF",
+      "name": "PIRSF002397"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50138"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR11289"
+     }
+    ],
+    "hgnc_id": "HGNC:1101",
+    "sift_score": 0,
+    "cds_end": 5946,
+    "cdna_start": 6145,
+    "variant_allele": "G",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "transcript_id": "ENST00000380152",
+    "cds_start": 5946,
+    "strand": 1
+   },
+   {
+    "hgnc_id": "HGNC:1101",
+    "sift_score": 0,
+    "cds_end": 5946,
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "transcript_id": "ENST00000470094",
+    "cds_start": 5946,
+    "strand": 1,
+    "variant_allele": "G",
+    "cdna_start": 6145,
+    "amino_acids": "S/R",
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000139618",
+    "cdna_end": 6145,
+    "protein_end": 1982,
+    "biotype": "nonsense_mediated_decay",
+    "sift_prediction": "deleterious",
+    "codons": "agT/agG",
+    "gene_symbol": "BRCA2",
+    "polyphen_prediction": "probably_damaging",
+    "polyphen_score": 0.919,
+    "impact": "MODERATE",
+    "protein_start": 1982
+   },
+   {
+    "variant_allele": "G",
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "cds_start": 5946,
+    "transcript_id": "ENST00000528762",
+    "strand": 1,
+    "cdna_start": 6145,
+    "hgnc_id": "HGNC:1101",
+    "sift_score": 0,
+    "cds_end": 5946,
+    "protein_end": 1982,
+    "cdna_end": 6145,
+    "gene_symbol": "BRCA2",
+    "polyphen_prediction": "possibly_damaging",
+    "codons": "agT/agG",
+    "polyphen_score": 0.882,
+    "impact": "MODERATE",
+    "protein_start": 1982,
+    "biotype": "nonsense_mediated_decay",
+    "sift_prediction": "deleterious",
+    "amino_acids": "S/R",
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000139618"
+   },
+   {
+    "sift_score": 0,
+    "hgnc_id": "HGNC:1101",
+    "cds_end": 5577,
+    "variant_allele": "G",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "transcript_id": "ENST00000530893",
+    "strand": 1,
+    "cds_start": 5577,
+    "cdna_start": 6144,
+    "amino_acids": "S/R",
+    "gene_id": "ENSG00000139618",
+    "gene_symbol_source": "HGNC",
+    "cdna_end": 6144,
+    "protein_end": 1859,
+    "domains": [
+     {
+      "db": "Pfam",
+      "name": "PF00634"
+     },
+     {
+      "name": "PIRSF002397",
+      "db": "PIRSF"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50138"
+     },
+     {
+      "name": "PTHR11289",
+      "db": "PANTHER"
+     }
+    ],
+    "gene_symbol": "BRCA2",
+    "polyphen_prediction": "probably_damaging",
+    "codons": "agT/agG",
+    "protein_start": 1859,
+    "polyphen_score": 0.951,
+    "impact": "MODERATE",
+    "biotype": "protein_coding",
+    "sift_prediction": "deleterious"
+   },
+   {
+    "cdna_end": 6045,
+    "protein_end": 1982,
+    "domains": [
+     {
+      "name": "PF00634",
+      "db": "Pfam"
+     },
+     {
+      "name": "PIRSF002397",
+      "db": "PIRSF"
+     },
+     {
+      "name": "PS50138",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "PTHR11289",
+      "db": "PANTHER"
+     }
+    ],
+    "gene_symbol": "BRCA2",
+    "polyphen_prediction": "possibly_damaging",
+    "codons": "agT/agG",
+    "protein_start": 1982,
+    "polyphen_score": 0.887,
+    "impact": "MODERATE",
+    "biotype": "protein_coding",
+    "sift_prediction": "deleterious",
+    "amino_acids": "S/R",
+    "gene_id": "ENSG00000139618",
+    "gene_symbol_source": "HGNC",
+    "variant_allele": "G",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "transcript_id": "ENST00000544455",
+    "cds_start": 5946,
+    "strand": 1,
+    "cdna_start": 6045,
+    "sift_score": 0,
+    "hgnc_id": "HGNC:1101",
+    "cds_end": 5946
+   },
+   {
+    "cdna_start": 5946,
+    "variant_allele": "G",
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "transcript_id": "ENST00000614259",
+    "strand": 1,
+    "cds_start": 5946,
+    "hgnc_id": "HGNC:1101",
+    "sift_score": 0,
+    "cds_end": 5946,
+    "gene_symbol": "BRCA2",
+    "codons": "agT/agG",
+    "polyphen_prediction": "possibly_damaging",
+    "impact": "MODERATE",
+    "polyphen_score": 0.826,
+    "protein_start": 1982,
+    "biotype": "nonsense_mediated_decay",
+    "sift_prediction": "deleterious",
+    "protein_end": 1982,
+    "cdna_end": 5946,
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000139618",
+    "amino_acids": "S/R"
+   },
+   {
+    "gene_id": "ENSG00000139618",
+    "gene_symbol_source": "HGNC",
+    "amino_acids": "S/R",
+    "sift_prediction": "deleterious",
+    "biotype": "nonsense_mediated_decay",
+    "polyphen_score": 0.882,
+    "protein_start": 1982,
+    "impact": "MODERATE",
+    "polyphen_prediction": "possibly_damaging",
+    "gene_symbol": "BRCA2",
+    "codons": "agT/agG",
+    "cdna_end": 6145,
+    "protein_end": 1982,
+    "cds_end": 5946,
+    "hgnc_id": "HGNC:1101",
+    "sift_score": 0,
+    "cdna_start": 6145,
+    "strand": 1,
+    "transcript_id": "ENST00000665585",
+    "cds_start": 5946,
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "variant_allele": "G"
+   },
+   {
+    "sift_score": 0,
+    "hgnc_id": "HGNC:1101",
+    "cds_end": 5946,
+    "variant_allele": "G",
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "cds_start": 5946,
+    "transcript_id": "ENST00000666593",
+    "strand": 1,
+    "cdna_start": 6145,
+    "amino_acids": "S/R",
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000139618",
+    "cdna_end": 6145,
+    "protein_end": 1982,
+    "polyphen_prediction": "possibly_damaging",
+    "gene_symbol": "BRCA2",
+    "codons": "agT/agG",
+    "polyphen_score": 0.822,
+    "protein_start": 1982,
+    "impact": "MODERATE",
+    "biotype": "nonsense_mediated_decay",
+    "sift_prediction": "deleterious"
+   },
+   {
+    "amino_acids": "S/R",
+    "gene_id": "ENSG00000139618",
+    "gene_symbol_source": "HGNC",
+    "domains": [
+     {
+      "db": "Pfam",
+      "name": "PF00634"
+     },
+     {
+      "db": "PIRSF",
+      "name": "PIRSF002397"
+     },
+     {
+      "name": "PS50138",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "PTHR11289",
+      "db": "PANTHER"
+     }
+    ],
+    "protein_end": 1982,
+    "cdna_end": 6071,
+    "biotype": "protein_coding",
+    "sift_prediction": "deleterious",
+    "polyphen_prediction": "possibly_damaging",
+    "gene_symbol": "BRCA2",
+    "codons": "agT/agG",
+    "impact": "MODERATE",
+    "polyphen_score": 0.887,
+    "protein_start": 1982,
+    "hgnc_id": "HGNC:1101",
+    "sift_score": 0,
+    "cds_end": 5946,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "transcript_id": "ENST00000680887",
+    "cds_start": 5946,
+    "strand": 1,
+    "variant_allele": "G",
+    "cdna_start": 6071
+   },
+   {
+    "sift_prediction": "deleterious",
+    "biotype": "protein_coding",
+    "polyphen_score": 0.951,
+    "impact": "MODERATE",
+    "protein_start": 1982,
+    "gene_symbol": "BRCA2",
+    "polyphen_prediction": "probably_damaging",
+    "codons": "agT/agG",
+    "domains": [
+     {
+      "name": "PF00634",
+      "db": "Pfam"
+     },
+     {
+      "name": "PIRSF002397",
+      "db": "PIRSF"
+     },
+     {
+      "name": "PS50138",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "PTHR11289",
+      "db": "PANTHER"
+     }
+    ],
+    "cdna_end": 6157,
+    "protein_end": 1982,
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000139618",
+    "amino_acids": "S/R",
+    "cdna_start": 6157,
+    "transcript_id": "ENST00000700202",
+    "strand": 1,
+    "cds_start": 5946,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "G",
+    "cds_end": 5946,
+    "sift_score": 0,
+    "hgnc_id": "HGNC:1101"
+   },
+   {
+    "cdna_start": 6153,
+    "biotype": "nonsense_mediated_decay",
+    "impact": "MODIFIER",
+    "gene_symbol": "BRCA2",
+    "transcript_id": "ENST00000713677",
+    "strand": 1,
+    "consequence_terms": [
+     "3_prime_UTR_variant",
+     "NMD_transcript_variant"
+    ],
+    "variant_allele": "G",
+    "cdna_end": 6153,
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000139618",
+    "hgnc_id": "HGNC:1101"
+   },
+   {
+    "amino_acids": "S/R",
+    "gene_id": "ENSG00000139618",
+    "gene_symbol_source": "HGNC",
+    "domains": [
+     {
+      "db": "Pfam",
+      "name": "PF00634"
+     },
+     {
+      "name": "PIRSF002397",
+      "db": "PIRSF"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50138"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR11289"
+     }
+    ],
+    "protein_end": 1982,
+    "cdna_end": 6157,
+    "sift_prediction": "deleterious",
+    "biotype": "protein_coding",
+    "protein_start": 1982,
+    "impact": "MODERATE",
+    "codons": "agT/agG",
+    "gene_symbol": "BRCA2",
+    "cds_end": 5946,
+    "hgnc_id": "HGNC:1101",
+    "sift_score": 0,
+    "transcript_id": "ENST00000713678",
+    "strand": 1,
+    "cds_start": 5946,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "G",
+    "cdna_start": 6157
+   },
+   {
+    "protein_end": 1982,
+    "cdna_end": 6145,
+    "gene_symbol": "BRCA2",
+    "codons": "agT/agG",
+    "protein_start": 1982,
+    "impact": "MODERATE",
+    "biotype": "nonsense_mediated_decay",
+    "sift_prediction": "deleterious",
+    "amino_acids": "S/R",
+    "gene_id": "ENSG00000139618",
+    "gene_symbol_source": "HGNC",
+    "variant_allele": "G",
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "transcript_id": "ENST00000713679",
+    "strand": 1,
+    "cds_start": 5946,
+    "cdna_start": 6145,
+    "hgnc_id": "HGNC:1101",
+    "sift_score": 0,
+    "cds_end": 5946
+   },
+   {
+    "impact": "MODERATE",
+    "protein_start": 1982,
+    "gene_symbol": "BRCA2",
+    "codons": "agT/agG",
+    "sift_prediction": "deleterious",
+    "biotype": "protein_coding",
+    "protein_end": 1982,
+    "cdna_end": 6157,
+    "domains": [
+     {
+      "name": "PF00634",
+      "db": "Pfam"
+     },
+     {
+      "name": "PIRSF002397",
+      "db": "PIRSF"
+     },
+     {
+      "name": "PS50138",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR11289"
+     }
+    ],
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000139618",
+    "amino_acids": "S/R",
+    "cdna_start": 6157,
+    "variant_allele": "G",
+    "transcript_id": "ENST00000713680",
+    "cds_start": 5946,
+    "strand": 1,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cds_end": 5946,
+    "hgnc_id": "HGNC:1101",
+    "sift_score": 0
+   }
+  ],
+  "input": "13 32340301 32340301 T/G 1",
+  "most_severe_consequence": "missense_variant"
+ },
+ "3:179218303:G:A": {
+  "allele_string": "G/A",
+  "seq_region_name": "3",
+  "start": 179218303,
+  "strand": 1,
+  "colocated_variants": [
+   {
+    "start": 179218303,
+    "phenotype_or_disease": 1,
+    "seq_region_name": "3",
+    "strand": 1,
+    "clinvar_somatic_classification": "Neoplasm(oncogenicity:Likely oncogenic);Neoplasm(oncogenicity:Oncogenic)",
+    "allele_string": "HGMD_MUTATION",
+    "id": "CM126692",
+    "end": 179218303
+   },
+   {
+    "strand": 1,
+    "seq_region_name": "3",
+    "phenotype_or_disease": 1,
+    "start": 179218303,
+    "id": "COSV55873239",
+    "end": 179218303,
+    "clinvar_somatic_classification": "Neoplasm(oncogenicity:Likely oncogenic);Neoplasm(oncogenicity:Oncogenic)",
+    "allele_string": "COSMIC_MUTATION",
+    "somatic": 1,
+    "var_synonyms": {
+     "COSMIC": [
+      "COSM763"
+     ]
+    }
+   },
+   {
+    "somatic": 1,
+    "var_synonyms": {
+     "COSMIC": [
+      "COSM27133"
+     ]
+    },
+    "end": 179218303,
+    "id": "COSV55878227",
+    "allele_string": "COSMIC_MUTATION",
+    "clinvar_somatic_classification": "Neoplasm(oncogenicity:Likely oncogenic);Neoplasm(oncogenicity:Oncogenic)",
+    "phenotype_or_disease": 1,
+    "start": 179218303,
+    "seq_region_name": "3",
+    "strand": 1
+   },
+   {
+    "clin_sig_allele": "C:drug_response;A:pathogenic;A:not_provided;A:likely_pathogenic;A:pathogenic/likely_pathogenic",
+    "start": 179218303,
+    "phenotype_or_disease": 1,
+    "strand": 1,
+    "seq_region_name": "3",
+    "clin_sig_ref_allele": "G",
+    "var_synonyms": {
+     "ClinVar": [
+      "RCV005230285",
+      "RCV000626447",
+      "RCV000445019",
+      "RCV000443141",
+      "RCV000442485",
+      "RCV000442200",
+      "RCV000442112",
+      "RCV000441730",
+      "RCV000440189",
+      "RCV000436433",
+      "RCV000435795",
+      "RCV000435310",
+      "RCV000435117",
+      "RCV000434629",
+      "RCV000434277",
+      "RCV000431401",
+      "RCV000431018",
+      "RCV000430168",
+      "RCV000429497",
+      "RCV000427263",
+      "RCV000425714",
+      "RCV000424431",
+      "RCV000423978",
+      "RCV000423574",
+      "RCV000422954",
+      "RCV000421622",
+      "RCV000418767",
+      "RCV000418587",
+      "VCV000375896",
+      "RCV001374447",
+      "RCV001327963",
+      "RCV001290591",
+      "RCV001262721",
+      "RCV001092440",
+      "RCV001786329",
+      "RCV001730473",
+      "RCV001705591",
+      "RCV002508125",
+      "RCV000119356",
+      "RCV000055930",
+      "RCV000038671",
+      "RCV000014636",
+      "RCV000014633",
+      "RCV000014632",
+      "RCV000014631",
+      "VCV000013655",
+      "RCV000442569",
+      "RCV000441949",
+      "RCV000441866",
+      "RCV000440694",
+      "RCV000440053",
+      "RCV000438587",
+      "RCV000438445",
+      "RCV000438060",
+      "RCV000437876",
+      "RCV000433976",
+      "RCV000433152",
+      "RCV000432636",
+      "RCV000431416",
+      "RCV000429391",
+      "RCV000428639",
+      "RCV000427202",
+      "RCV000426520",
+      "RCV000425490",
+      "RCV000423327",
+      "RCV000422210",
+      "RCV000421958",
+      "RCV000421583",
+      "RCV000420851",
+      "RCV000418058",
+      "RCV000417835",
+      "RCV003764575",
+      "RCV004668729",
+      "RCV004527293",
+      "RCV004527294",
+      "RCV004527295",
+      "RCV004698419"
+     ],
+     "OMIM": [
+      171834
+     ]
+    },
+    "clin_sig": [
+     "not_provided",
+     "likely_pathogenic",
+     "pathogenic",
+     "drug_response"
+    ],
+    "clinvar_somatic_classification": "Neoplasm(oncogenicity:Likely oncogenic);Neoplasm(oncogenicity:Oncogenic)",
+    "allele_string": "G/A/C/T",
+    "pubmed": [
+     25741868,
+     30089490,
+     26900293,
+     20619739,
+     25157968,
+     26619011,
+     25307848,
+     22729224,
+     22729223,
+     35127508,
+     31188922,
+     15016963,
+     15254419,
+     15520168,
+     15608678,
+     15647370,
+     15805248,
+     16906227,
+     17673550,
+     18676830,
+     18725974,
+     19029981,
+     19223544,
+     19366826,
+     19513541,
+     19903786,
+     20453058,
+     21430269,
+     22162582,
+     22162589,
+     22271473,
+     23408298,
+     23888070,
+     23946963,
+     22658544,
+     21264207,
+     25599672,
+     34776939,
+     31949278,
+     33105631,
+     31749428,
+     32422573,
+     28708103,
+     37195967,
+     33795829,
+     36866106,
+     36765720,
+     34058070,
+     32934698,
+     37712948,
+     40004036,
+     37116140,
+     39611930,
+     40048017,
+     31309300,
+     26627007,
+     29533785
+    ],
+    "id": "rs104886003",
+    "end": 179218303
+   }
+  ],
+  "assembly_name": "GRCh38",
+  "id": "3_179218303_G/A",
+  "end": 179218303,
+  "most_severe_consequence": "missense_variant",
+  "transcript_consequences": [
+   {
+    "amino_acids": "E/K",
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000121879",
+    "domains": [
+     {
+      "db": "ENSP_mappings",
+      "name": "2rd0"
+     },
+     {
+      "name": "3hhm",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "3hiz",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3zim"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4jps"
+     },
+     {
+      "name": "4l1b",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4l23"
+     },
+     {
+      "name": "4l2y",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4ovu",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4ovv"
+     },
+     {
+      "name": "4tuu",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4tv3"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4waf"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4ykn"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4zop"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5dxh"
+     },
+     {
+      "name": "5dxh",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5dxt",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5fi4",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5itd",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5sw8"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5swg"
+     },
+     {
+      "name": "5swo",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5swp"
+     },
+     {
+      "name": "5swr",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5swt",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5sx8",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5sx9"
+     },
+     {
+      "name": "5sxa",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5sxb"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5sxc"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5sxd"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5sxe"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5sxf"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5sxi"
+     },
+     {
+      "name": "5sxj",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5sxk"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5ubr"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5uk8"
+     },
+     {
+      "name": "5ukj",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5ul1"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5xgh"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5xgi"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5xgj"
+     },
+     {
+      "name": "6gvf",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6gvg",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gvh"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gvi"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6nct"
+     },
+     {
+      "name": "6oac",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6pys"
+     },
+     {
+      "name": "7jiu",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7k6m",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7k6n"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7k6o"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7k71"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7mlk"
+     },
+     {
+      "name": "7myn",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7myo",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7pg5"
+     },
+     {
+      "name": "7pg6",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7r9v"
+     },
+     {
+      "name": "7r9y",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7tz7"
+     },
+     {
+      "name": "8am0",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8bfu",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8dcp",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8dcx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8dd4",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8dd8",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8exl"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8exo"
+     },
+     {
+      "name": "8exu",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8exv"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8gua"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8gub"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8gud"
+     },
+     {
+      "name": "8ilr",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8ils",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8ilv"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8ow2"
+     },
+     {
+      "name": "8sbc",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8sbj"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8tdu"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8tdu"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8tgd"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8tgd"
+     },
+     {
+      "name": "8ts7",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8ts8",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8ts9"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8tsa"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8tsb"
+     },
+     {
+      "name": "8tsc",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8tsd"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8tu6"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8twy"
+     },
+     {
+      "name": "8v8h",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8v8h",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8v8i",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8v8i"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8v8j"
+     },
+     {
+      "name": "8v8j",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8v8u"
+     },
+     {
+      "name": "8v8u",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8v8v"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8v8v"
+     },
+     {
+      "name": "8w9a",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8w9b"
+     },
+     {
+      "name": "9b4s",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9b4t",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9c15"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9cmv"
+     },
+     {
+      "name": "cd00872",
+      "db": "CDD"
+     },
+     {
+      "name": "PS51545",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "PTHR10048",
+      "db": "PANTHER"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF48371"
+     },
+     {
+      "db": "Gene3D",
+      "name": 1
+     },
+     {
+      "name": "PF00613",
+      "db": "Pfam"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00145"
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     }
+    ],
+    "protein_end": 545,
+    "cdna_end": 1956,
+    "sift_prediction": "deleterious",
+    "biotype": "protein_coding",
+    "canonical": 1,
+    "polyphen_score": 0.912,
+    "impact": "MODERATE",
+    "protein_start": 545,
+    "gene_symbol": "PIK3CA",
+    "polyphen_prediction": "probably_damaging",
+    "codons": "Gag/Aag",
+    "cds_end": 1633,
+    "sift_score": 0,
+    "hgnc_id": "HGNC:8975",
+    "transcript_id": "ENST00000263967",
+    "strand": 1,
+    "cds_start": 1633,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "A",
+    "cdna_start": 1956
+   },
+   {
+    "gene_id": "ENSG00000121879",
+    "gene_symbol_source": "HGNC",
+    "hgnc_id": "HGNC:8975",
+    "gene_symbol": "PIK3CA",
+    "impact": "MODIFIER",
+    "biotype": "retained_intron",
+    "cdna_start": 95,
+    "variant_allele": "A",
+    "cdna_end": 95,
+    "consequence_terms": [
+     "non_coding_transcript_exon_variant"
+    ],
+    "transcript_id": "ENST00000462255",
+    "strand": 1
+   },
+   {
+    "cdna_start": 2136,
+    "variant_allele": "A",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "strand": 1,
+    "transcript_id": "ENST00000643187",
+    "cds_start": 1633,
+    "hgnc_id": "HGNC:8975",
+    "sift_score": 0,
+    "cds_end": 1633,
+    "gene_symbol": "PIK3CA",
+    "polyphen_prediction": "benign",
+    "codons": "Gag/Aag",
+    "protein_start": 545,
+    "polyphen_score": 0.298,
+    "impact": "MODERATE",
+    "biotype": "protein_coding",
+    "sift_prediction": "deleterious",
+    "cdna_end": 2136,
+    "protein_end": 545,
+    "domains": [
+     {
+      "db": "CDD",
+      "name": "cd00872"
+     },
+     {
+      "name": "PTHR10048",
+      "db": "PANTHER"
+     },
+     {
+      "name": "SSF48371",
+      "db": "Superfamily"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00145"
+     },
+     {
+      "name": "PF00613",
+      "db": "Pfam"
+     },
+     {
+      "db": "Gene3D",
+      "name": 1
+     },
+     {
+      "name": "PS51545",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000121879",
+    "amino_acids": "E/K"
+   },
+   {
+    "gene_id": "ENSG00000121879",
+    "gene_symbol_source": "HGNC",
+    "hgnc_id": "HGNC:8975",
+    "impact": "MODIFIER",
+    "gene_symbol": "PIK3CA",
+    "cdna_start": 1387,
+    "biotype": "retained_intron",
+    "variant_allele": "A",
+    "cdna_end": 1387,
+    "transcript_id": "ENST00000674534",
+    "strand": 1,
+    "consequence_terms": [
+     "non_coding_transcript_exon_variant"
+    ]
+   },
+   {
+    "biotype": "nonsense_mediated_decay",
+    "sift_prediction": "deleterious_low_confidence",
+    "gene_symbol": "PIK3CA",
+    "polyphen_prediction": "probably_damaging",
+    "codons": "Gag/Aag",
+    "polyphen_score": 0.994,
+    "impact": "MODERATE",
+    "protein_start": 46,
+    "domains": [
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "cdna_end": 136,
+    "protein_end": 46,
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000121879",
+    "amino_acids": "E/K",
+    "cdna_start": 136,
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "strand": 1,
+    "transcript_id": "ENST00000674622",
+    "cds_start": 136,
+    "variant_allele": "A",
+    "flags": [
+     "cds_start_NF"
+    ],
+    "sift_score": 0,
+    "hgnc_id": "HGNC:8975",
+    "cds_end": 136
+   },
+   {
+    "variant_allele": "A",
+    "cdna_end": 4440,
+    "consequence_terms": [
+     "non_coding_transcript_exon_variant"
+    ],
+    "strand": 1,
+    "transcript_id": "ENST00000675467",
+    "gene_symbol": "PIK3CA",
+    "impact": "MODIFIER",
+    "biotype": "retained_intron",
+    "cdna_start": 4440,
+    "hgnc_id": "HGNC:8975",
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000121879"
+   },
+   {
+    "hgnc_id": "HGNC:8975",
+    "gene_id": "ENSG00000121879",
+    "gene_symbol_source": "HGNC",
+    "variant_allele": "A",
+    "cdna_end": 1854,
+    "transcript_id": "ENST00000675786",
+    "strand": 1,
+    "consequence_terms": [
+     "3_prime_UTR_variant",
+     "NMD_transcript_variant"
+    ],
+    "impact": "MODIFIER",
+    "gene_symbol": "PIK3CA",
+    "cdna_start": 1854,
+    "biotype": "nonsense_mediated_decay"
+   },
+   {
+    "variant_allele": "A",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "transcript_id": "ENST00000876545",
+    "cds_start": 1633,
+    "strand": 1,
+    "cdna_start": 2269,
+    "sift_score": 0,
+    "hgnc_id": "HGNC:8975",
+    "cds_end": 1633,
+    "protein_end": 545,
+    "cdna_end": 2269,
+    "domains": [
+     {
+      "name": "PTHR10048",
+      "db": "PANTHER"
+     },
+     {
+      "name": "SSF48371",
+      "db": "Superfamily"
+     },
+     {
+      "db": "Gene3D",
+      "name": 1
+     },
+     {
+      "db": "Pfam",
+      "name": "PF00613"
+     },
+     {
+      "db": "CDD",
+      "name": "cd00872"
+     },
+     {
+      "name": "PS51545",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "SM00145",
+      "db": "SMART"
+     }
+    ],
+    "gene_symbol": "PIK3CA",
+    "polyphen_prediction": "probably_damaging",
+    "codons": "Gag/Aag",
+    "protein_start": 545,
+    "polyphen_score": 0.912,
+    "impact": "MODERATE",
+    "biotype": "protein_coding",
+    "sift_prediction": "deleterious",
+    "amino_acids": "E/K",
+    "gene_id": "ENSG00000121879",
+    "gene_symbol_source": "HGNC"
+   },
+   {
+    "sift_score": 0,
+    "hgnc_id": "HGNC:8975",
+    "cds_end": 1633,
+    "cdna_start": 2207,
+    "variant_allele": "A",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cds_start": 1633,
+    "transcript_id": "ENST00000913499",
+    "strand": 1,
+    "gene_id": "ENSG00000121879",
+    "gene_symbol_source": "HGNC",
+    "amino_acids": "E/K",
+    "gene_symbol": "PIK3CA",
+    "polyphen_prediction": "probably_damaging",
+    "codons": "Gag/Aag",
+    "polyphen_score": 0.912,
+    "protein_start": 545,
+    "impact": "MODERATE",
+    "biotype": "protein_coding",
+    "sift_prediction": "deleterious",
+    "cdna_end": 2207,
+    "protein_end": 545,
+    "domains": [
+     {
+      "db": "Gene3D",
+      "name": 1
+     },
+     {
+      "name": "PF00613",
+      "db": "Pfam"
+     },
+     {
+      "name": "SSF48371",
+      "db": "Superfamily"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00145"
+     },
+     {
+      "name": "PTHR10048",
+      "db": "PANTHER"
+     },
+     {
+      "name": "cd00872",
+      "db": "CDD"
+     },
+     {
+      "name": "PS51545",
+      "db": "PROSITE_profiles"
+     }
+    ]
+   },
+   {
+    "amino_acids": "E/K",
+    "gene_id": "ENSG00000121879",
+    "gene_symbol_source": "HGNC",
+    "protein_end": 545,
+    "cdna_end": 3224,
+    "domains": [
+     {
+      "db": "Gene3D",
+      "name": 1
+     },
+     {
+      "name": "PF00613",
+      "db": "Pfam"
+     },
+     {
+      "name": "SSF48371",
+      "db": "Superfamily"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00145"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR10048"
+     },
+     {
+      "db": "CDD",
+      "name": "cd00872"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51545"
+     }
+    ],
+    "polyphen_prediction": "probably_damaging",
+    "gene_symbol": "PIK3CA",
+    "codons": "Gag/Aag",
+    "polyphen_score": 0.912,
+    "impact": "MODERATE",
+    "protein_start": 545,
+    "biotype": "protein_coding",
+    "sift_prediction": "deleterious",
+    "hgnc_id": "HGNC:8975",
+    "sift_score": 0,
+    "cds_end": 1633,
+    "variant_allele": "A",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "transcript_id": "ENST00000913500",
+    "cds_start": 1633,
+    "strand": 1,
+    "cdna_start": 3224
+   },
+   {
+    "cds_end": 1633,
+    "hgnc_id": "HGNC:8975",
+    "sift_score": 0,
+    "cdna_start": 2223,
+    "transcript_id": "ENST00000955189",
+    "cds_start": 1633,
+    "strand": 1,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "A",
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000121879",
+    "amino_acids": "E/K",
+    "sift_prediction": "deleterious",
+    "biotype": "protein_coding",
+    "polyphen_score": 0.912,
+    "protein_start": 545,
+    "impact": "MODERATE",
+    "polyphen_prediction": "probably_damaging",
+    "gene_symbol": "PIK3CA",
+    "codons": "Gag/Aag",
+    "domains": [
+     {
+      "name": 1,
+      "db": "Gene3D"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF00613"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51545"
+     },
+     {
+      "name": "PTHR10048",
+      "db": "PANTHER"
+     },
+     {
+      "name": "SM00145",
+      "db": "SMART"
+     },
+     {
+      "name": "SSF48371",
+      "db": "Superfamily"
+     },
+     {
+      "db": "CDD",
+      "name": "cd00872"
+     }
+    ],
+    "cdna_end": 2223,
+    "protein_end": 545
+   },
+   {
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000121879",
+    "amino_acids": "E/K",
+    "protein_start": 555,
+    "impact": "MODERATE",
+    "gene_symbol": "PIK3CA",
+    "codons": "Gag/Aag",
+    "sift_prediction": "deleterious",
+    "biotype": "protein_coding",
+    "cdna_end": 2166,
+    "protein_end": 555,
+    "domains": [
+     {
+      "db": "Superfamily",
+      "name": "SSF48371"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR10048"
+     },
+     {
+      "db": "Gene3D",
+      "name": 1
+     },
+     {
+      "name": "PF00613",
+      "db": "Pfam"
+     },
+     {
+      "name": "cd00872",
+      "db": "CDD"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51545"
+     },
+     {
+      "name": "SM00145",
+      "db": "SMART"
+     }
+    ],
+    "cds_end": 1663,
+    "sift_score": 0,
+    "hgnc_id": "HGNC:8975",
+    "cdna_start": 2166,
+    "variant_allele": "A",
+    "transcript_id": "ENST00000955190",
+    "cds_start": 1663,
+    "strand": 1,
+    "consequence_terms": [
+     "missense_variant"
+    ]
+   },
+   {
+    "variant_allele": "A",
+    "cdna_end": 1866,
+    "transcript_id": "ENST00000986336",
+    "strand": 1,
+    "consequence_terms": [
+     "3_prime_UTR_variant",
+     "NMD_transcript_variant"
+    ],
+    "impact": "MODIFIER",
+    "gene_symbol": "PIK3CA",
+    "cdna_start": 1866,
+    "biotype": "nonsense_mediated_decay",
+    "hgnc_id": "HGNC:8975",
+    "gene_id": "ENSG00000121879",
+    "gene_symbol_source": "HGNC"
+   },
+   {
+    "hgnc_id": "HGNC:8975",
+    "sift_score": 0,
+    "cds_end": 1633,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "transcript_id": "ENST00001142131",
+    "cds_start": 1633,
+    "strand": 1,
+    "variant_allele": "A",
+    "cdna_start": 2136,
+    "amino_acids": "E/K",
+    "gene_id": "ENSG00000121879",
+    "gene_symbol_source": "HGNC",
+    "domains": [
+     {
+      "name": 1,
+      "db": "Gene3D"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF00613"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51545"
+     },
+     {
+      "name": "PTHR10048",
+      "db": "PANTHER"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00145"
+     },
+     {
+      "name": "SSF48371",
+      "db": "Superfamily"
+     },
+     {
+      "name": "cd00872",
+      "db": "CDD"
+     }
+    ],
+    "protein_end": 545,
+    "cdna_end": 2136,
+    "biotype": "protein_coding",
+    "sift_prediction": "deleterious",
+    "polyphen_prediction": "probably_damaging",
+    "gene_symbol": "PIK3CA",
+    "codons": "Gag/Aag",
+    "protein_start": 545,
+    "polyphen_score": 0.912,
+    "impact": "MODERATE"
+   }
+  ],
+  "input": "3 179218303 179218303 G/A 1"
+ },
+ "6:26092913:G:A": {
+  "end": 26092913,
+  "allele_string": "G/A",
+  "start": 26092913,
+  "input": "6 26092913 26092913 G/A 1",
+  "seq_region_name": "6",
+  "transcript_consequences": [
+   {
+    "impact": "MODERATE",
+    "gene_symbol_source": "HGNC",
+    "sift_score": 0,
+    "sift_prediction": "deleterious",
+    "codons": "tGc/tAc",
+    "domains": [
+     {
+      "db": "Gene3D",
+      "name": 2
+     },
+     {
+      "name": "PF07654",
+      "db": "Pfam"
+     },
+     {
+      "name": "SSF48726",
+      "db": "Superfamily"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR16675"
+     },
+     {
+      "db": "CDD",
+      "name": "cd21021"
+     },
+     {
+      "name": "PS00290",
+      "db": "PROSITE_patterns"
+     },
+     {
+      "name": "NON_CYTOPLASMIC_DOMAIN",
+      "db": "Phobius"
+     },
+     {
+      "name": "SM00407",
+      "db": "SMART"
+     },
+     {
+      "name": "PS50835",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "biotype": "protein_coding",
+    "gene_id": "ENSG00000010704",
+    "cdna_end": 1005,
+    "hgnc_id": "HGNC:4886",
+    "polyphen_prediction": "benign",
+    "gene_symbol": "HFE",
+    "cdna_start": 1005,
+    "protein_end": 282,
+    "strand": 1,
+    "transcript_id": "ENST00000309234",
+    "amino_acids": "C/Y",
+    "cds_end": 845,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "protein_start": 282,
+    "variant_allele": "A",
+    "cds_start": 845,
+    "polyphen_score": 0.397
+   },
+   {
+    "gene_id": "ENSG00000010704",
+    "domains": [
+     {
+      "name": "PTHR16675",
+      "db": "PANTHER"
+     },
+     {
+      "name": "SSF48726",
+      "db": "Superfamily"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF07654"
+     },
+     {
+      "db": "Gene3D",
+      "name": 2
+     },
+     {
+      "name": "cd21021",
+      "db": "CDD"
+     },
+     {
+      "db": "PROSITE_patterns",
+      "name": "PS00290"
+     },
+     {
+      "db": "Phobius",
+      "name": "NON_CYTOPLASMIC_DOMAIN"
+     },
+     {
+      "name": "SM00407",
+      "db": "SMART"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50835"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "biotype": "protein_coding",
+    "gene_symbol_source": "HGNC",
+    "codons": "tGc/tAc",
+    "sift_score": 0,
+    "sift_prediction": "deleterious",
+    "impact": "MODERATE",
+    "cds_start": 569,
+    "variant_allele": "A",
+    "polyphen_score": 0.999,
+    "cds_end": 569,
+    "amino_acids": "C/Y",
+    "protein_start": 190,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "protein_end": 190,
+    "gene_symbol": "HFE",
+    "cdna_start": 729,
+    "transcript_id": "ENST00000317896",
+    "strand": 1,
+    "cdna_end": 729,
+    "polyphen_prediction": "probably_damaging",
+    "hgnc_id": "HGNC:4886"
+   },
+   {
+    "cds_start": 527,
+    "variant_allele": "A",
+    "polyphen_score": 0.999,
+    "cds_end": 527,
+    "amino_acids": "C/Y",
+    "protein_start": 176,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cdna_start": 687,
+    "gene_symbol": "HFE",
+    "protein_end": 176,
+    "transcript_id": "ENST00000336625",
+    "strand": 1,
+    "cdna_end": 687,
+    "hgnc_id": "HGNC:4886",
+    "polyphen_prediction": "probably_damaging",
+    "gene_id": "ENSG00000010704",
+    "domains": [
+     {
+      "db": "Phobius",
+      "name": "NON_CYTOPLASMIC_DOMAIN"
+     },
+     {
+      "db": "PROSITE_patterns",
+      "name": "PS00290"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF07654"
+     },
+     {
+      "db": "Gene3D",
+      "name": 2
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF48726"
+     },
+     {
+      "name": "SM00407",
+      "db": "SMART"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50835"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR16675"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "biotype": "protein_coding",
+    "gene_symbol_source": "HGNC",
+    "codons": "tGc/tAc",
+    "sift_prediction": "deleterious",
+    "sift_score": 0,
+    "impact": "MODERATE"
+   },
+   {
+    "cdna_start": 741,
+    "gene_symbol": "HFE",
+    "protein_end": 194,
+    "transcript_id": "ENST00000349999",
+    "strand": 1,
+    "cdna_end": 741,
+    "polyphen_prediction": "possibly_damaging",
+    "hgnc_id": "HGNC:4886",
+    "cds_start": 581,
+    "variant_allele": "A",
+    "polyphen_score": 0.71,
+    "cds_end": 581,
+    "amino_acids": "C/Y",
+    "protein_start": 194,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "gene_symbol_source": "HGNC",
+    "codons": "tGc/tAc",
+    "sift_score": 0,
+    "sift_prediction": "deleterious",
+    "impact": "MODERATE",
+    "gene_id": "ENSG00000010704",
+    "domains": [
+     {
+      "name": "cd21021",
+      "db": "CDD"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF48726"
+     },
+     {
+      "name": "PTHR16675",
+      "db": "PANTHER"
+     },
+     {
+      "db": "Phobius",
+      "name": "NON_CYTOPLASMIC_DOMAIN"
+     },
+     {
+      "db": "Gene3D",
+      "name": 2
+     },
+     {
+      "name": "PF07654",
+      "db": "Pfam"
+     },
+     {
+      "db": "PROSITE_patterns",
+      "name": "PS00290"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00407"
+     },
+     {
+      "name": "PS50835",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "biotype": "protein_coding"
+   },
+   {
+    "gene_id": "ENSG00000010704",
+    "variant_allele": "A",
+    "biotype": "protein_coding",
+    "consequence_terms": [
+     "intron_variant"
+    ],
+    "strand": 1,
+    "transcript_id": "ENST00000352392",
+    "gene_symbol_source": "HGNC",
+    "gene_symbol": "HFE",
+    "impact": "MODIFIER",
+    "hgnc_id": "HGNC:4886"
+   },
+   {
+    "cds_end": 305,
+    "amino_acids": "C/Y",
+    "protein_start": 102,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cds_start": 305,
+    "variant_allele": "A",
+    "polyphen_score": 0.999,
+    "cdna_end": 465,
+    "polyphen_prediction": "probably_damaging",
+    "hgnc_id": "HGNC:4886",
+    "gene_symbol": "HFE",
+    "protein_end": 102,
+    "cdna_start": 465,
+    "strand": 1,
+    "transcript_id": "ENST00000353147",
+    "domains": [
+     {
+      "name": "PTHR16675",
+      "db": "PANTHER"
+     },
+     {
+      "name": "SSF48726",
+      "db": "Superfamily"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50835"
+     },
+     {
+      "db": "PROSITE_patterns",
+      "name": "PS00290"
+     },
+     {
+      "name": 2,
+      "db": "Gene3D"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF07654"
+     },
+     {
+      "name": "SM00407",
+      "db": "SMART"
+     },
+     {
+      "name": "NON_CYTOPLASMIC_DOMAIN",
+      "db": "Phobius"
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     }
+    ],
+    "biotype": "protein_coding",
+    "gene_id": "ENSG00000010704",
+    "impact": "MODERATE",
+    "gene_symbol_source": "HGNC",
+    "codons": "tGc/tAc",
+    "sift_score": 0,
+    "sift_prediction": "deleterious"
+   },
+   {
+    "gene_id": "ENSG00000010704",
+    "biotype": "protein_coding",
+    "domains": [
+     {
+      "db": "ENSP_mappings",
+      "name": "1a6z"
+     },
+     {
+      "name": "1a6z",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "1de4",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "1de4"
+     },
+     {
+      "name": "1de4",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": 2,
+      "db": "Gene3D"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     },
+     {
+      "db": "Phobius",
+      "name": "NON_CYTOPLASMIC_DOMAIN"
+     },
+     {
+      "name": "PF07654",
+      "db": "Pfam"
+     },
+     {
+      "name": "PS00290",
+      "db": "PROSITE_patterns"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50835"
+     },
+     {
+      "name": "PTHR16675",
+      "db": "PANTHER"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00407"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF48726"
+     },
+     {
+      "db": "CDD",
+      "name": "cd21021"
+     }
+    ],
+    "codons": "tGc/tAc",
+    "sift_score": 0,
+    "sift_prediction": "deleterious",
+    "gene_symbol_source": "HGNC",
+    "canonical": 1,
+    "impact": "MODERATE",
+    "polyphen_score": 0.509,
+    "cds_start": 845,
+    "variant_allele": "A",
+    "protein_start": 282,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cds_end": 845,
+    "amino_acids": "C/Y",
+    "transcript_id": "ENST00000357618",
+    "strand": 1,
+    "protein_end": 282,
+    "gene_symbol": "HFE",
+    "cdna_start": 857,
+    "polyphen_prediction": "possibly_damaging",
+    "hgnc_id": "HGNC:4886",
+    "cdna_end": 857
+   },
+   {
+    "transcript_id": "ENST00000397022",
+    "strand": 1,
+    "gene_symbol": "HFE",
+    "cdna_start": 936,
+    "protein_end": 259,
+    "hgnc_id": "HGNC:4886",
+    "polyphen_prediction": "possibly_damaging",
+    "cdna_end": 936,
+    "polyphen_score": 0.852,
+    "variant_allele": "A",
+    "cds_start": 776,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "protein_start": 259,
+    "amino_acids": "C/Y",
+    "cds_end": 776,
+    "sift_prediction": "deleterious",
+    "sift_score": 0,
+    "codons": "tGc/tAc",
+    "gene_symbol_source": "HGNC",
+    "impact": "MODERATE",
+    "gene_id": "ENSG00000010704",
+    "biotype": "protein_coding",
+    "domains": [
+     {
+      "db": "Gene3D",
+      "name": 2
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "NON_CYTOPLASMIC_DOMAIN",
+      "db": "Phobius"
+     },
+     {
+      "name": "PF07654",
+      "db": "Pfam"
+     },
+     {
+      "name": "PS00290",
+      "db": "PROSITE_patterns"
+     },
+     {
+      "name": "PS50835",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR16675"
+     },
+     {
+      "name": "SM00407",
+      "db": "SMART"
+     },
+     {
+      "name": "SSF48726",
+      "db": "Superfamily"
+     },
+     {
+      "db": "CDD",
+      "name": "cd21021"
+     }
+    ]
+   },
+   {
+    "gene_symbol_source": "HGNC",
+    "codons": "tGc/tAc",
+    "sift_prediction": "deleterious",
+    "sift_score": 0,
+    "impact": "MODERATE",
+    "gene_id": "ENSG00000010704",
+    "domains": [
+     {
+      "db": "PANTHER",
+      "name": "PTHR16675"
+     },
+     {
+      "name": "PS50835",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "NON_CYTOPLASMIC_DOMAIN",
+      "db": "Phobius"
+     },
+     {
+      "name": "PS00290",
+      "db": "PROSITE_patterns"
+     },
+     {
+      "db": "Gene3D",
+      "name": 2
+     },
+     {
+      "db": "Pfam",
+      "name": "PF07654"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF48726"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00407"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "biotype": "protein_coding",
+    "gene_symbol": "HFE",
+    "protein_end": 268,
+    "cdna_start": 963,
+    "transcript_id": "ENST00000461397",
+    "strand": 1,
+    "cdna_end": 963,
+    "polyphen_prediction": "benign",
+    "hgnc_id": "HGNC:4886",
+    "cds_start": 803,
+    "variant_allele": "A",
+    "polyphen_score": 0.397,
+    "cds_end": 803,
+    "amino_acids": "C/Y",
+    "protein_start": 268,
+    "consequence_terms": [
+     "missense_variant"
+    ]
+   },
+   {
+    "impact": "MODERATE",
+    "gene_symbol_source": "HGNC",
+    "sift_score": 0,
+    "sift_prediction": "deleterious",
+    "codons": "tGc/tAc",
+    "domains": [
+     {
+      "db": "PROSITE_patterns",
+      "name": "PS00290"
+     },
+     {
+      "name": 2,
+      "db": "Gene3D"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF07654"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF48726"
+     },
+     {
+      "name": "SM00407",
+      "db": "SMART"
+     },
+     {
+      "db": "Phobius",
+      "name": "NON_CYTOPLASMIC_DOMAIN"
+     },
+     {
+      "name": "PTHR16675",
+      "db": "PANTHER"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50835"
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     }
+    ],
+    "biotype": "protein_coding",
+    "gene_id": "ENSG00000010704",
+    "cdna_end": 996,
+    "hgnc_id": "HGNC:4886",
+    "polyphen_prediction": "possibly_damaging",
+    "gene_symbol": "HFE",
+    "protein_end": 279,
+    "cdna_start": 996,
+    "strand": 1,
+    "transcript_id": "ENST00000470149",
+    "amino_acids": "C/Y",
+    "cds_end": 836,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "protein_start": 279,
+    "variant_allele": "A",
+    "cds_start": 836,
+    "polyphen_score": 0.616
+   },
+   {
+    "gene_id": "ENSG00000010704",
+    "variant_allele": "A",
+    "consequence_terms": [
+     "non_coding_transcript_exon_variant"
+    ],
+    "biotype": "retained_intron",
+    "transcript_id": "ENST00000483782",
+    "strand": 1,
+    "cdna_start": 1176,
+    "gene_symbol": "HFE",
+    "gene_symbol_source": "HGNC",
+    "hgnc_id": "HGNC:4886",
+    "impact": "MODIFIER",
+    "cdna_end": 1176
+   },
+   {
+    "impact": "MODERATE",
+    "gene_symbol_source": "HGNC",
+    "codons": "tGc/tAc",
+    "sift_prediction": "deleterious",
+    "sift_score": 0,
+    "domains": [
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50835"
+     },
+     {
+      "name": "SM00407",
+      "db": "SMART"
+     },
+     {
+      "db": "PROSITE_patterns",
+      "name": "PS00290"
+     },
+     {
+      "db": "Gene3D",
+      "name": 2
+     },
+     {
+      "db": "Pfam",
+      "name": "PF07654"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR16675"
+     },
+     {
+      "db": "Phobius",
+      "name": "NON_CYTOPLASMIC_DOMAIN"
+     },
+     {
+      "name": "cd21021",
+      "db": "CDD"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF48726"
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     }
+    ],
+    "biotype": "protein_coding",
+    "gene_id": "ENSG00000010704",
+    "cdna_end": 1005,
+    "hgnc_id": "HGNC:4886",
+    "polyphen_prediction": "probably_damaging",
+    "gene_symbol": "HFE",
+    "cdna_start": 1005,
+    "protein_end": 282,
+    "transcript_id": "ENST00000485729",
+    "strand": 1,
+    "cds_end": 845,
+    "amino_acids": "C/Y",
+    "protein_start": 282,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cds_start": 845,
+    "variant_allele": "A",
+    "polyphen_score": 0.934
+   },
+   {
+    "gene_symbol_source": "HGNC",
+    "cdna_start": 688,
+    "gene_symbol": "HFE",
+    "strand": 1,
+    "transcript_id": "ENST00000486147",
+    "cdna_end": 688,
+    "impact": "MODIFIER",
+    "hgnc_id": "HGNC:4886",
+    "variant_allele": "A",
+    "gene_id": "ENSG00000010704",
+    "biotype": "retained_intron",
+    "consequence_terms": [
+     "non_coding_transcript_exon_variant"
+    ]
+   },
+   {
+    "gene_id": "ENSG00000010704",
+    "domains": [
+     {
+      "name": "PS00290",
+      "db": "PROSITE_patterns"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50835"
+     },
+     {
+      "db": "Gene3D",
+      "name": 2
+     },
+     {
+      "db": "Pfam",
+      "name": "PF07654"
+     },
+     {
+      "name": "PTHR16675",
+      "db": "PANTHER"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF48726"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00407"
+     },
+     {
+      "name": "NON_CYTOPLASMIC_DOMAIN",
+      "db": "Phobius"
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     }
+    ],
+    "biotype": "protein_coding",
+    "gene_symbol_source": "HGNC",
+    "sift_prediction": "deleterious",
+    "sift_score": 0,
+    "codons": "tGc/tAc",
+    "impact": "MODERATE",
+    "variant_allele": "A",
+    "cds_start": 539,
+    "polyphen_score": 0.975,
+    "amino_acids": "C/Y",
+    "cds_end": 539,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "protein_start": 180,
+    "gene_symbol": "HFE",
+    "protein_end": 180,
+    "cdna_start": 699,
+    "strand": 1,
+    "transcript_id": "ENST00000488199",
+    "cdna_end": 699,
+    "hgnc_id": "HGNC:4886",
+    "polyphen_prediction": "probably_damaging"
+   },
+   {
+    "biotype": "nonsense_mediated_decay",
+    "consequence_terms": [
+     "intron_variant",
+     "NMD_transcript_variant"
+    ],
+    "gene_id": "ENSG00000180596",
+    "variant_allele": "A",
+    "hgnc_id": "HGNC:4757",
+    "impact": "MODIFIER",
+    "transcript_id": "ENST00000707188",
+    "strand": -1,
+    "gene_symbol_source": "HGNC",
+    "gene_symbol": "H2BC4"
+   },
+   {
+    "hgnc_id": "HGNC:4886",
+    "impact": "MODIFIER",
+    "gene_symbol": "HFE",
+    "gene_symbol_source": "HGNC",
+    "strand": 1,
+    "transcript_id": "ENST00000714164",
+    "consequence_terms": [
+     "intron_variant"
+    ],
+    "biotype": "protein_coding",
+    "variant_allele": "A",
+    "gene_id": "ENSG00000010704"
+   },
+   {
+    "variant_allele": "A",
+    "cds_start": 845,
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "protein_start": 282,
+    "amino_acids": "C/Y",
+    "cds_end": 845,
+    "strand": 1,
+    "transcript_id": "ENST00000714168",
+    "protein_end": 282,
+    "gene_symbol": "HFE",
+    "cdna_start": 1060,
+    "hgnc_id": "HGNC:4886",
+    "cdna_end": 1060,
+    "gene_id": "ENSG00000010704",
+    "biotype": "nonsense_mediated_decay",
+    "sift_prediction": "deleterious",
+    "sift_score": 0,
+    "codons": "tGc/tAc",
+    "gene_symbol_source": "HGNC",
+    "impact": "MODERATE"
+   },
+   {
+    "cdna_end": 937,
+    "hgnc_id": "HGNC:4886",
+    "gene_symbol": "HFE",
+    "protein_end": 248,
+    "cdna_start": 937,
+    "strand": 1,
+    "transcript_id": "ENST00000714170",
+    "cds_end": 743,
+    "amino_acids": "C/Y",
+    "protein_start": 248,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cds_start": 743,
+    "variant_allele": "A",
+    "impact": "MODERATE",
+    "gene_symbol_source": "HGNC",
+    "codons": "tGc/tAc",
+    "sift_score": 0,
+    "sift_prediction": "deleterious",
+    "domains": [
+     {
+      "name": "SSF48726",
+      "db": "Superfamily"
+     },
+     {
+      "name": "PTHR16675",
+      "db": "PANTHER"
+     },
+     {
+      "db": "Phobius",
+      "name": "NON_CYTOPLASMIC_DOMAIN"
+     },
+     {
+      "db": "PROSITE_patterns",
+      "name": "PS00290"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF07654"
+     },
+     {
+      "name": 2,
+      "db": "Gene3D"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50835"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00407"
+     },
+     {
+      "db": "CDD",
+      "name": "cd21021"
+     }
+    ],
+    "biotype": "protein_coding",
+    "gene_id": "ENSG00000010704"
+   },
+   {
+    "codons": "tGc/tAc",
+    "sift_prediction": "deleterious",
+    "sift_score": 0,
+    "gene_symbol_source": "HGNC",
+    "impact": "MODERATE",
+    "gene_id": "ENSG00000010704",
+    "biotype": "nonsense_mediated_decay",
+    "transcript_id": "ENST00000714171",
+    "strand": 1,
+    "cdna_start": 862,
+    "gene_symbol": "HFE",
+    "protein_end": 282,
+    "hgnc_id": "HGNC:4886",
+    "cdna_end": 862,
+    "cds_start": 845,
+    "variant_allele": "A",
+    "protein_start": 282,
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "cds_end": 845,
+    "amino_acids": "C/Y"
+   },
+   {
+    "protein_start": 190,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cds_end": 569,
+    "amino_acids": "C/Y",
+    "cds_start": 569,
+    "variant_allele": "A",
+    "hgnc_id": "HGNC:4886",
+    "cdna_end": 729,
+    "transcript_id": "ENST00000714172",
+    "strand": 1,
+    "cdna_start": 729,
+    "gene_symbol": "HFE",
+    "protein_end": 190,
+    "biotype": "protein_coding",
+    "domains": [
+     {
+      "name": "PS50835",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "PROSITE_patterns",
+      "name": "PS00290"
+     },
+     {
+      "db": "Phobius",
+      "name": "NON_CYTOPLASMIC_DOMAIN"
+     },
+     {
+      "db": "Gene3D",
+      "name": 2
+     },
+     {
+      "name": "PF07654",
+      "db": "Pfam"
+     },
+     {
+      "name": "SSF48726",
+      "db": "Superfamily"
+     },
+     {
+      "name": "PTHR16675",
+      "db": "PANTHER"
+     },
+     {
+      "name": "cd21021",
+      "db": "CDD"
+     },
+     {
+      "name": "SM00407",
+      "db": "SMART"
+     }
+    ],
+    "gene_id": "ENSG00000010704",
+    "impact": "MODERATE",
+    "codons": "tGc/tAc",
+    "sift_score": 0,
+    "sift_prediction": "deleterious",
+    "gene_symbol_source": "HGNC"
+   },
+   {
+    "strand": 1,
+    "transcript_id": "ENST00000714173",
+    "gene_symbol": "HFE",
+    "gene_symbol_source": "HGNC",
+    "hgnc_id": "HGNC:4886",
+    "impact": "MODIFIER",
+    "gene_id": "ENSG00000010704",
+    "variant_allele": "A",
+    "consequence_terms": [
+     "downstream_gene_variant"
+    ],
+    "biotype": "protein_coding",
+    "distance": 4154
+   },
+   {
+    "impact": "MODIFIER",
+    "hgnc_id": "HGNC:4886",
+    "transcript_id": "ENST00000714174",
+    "strand": 1,
+    "gene_symbol": "HFE",
+    "gene_symbol_source": "HGNC",
+    "biotype": "protein_coding",
+    "consequence_terms": [
+     "intron_variant"
+    ],
+    "gene_id": "ENSG00000010704",
+    "variant_allele": "A"
+   },
+   {
+    "variant_allele": "A",
+    "cds_start": 845,
+    "amino_acids": "C/Y",
+    "cds_end": 845,
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "protein_start": 282,
+    "cdna_start": 849,
+    "gene_symbol": "HFE",
+    "protein_end": 282,
+    "transcript_id": "ENST00000714175",
+    "strand": 1,
+    "cdna_end": 849,
+    "hgnc_id": "HGNC:4886",
+    "gene_id": "ENSG00000010704",
+    "biotype": "nonsense_mediated_decay",
+    "gene_symbol_source": "HGNC",
+    "sift_prediction": "deleterious",
+    "sift_score": 0,
+    "codons": "tGc/tAc",
+    "impact": "MODERATE"
+   },
+   {
+    "cds_start": 305,
+    "variant_allele": "A",
+    "cds_end": 305,
+    "amino_acids": "C/Y",
+    "protein_start": 102,
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "cdna_start": 307,
+    "gene_symbol": "HFE",
+    "protein_end": 102,
+    "transcript_id": "ENST00000714176",
+    "strand": 1,
+    "cdna_end": 307,
+    "hgnc_id": "HGNC:4886",
+    "gene_id": "ENSG00000010704",
+    "biotype": "nonsense_mediated_decay",
+    "gene_symbol_source": "HGNC",
+    "codons": "tGc/tAc",
+    "sift_score": 0,
+    "sift_prediction": "deleterious",
+    "impact": "MODERATE"
+   },
+   {
+    "gene_id": "ENSG00000180596",
+    "variant_allele": "A",
+    "biotype": "protein_coding",
+    "consequence_terms": [
+     "intron_variant"
+    ],
+    "strand": -1,
+    "transcript_id": "ENST00000957524",
+    "gene_symbol": "H2BC4",
+    "gene_symbol_source": "HGNC",
+    "impact": "MODIFIER",
+    "hgnc_id": "HGNC:4757"
+   },
+   {
+    "gene_id": "ENSG00000180596",
+    "variant_allele": "A",
+    "consequence_terms": [
+     "intron_variant"
+    ],
+    "biotype": "protein_coding",
+    "strand": -1,
+    "transcript_id": "ENST00001090618",
+    "gene_symbol": "H2BC4",
+    "gene_symbol_source": "HGNC",
+    "hgnc_id": "HGNC:4757",
+    "impact": "MODIFIER"
+   },
+   {
+    "transcript_id": "ENST00001090619",
+    "strand": -1,
+    "gene_symbol_source": "HGNC",
+    "gene_symbol": "H2BC4",
+    "impact": "MODIFIER",
+    "hgnc_id": "HGNC:4757",
+    "gene_id": "ENSG00000180596",
+    "variant_allele": "A",
+    "biotype": "nonsense_mediated_decay",
+    "consequence_terms": [
+     "downstream_gene_variant"
+    ],
+    "distance": 4256
+   },
+   {
+    "biotype": "protein_coding",
+    "domains": [
+     {
+      "name": "NON_CYTOPLASMIC_DOMAIN",
+      "db": "Phobius"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00407"
+     },
+     {
+      "name": "cd21021",
+      "db": "CDD"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50835"
+     },
+     {
+      "name": "PTHR16675",
+      "db": "PANTHER"
+     },
+     {
+      "name": "PS00290",
+      "db": "PROSITE_patterns"
+     },
+     {
+      "db": "Gene3D",
+      "name": 2
+     },
+     {
+      "db": "Pfam",
+      "name": "PF07654"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF48726"
+     }
+    ],
+    "gene_id": "ENSG00000010704",
+    "impact": "MODERATE",
+    "codons": "tGc/tAc",
+    "sift_score": 0,
+    "sift_prediction": "deleterious",
+    "gene_symbol_source": "HGNC",
+    "protein_start": 282,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cds_end": 845,
+    "amino_acids": "C/Y",
+    "polyphen_score": 0.509,
+    "cds_start": 845,
+    "variant_allele": "A",
+    "hgnc_id": "HGNC:4886",
+    "polyphen_prediction": "possibly_damaging",
+    "cdna_end": 1005,
+    "transcript_id": "ENST00001141317",
+    "strand": 1,
+    "protein_end": 282,
+    "gene_symbol": "HFE",
+    "cdna_start": 1005
+   }
+  ],
+  "assembly_name": "GRCh38",
+  "id": "6_26092913_G/A",
+  "most_severe_consequence": "missense_variant",
+  "strand": 1,
+  "colocated_variants": [
+   {
+    "seq_region_name": "6",
+    "phenotype_or_disease": 1,
+    "allele_string": "HGMD_MUTATION",
+    "id": "CM004391",
+    "end": 26092913,
+    "start": 26092913,
+    "strand": 1
+   },
+   {
+    "id": "CM960828",
+    "end": 26092913,
+    "strand": 1,
+    "start": 26092913,
+    "seq_region_name": "6",
+    "phenotype_or_disease": 1,
+    "allele_string": "HGMD_MUTATION"
+   },
+   {
+    "start": 26092913,
+    "somatic": 1,
+    "strand": 1,
+    "id": "COSV107360943",
+    "end": 26092913,
+    "var_synonyms": {
+     "COSMIC": [
+      "COSM10543178"
+     ]
+    },
+    "seq_region_name": "6",
+    "phenotype_or_disease": 1,
+    "allele_string": "COSMIC_MUTATION"
+   },
+   {
+    "strand": 1,
+    "clin_sig_allele": "A:uncertain_significance;A:pathogenic/pathogenic,_low_penetrance;A:risk_factor;A:not_provided;A:pathogenic",
+    "start": 26092913,
+    "id": "rs1800562",
+    "end": 26092913,
+    "frequencies": {
+     "A": {
+      "gnomade_sas": 0.002145,
+      "gnomadg_amr": 0.01857,
+      "gnomade_asj": 0.01178,
+      "eur": 0.0427,
+      "amr": 0.0216,
+      "gnomade_mid": 0.001738,
+      "gnomade_afr": 0.009887,
+      "gnomadg_eas": 0.0003862,
+      "gnomade": 0.05903,
+      "gnomadg_asj": 0.01383,
+      "gnomadg": 0.03729,
+      "gnomadg_nfe": 0.06467,
+      "af": 0.0126,
+      "gnomade_nfe": 0.07141,
+      "gnomade_fin": 0.03705,
+      "gnomadg_sas": 0.002276,
+      "eas": 0,
+      "gnomadg_fin": 0.0356,
+      "sas": 0.002,
+      "gnomade_remaining": 0.05711,
+      "gnomadg_remaining": 0.02746,
+      "gnomadg_mid": 0,
+      "gnomadg_ami": 0.04496,
+      "gnomadg_afr": 0.01104,
+      "afr": 0.0023,
+      "gnomade_eas": 0.0001763,
+      "gnomade_amr": 0.01386
+     }
+    },
+    "seq_region_name": "6",
+    "clin_sig_ref_allele": "G",
+    "var_synonyms": {
+     "OMIM": [
+      613609.0001
+     ],
+     "ClinVar": [
+      "RCV005621842",
+      "RCV003390626",
+      "RCV003493406",
+      "RCV000844709",
+      "RCV002512585",
+      "RCV001731264",
+      "RCV003224084",
+      "RCV002280089",
+      "RCV001270034",
+      "RCV001262214",
+      "RCV001248830",
+      "RCV000178096",
+      "RCV000414811",
+      "RCV000210820",
+      "RCV000308358",
+      "RCV000000025",
+      "RCV000000024",
+      "RCV000000023",
+      "RCV000000022",
+      "RCV000000021",
+      "RCV000000020",
+      "RCV000000019",
+      "VCV000000009"
+     ],
+     "PharmGKB": [
+      "PA166156994"
+     ],
+     "UniProt": [
+      "VAR_004398"
+     ]
+    },
+    "phenotype_or_disease": 1,
+    "allele_string": "G/A",
+    "clin_sig": [
+     "uncertain_significance",
+     "not_provided",
+     "pathogenic",
+     "other",
+     "risk_factor",
+     "pathogenic_low_penetrance"
+    ],
+    "pubmed": [
+     25741868,
+     18603647,
+     25361584,
+     27584680,
+     31396257,
+     35124268,
+     31818908,
+     24033266,
+     35197637,
+     21665994,
+     33170161,
+     33763108,
+     18414213,
+     26582562,
+     31019283,
+     20556870,
+     23820649,
+     24270849,
+     35351696,
+     23386860,
+     24097068,
+     19862010,
+     22047634,
+     21862702,
+     21860704,
+     24931982,
+     21943158,
+     28739976,
+     20876667,
+     25302496,
+     19673882,
+     19474294,
+     21067572,
+     19401444,
+     27547017,
+     24121126,
+     19820697,
+     26025379,
+     22234866,
+     22540250,
+     24922540,
+     31824661,
+     21138591,
+     26295473,
+     20858683,
+     21975967,
+     21153663,
+     30374069,
+     20686565,
+     26159428,
+     23446634,
+     33555168,
+     25605615,
+     27661980,
+     28082259,
+     24357186,
+     32379996,
+     32641076,
+     34220941,
+     22408404,
+     34120733,
+     10401000,
+     27846281,
+     29167213,
+     34790739,
+     21483845,
+     20846924,
+     21240526,
+     23996192,
+     21978626,
+     31478326,
+     24926413,
+     31273671,
+     27197003,
+     15060098,
+     18795173,
+     19165391,
+     19879291,
+     20029940,
+     20659343,
+     22074419,
+     23935582,
+     25071582,
+     25287020,
+     27255824,
+     29201641,
+     32143980,
+     19084217,
+     26460247,
+     22815867,
+     26597663,
+     30536387,
+     19820699,
+     21208937,
+     24398642,
+     29942042,
+     33758941,
+     35501403,
+     23468552,
+     26420954,
+     32247823,
+     25933217,
+     29683071,
+     24443403,
+     31097152,
+     19820698,
+     20927387,
+     30319427,
+     27280446,
+     27317329,
+     26054392,
+     23389292,
+     8696333,
+     8896550
+    ]
+   }
+  ]
  }
 }

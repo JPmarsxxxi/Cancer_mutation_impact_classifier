@@ -6,8 +6,7 @@ Most mutations in a tumor are passengers: real damage, no consequence. A handful
 
 I started from a notebook I had vibe-coded months earlier and barely understood. The point of this project was to turn it into something that actually runs as a live tool, and to keep the accuracy numbers honest while doing it, even when honest meant worse.
 
-> Demo: _add your screen recording / gif here_
-> <!-- ![demo](demo.gif) -->
+![Scoring a few variants in the tool](demo.gif)
 
 ## The short version
 
