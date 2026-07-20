@@ -1,0 +1,9195 @@
+{
+ "7:140753336:A:T": {
+  "colocated_variants": [
+   {
+    "phenotype_or_disease": 1,
+    "id": "CM112509",
+    "end": 140753336,
+    "seq_region_name": "7",
+    "allele_string": "HGMD_MUTATION",
+    "strand": 1,
+    "clinvar_somatic_classification": "Melanoma(Tier I - Strong:therapeutic:sensitivity/response);Neoplasm(oncogenicity:Oncogenic);Colorectal Cancer(Tier I - Strong:prognostic:poor outcome);Thyroid Gland Undifferentiated (Anaplastic) Carcinoma(oncogenicity:Oncogenic)",
+    "start": 140753336
+   },
+   {
+    "somatic": 1,
+    "start": 140753336,
+    "strand": 1,
+    "clinvar_somatic_classification": "Melanoma(Tier I - Strong:therapeutic:sensitivity/response);Neoplasm(oncogenicity:Oncogenic);Colorectal Cancer(Tier I - Strong:prognostic:poor outcome);Thyroid Gland Undifferentiated (Anaplastic) Carcinoma(oncogenicity:Oncogenic)",
+    "var_synonyms": {
+     "COSMIC": [
+      "COSM476"
+     ]
+    },
+    "allele_string": "COSMIC_MUTATION",
+    "id": "COSV56056643",
+    "end": 140753336,
+    "phenotype_or_disease": 1,
+    "seq_region_name": "7"
+   },
+   {
+    "somatic": 1,
+    "start": 140753336,
+    "clinvar_somatic_classification": "Melanoma(Tier I - Strong:therapeutic:sensitivity/response);Neoplasm(oncogenicity:Oncogenic);Colorectal Cancer(Tier I - Strong:prognostic:poor outcome);Thyroid Gland Undifferentiated (Anaplastic) Carcinoma(oncogenicity:Oncogenic)",
+    "var_synonyms": {
+     "COSMIC": [
+      "COSM18443"
+     ]
+    },
+    "strand": 1,
+    "allele_string": "COSMIC_MUTATION",
+    "seq_region_name": "7",
+    "end": 140753336,
+    "id": "COSV56065204",
+    "phenotype_or_disease": 1
+   },
+   {
+    "seq_region_name": "7",
+    "phenotype_or_disease": 1,
+    "id": "COSV56080151",
+    "end": 140753336,
+    "allele_string": "COSMIC_MUTATION",
+    "var_synonyms": {
+     "COSMIC": [
+      "COSM6137"
+     ]
+    },
+    "clinvar_somatic_classification": "Melanoma(Tier I - Strong:therapeutic:sensitivity/response);Neoplasm(oncogenicity:Oncogenic);Colorectal Cancer(Tier I - Strong:prognostic:poor outcome);Thyroid Gland Undifferentiated (Anaplastic) Carcinoma(oncogenicity:Oncogenic)",
+    "strand": 1,
+    "start": 140753336,
+    "somatic": 1
+   },
+   {
+    "allele_string": "A/C/G/T",
+    "frequencies": {
+     "T": {
+      "gnomade_afr": 0,
+      "gnomade_mid": 0,
+      "gnomade_fin": 0,
+      "gnomade_sas": 1.159e-05,
+      "gnomade_remaining": 0,
+      "gnomade_eas": 0,
+      "gnomade": 1.369e-06,
+      "gnomade_asj": 0,
+      "gnomade_amr": 0,
+      "gnomade_nfe": 9e-07
+     }
+    },
+    "clin_sig_ref_allele": "A",
+    "clin_sig": [
+     "uncertain_significance",
+     "not_provided",
+     "likely_pathogenic",
+     "pathogenic"
+    ],
+    "pubmed": [
+     23757202,
+     30089490,
+     26900293,
+     12460918,
+     20619739,
+     21107323,
+     22773810,
+     23614898,
+     25032700,
+     25157968,
+     26619011,
+     24144365,
+     31752122,
+     12960123,
+     12068308,
+     12460919,
+     14679157,
+     15035987,
+     19001320,
+     19010912,
+     19018267,
+     19238210,
+     19404918,
+     19537845,
+     19561230,
+     20350999,
+     20413299,
+     20630094,
+     20735442,
+     20818844,
+     21129611,
+     21156289,
+     21163703,
+     21426297,
+     21483012,
+     21639808,
+     21683865,
+     21975775,
+     22038996,
+     22048237,
+     22180495,
+     22281684,
+     22351686,
+     22356324,
+     22389471,
+     22448344,
+     22536370,
+     22586120,
+     22608338,
+     22649091,
+     22663011,
+     22735384,
+     22743296,
+     22805292,
+     22972589,
+     22997239,
+     23020132,
+     23031422,
+     23251002,
+     23325582,
+     23470635,
+     23524406,
+     23549875,
+     23812671,
+     23833300,
+     23845441,
+     23918947,
+     24107445,
+     24163374,
+     24388723,
+     24576830,
+     24583796,
+     24586605,
+     24594804,
+     25024077,
+     25370471,
+     25989278,
+     26678033,
+     12198537,
+     21107320,
+     33076847,
+     32184228,
+     26090869,
+     32843432,
+     32238401,
+     26310374,
+     28607096,
+     35311178,
+     31371350,
+     30770838,
+     26513174,
+     28556791,
+     32933095,
+     24512911,
+     32770181,
+     36733350,
+     28708103,
+     28282860,
+     35904569,
+     35820816,
+     30797065,
+     26909593,
+     34667063,
+     36866106,
+     36686473,
+     29043205,
+     35582142,
+     24670642,
+     15001635,
+     15356022,
+     23302800,
+     15342696,
+     12670889,
+     1244737
+    ],
+    "seq_region_name": "7",
+    "phenotype_or_disease": 1,
+    "end": 140753336,
+    "id": "rs113488022",
+    "clin_sig_allele": "T:pathogenic;T:not_provided;C:uncertain_significance;T:likely_pathogenic;T:uncertain_significance;C:pathogenic;C:not_provided",
+    "start": 140753336,
+    "var_synonyms": {
+     "OMIM": [
+      164757.0001
+     ],
+     "PharmGKB": [
+      "PA166157522"
+     ],
+     "ClinVar": [
+      "RCV004018627",
+      "RCV000662278",
+      "RCV000798913",
+      "RCV001030023",
+      "RCV001030020",
+      "RCV001030018",
+      "RCV000860020",
+      "RCV001847607",
+      "RCV002051586",
+      "RCV001254874",
+      "RCV001248834",
+      "RCV001354831",
+      "RCV000208774",
+      "VCV000040389",
+      "RCV000208763",
+      "RCV000014994",
+      "RCV000014993",
+      "RCV000014992",
+      "VCV000013961",
+      "RCV000022677",
+      "RCV000080903",
+      "RCV000067669",
+      "RCV000037936",
+      "RCV000445347",
+      "VCV000376288",
+      "RCV000443745",
+      "RCV000443448",
+      "RCV000440802",
+      "RCV000440540",
+      "RCV000435441",
+      "RCV000433794",
+      "RCV000433305",
+      "RCV000432628",
+      "RCV000430562",
+      "RCV000429915",
+      "RCV000425847",
+      "RCV000425166",
+      "RCV000424470",
+      "RCV000420614",
+      "RCV000417746",
+      "RCV003458334",
+      "RCV004719648",
+      "RCV004674073",
+      "VCV003257758",
+      "RCV005089260"
+     ],
+     "UniProt": [
+      "VAR_018629"
+     ]
+    },
+    "clinvar_somatic_classification": "Melanoma(Tier I - Strong:therapeutic:sensitivity/response);Neoplasm(oncogenicity:Oncogenic);Colorectal Cancer(Tier I - Strong:prognostic:poor outcome);Thyroid Gland Undifferentiated (Anaplastic) Carcinoma(oncogenicity:Oncogenic)",
+    "strand": 1
+   }
+  ],
+  "input": "7 140753336 140753336 A/T 1",
+  "assembly_name": "GRCh38",
+  "seq_region_name": "7",
+  "most_severe_consequence": "missense_variant",
+  "start": 140753336,
+  "allele_string": "A/T",
+  "strand": 1,
+  "id": "7_140753336_A/T",
+  "transcript_consequences": [
+   {
+    "variant_allele": "T",
+    "cds_start": 1919,
+    "cds_end": 1919,
+    "impact": "MODERATE",
+    "gene_symbol_source": "HGNC",
+    "polyphen_score": 0.43,
+    "codons": "gTg/gAg",
+    "amino_acids": "V/E",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "transcript_id": "ENST00000288602",
+    "sift_prediction": "deleterious_low_confidence",
+    "cdna_end": 2415,
+    "gene_symbol": "BRAF",
+    "protein_end": 640,
+    "cdna_start": 2415,
+    "sift_score": 0,
+    "hgnc_id": "HGNC:1097",
+    "biotype": "protein_coding",
+    "gene_id": "ENSG00000157764",
+    "domains": [
+     {
+      "name": 1,
+      "db": "Gene3D"
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "PF07714",
+      "db": "Pfam"
+     },
+     {
+      "name": "PS50011",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "PTHR44329",
+      "db": "PANTHER"
+     },
+     {
+      "name": "SM00220",
+      "db": "SMART"
+     },
+     {
+      "name": "SSF56112",
+      "db": "Superfamily"
+     },
+     {
+      "db": "CDD",
+      "name": "cd14062"
+     }
+    ],
+    "polyphen_prediction": "benign",
+    "protein_start": 640,
+    "strand": -1
+   },
+   {
+    "gene_symbol_source": "HGNC",
+    "impact": "MODERATE",
+    "cds_end": 470,
+    "cds_start": 470,
+    "variant_allele": "T",
+    "protein_end": 157,
+    "cdna_end": 469,
+    "gene_symbol": "BRAF",
+    "sift_prediction": "deleterious_low_confidence",
+    "transcript_id": "ENST00000479537",
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "amino_acids": "V/E",
+    "codons": "gTg/gAg",
+    "polyphen_score": 0.088,
+    "biotype": "nonsense_mediated_decay",
+    "hgnc_id": "HGNC:1097",
+    "sift_score": 0,
+    "cdna_start": 469,
+    "strand": -1,
+    "polyphen_prediction": "benign",
+    "protein_start": 157,
+    "flags": [
+     "cds_start_NF"
+    ],
+    "gene_id": "ENSG00000157764"
+   },
+   {
+    "strand": -1,
+    "gene_id": "ENSG00000157764",
+    "domains": [
+     {
+      "db": "Gene3D",
+      "name": 1
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     },
+     {
+      "name": "PF07714",
+      "db": "Pfam"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50011"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR44329"
+     },
+     {
+      "name": "SM00220",
+      "db": "SMART"
+     },
+     {
+      "name": "SSF56112",
+      "db": "Superfamily"
+     },
+     {
+      "name": "cd14062",
+      "db": "CDD"
+     }
+    ],
+    "polyphen_prediction": "benign",
+    "protein_start": 600,
+    "hgnc_id": "HGNC:1097",
+    "biotype": "protein_coding",
+    "sift_score": 0,
+    "cdna_start": 2295,
+    "gene_symbol": "BRAF",
+    "cdna_end": 2295,
+    "protein_end": 600,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "transcript_id": "ENST00000496384",
+    "sift_prediction": "deleterious_low_confidence",
+    "amino_acids": "V/E",
+    "polyphen_score": 0.347,
+    "codons": "gTg/gAg",
+    "gene_symbol_source": "HGNC",
+    "impact": "MODERATE",
+    "cds_end": 1799,
+    "cds_start": 1799,
+    "variant_allele": "T"
+   },
+   {
+    "gene_symbol": "BRAF",
+    "cdna_end": 1885,
+    "consequence_terms": [
+     "3_prime_UTR_variant",
+     "NMD_transcript_variant"
+    ],
+    "strand": -1,
+    "transcript_id": "ENST00000497784",
+    "gene_id": "ENSG00000157764",
+    "gene_symbol_source": "HGNC",
+    "hgnc_id": "HGNC:1097",
+    "biotype": "nonsense_mediated_decay",
+    "impact": "MODIFIER",
+    "variant_allele": "T",
+    "cdna_start": 1885
+   },
+   {
+    "gene_symbol_source": "HGNC",
+    "hgnc_id": "HGNC:1097",
+    "biotype": "nonsense_mediated_decay",
+    "impact": "MODIFIER",
+    "cdna_start": 1789,
+    "variant_allele": "T",
+    "gene_symbol": "BRAF",
+    "cdna_end": 1789,
+    "consequence_terms": [
+     "3_prime_UTR_variant",
+     "NMD_transcript_variant"
+    ],
+    "strand": -1,
+    "transcript_id": "ENST00000642228",
+    "gene_id": "ENSG00000157764"
+   },
+   {
+    "transcript_id": "ENST00000642875",
+    "strand": -1,
+    "consequence_terms": [
+     "intron_variant",
+     "non_coding_transcript_variant"
+    ],
+    "gene_symbol": "BRAF",
+    "gene_id": "ENSG00000157764",
+    "impact": "MODIFIER",
+    "biotype": "retained_intron",
+    "gene_symbol_source": "HGNC",
+    "hgnc_id": "HGNC:1097",
+    "variant_allele": "T"
+   },
+   {
+    "impact": "MODIFIER",
+    "gene_symbol_source": "HGNC",
+    "hgnc_id": "HGNC:1097",
+    "biotype": "protein_coding_CDS_not_defined",
+    "cdna_start": 2189,
+    "variant_allele": "T",
+    "consequence_terms": [
+     "non_coding_transcript_exon_variant"
+    ],
+    "strand": -1,
+    "transcript_id": "ENST00000644120",
+    "cdna_end": 2189,
+    "gene_symbol": "BRAF",
+    "gene_id": "ENSG00000157764"
+   },
+   {
+    "cds_start": 896,
+    "cds_end": 896,
+    "variant_allele": "T",
+    "gene_symbol_source": "HGNC",
+    "impact": "MODERATE",
+    "amino_acids": "V/E",
+    "polyphen_score": 0.347,
+    "codons": "gTg/gAg",
+    "gene_symbol": "BRAF",
+    "cdna_end": 895,
+    "protein_end": 299,
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "sift_prediction": "deleterious_low_confidence",
+    "transcript_id": "ENST00000644650",
+    "sift_score": 0,
+    "cdna_start": 895,
+    "hgnc_id": "HGNC:1097",
+    "biotype": "nonsense_mediated_decay",
+    "gene_id": "ENSG00000157764",
+    "polyphen_prediction": "benign",
+    "protein_start": 299,
+    "flags": [
+     "cds_start_NF"
+    ],
+    "strand": -1
+   },
+   {
+    "variant_allele": "T",
+    "cdna_start": 2681,
+    "biotype": "retained_intron",
+    "gene_symbol_source": "HGNC",
+    "hgnc_id": "HGNC:1097",
+    "impact": "MODIFIER",
+    "gene_id": "ENSG00000157764",
+    "cdna_end": 2681,
+    "gene_symbol": "BRAF",
+    "transcript_id": "ENST00000644905",
+    "strand": -1,
+    "consequence_terms": [
+     "non_coding_transcript_exon_variant"
+    ]
+   },
+   {
+    "protein_start": 640,
+    "polyphen_prediction": "benign",
+    "domains": [
+     {
+      "name": 1,
+      "db": "Gene3D"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     },
+     {
+      "name": "PF07714",
+      "db": "Pfam"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50011"
+     },
+     {
+      "name": "PTHR44329",
+      "db": "PANTHER"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00220"
+     },
+     {
+      "name": "SSF56112",
+      "db": "Superfamily"
+     },
+     {
+      "db": "CDD",
+      "name": "cd14062"
+     }
+    ],
+    "gene_id": "ENSG00000157764",
+    "strand": -1,
+    "cdna_start": 2145,
+    "sift_score": 0,
+    "biotype": "protein_coding",
+    "hgnc_id": "HGNC:1097",
+    "codons": "gTg/gAg",
+    "polyphen_score": 0.43,
+    "amino_acids": "V/E",
+    "transcript_id": "ENST00000644969",
+    "sift_prediction": "deleterious_low_confidence",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "protein_end": 640,
+    "cdna_end": 2145,
+    "gene_symbol": "BRAF",
+    "variant_allele": "T",
+    "cds_end": 1919,
+    "cds_start": 1919,
+    "impact": "MODERATE",
+    "gene_symbol_source": "HGNC"
+   },
+   {
+    "gene_symbol_source": "HGNC",
+    "hgnc_id": "HGNC:1097",
+    "biotype": "nonsense_mediated_decay",
+    "impact": "MODIFIER",
+    "variant_allele": "T",
+    "cdna_start": 2135,
+    "gene_symbol": "BRAF",
+    "cdna_end": 2135,
+    "consequence_terms": [
+     "3_prime_UTR_variant",
+     "NMD_transcript_variant"
+    ],
+    "transcript_id": "ENST00000646730",
+    "strand": -1,
+    "gene_id": "ENSG00000157764"
+   },
+   {
+    "transcript_id": "ENST00000646891",
+    "sift_prediction": "deleterious_low_confidence",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "protein_end": 600,
+    "cdna_end": 2025,
+    "gene_symbol": "BRAF",
+    "codons": "gTg/gAg",
+    "polyphen_score": 0.935,
+    "canonical": 1,
+    "amino_acids": "V/E",
+    "impact": "MODERATE",
+    "gene_symbol_source": "HGNC",
+    "variant_allele": "T",
+    "cds_start": 1799,
+    "cds_end": 1799,
+    "strand": -1,
+    "polyphen_prediction": "probably_damaging",
+    "protein_start": 600,
+    "domains": [
+     {
+      "db": "Gene3D",
+      "name": 1
+     },
+     {
+      "name": "1uwh",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "1uwh"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "1uwj"
+     },
+     {
+      "name": "1uwj",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "2fb8",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "2fb8",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3c4c"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3c4c"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3d4q"
+     },
+     {
+      "name": "3d4q",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3idp"
+     },
+     {
+      "name": "3idp",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "3ii5",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "3ii5",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "3og7",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3og7"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3ppj"
+     },
+     {
+      "name": "3ppj",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "3ppk",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "3ppk",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "3prf",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "3prf",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "3pri",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "3pri",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "3psb",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3psb"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3psd"
+     },
+     {
+      "name": "3psd",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "3q4c",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3q4c"
+     },
+     {
+      "name": "3q96",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3q96"
+     },
+     {
+      "name": "3skc",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3skc"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3tv4"
+     },
+     {
+      "name": "3tv4",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3tv6"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3tv6"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4cqe"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4cqe"
+     },
+     {
+      "name": "4dbn",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4dbn"
+     },
+     {
+      "name": 4e+26,
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": 4e+26
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4e4x"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4e4x"
+     },
+     {
+      "name": "4ehe",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4ehe"
+     },
+     {
+      "name": "4ehg",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4ehg",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4fc0",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4fc0",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4fk3",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4fk3",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4g9c"
+     },
+     {
+      "name": "4g9c",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4g9r"
+     },
+     {
+      "name": "4g9r",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4h58"
+     },
+     {
+      "name": "4h58",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4h58",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4jvg",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4jvg",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4jvg",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4jvg",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4ksp",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4ksp",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4ksq",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4ksq"
+     },
+     {
+      "name": "4mbj",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4mbj",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4mne"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4mne"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4mne"
+     },
+     {
+      "name": "4mne",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4mnf",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4mnf",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4pp7",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4pp7"
+     },
+     {
+      "name": "4r5y",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4r5y",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4rzv"
+     },
+     {
+      "name": "4rzv",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4rzw"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4rzw"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4wo5"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4wo5"
+     },
+     {
+      "name": "4xv1",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4xv1"
+     },
+     {
+      "name": "4xv2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4xv2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4xv3",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4xv3"
+     },
+     {
+      "name": "4xv9",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4yht",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4yht",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5c9c",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5c9c",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5csw",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5csw"
+     },
+     {
+      "name": "5csx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5ct7",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5ct7"
+     },
+     {
+      "name": "5fd2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5fd2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5hi2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5hid"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5hid"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5hie"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5hie"
+     },
+     {
+      "name": "5hie",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5hie"
+     },
+     {
+      "name": "5ita",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5ita",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5jrq"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5jrq"
+     },
+     {
+      "name": "5jsm",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5jsm",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5jsm",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5jsm",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5jt2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5jt2"
+     },
+     {
+      "name": "5jt2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5jt2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5val",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5val"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5vam"
+     },
+     {
+      "name": "5vam",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6b8u"
+     },
+     {
+      "name": "6b8u",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6cad",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6cad",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6n0p",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6n0p"
+     },
+     {
+      "name": "6n0q",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6n0q"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6nsq"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6nsq"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6nyb"
+     },
+     {
+      "name": "6p3d",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6p7g",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6p7g"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6p7g"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6p7g"
+     },
+     {
+      "name": "6pp9",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6q0j"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6q0j"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6q0k"
+     },
+     {
+      "name": "6q0k",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6q0t",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6q0t",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6u2g"
+     },
+     {
+      "name": "6u2h",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6u2h",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6uan"
+     },
+     {
+      "name": "6uan",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6uuo",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6uuo",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6v2u",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6v2u"
+     },
+     {
+      "name": "6v2w",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6v34"
+     },
+     {
+      "name": "6v34",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6xag",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6xag",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6xfp"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6xlo"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6xlo"
+     },
+     {
+      "name": "7k0v",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7k0v",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7k0v"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7k0v"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7m0t"
+     },
+     {
+      "name": "7m0u",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7m0v",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7m0w",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7m0x"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7m0y"
+     },
+     {
+      "name": "7m0z",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7mfd"
+     },
+     {
+      "name": "7mfe",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7mff"
+     },
+     {
+      "name": "7mff",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7p3v"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7p3v"
+     },
+     {
+      "name": "7shv",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7shv"
+     },
+     {
+      "name": "7zr0",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7zr5",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7zr6"
+     },
+     {
+      "name": "8c7x",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8c7x",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8c7y",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8c7y"
+     },
+     {
+      "name": "8dgs",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8dgt",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8f7o",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8f7o",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8f7p",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8f7p",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8qqg"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8qqg"
+     },
+     {
+      "name": "8qqg",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8vyo"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8vyp"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8vyq"
+     },
+     {
+      "name": "8vyr",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8vys"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8vyu"
+     },
+     {
+      "name": "8vyv",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8vyw",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9axx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9axx"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9axy"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bfb"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bp8"
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "PF07714",
+      "db": "Pfam"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50011"
+     },
+     {
+      "name": "PTHR44329",
+      "db": "PANTHER"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00220"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF56112"
+     },
+     {
+      "name": "cd14062",
+      "db": "CDD"
+     }
+    ],
+    "gene_id": "ENSG00000157764",
+    "biotype": "protein_coding",
+    "hgnc_id": "HGNC:1097",
+    "cdna_start": 2025,
+    "sift_score": 0
+   },
+   {
+    "impact": "MODIFIER",
+    "gene_symbol_source": "HGNC",
+    "hgnc_id": "HGNC:1097",
+    "biotype": "nonsense_mediated_decay",
+    "variant_allele": "T",
+    "consequence_terms": [
+     "intron_variant",
+     "NMD_transcript_variant"
+    ],
+    "strand": -1,
+    "transcript_id": "ENST00000647434",
+    "gene_symbol": "BRAF",
+    "gene_id": "ENSG00000157764",
+    "flags": [
+     "cds_start_NF"
+    ]
+   },
+   {
+    "variant_allele": "T",
+    "biotype": "protein_coding",
+    "gene_symbol_source": "HGNC",
+    "hgnc_id": "HGNC:1097",
+    "impact": "MODIFIER",
+    "gene_id": "ENSG00000157764",
+    "gene_symbol": "BRAF",
+    "transcript_id": "ENST00000867090",
+    "strand": -1,
+    "consequence_terms": [
+     "intron_variant"
+    ]
+   },
+   {
+    "biotype": "protein_coding",
+    "hgnc_id": "HGNC:1097",
+    "cdna_start": 2193,
+    "sift_score": 0,
+    "strand": -1,
+    "protein_start": 566,
+    "domains": [
+     {
+      "name": 1,
+      "db": "Gene3D"
+     },
+     {
+      "name": "PF07714",
+      "db": "Pfam"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50011"
+     },
+     {
+      "name": "PTHR44329",
+      "db": "PANTHER"
+     },
+     {
+      "name": "SM00220",
+      "db": "SMART"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF56112"
+     },
+     {
+      "db": "CDD",
+      "name": "cd14062"
+     }
+    ],
+    "gene_id": "ENSG00000157764",
+    "impact": "MODERATE",
+    "gene_symbol_source": "HGNC",
+    "variant_allele": "T",
+    "cds_start": 1697,
+    "cds_end": 1697,
+    "sift_prediction": "deleterious_low_confidence",
+    "transcript_id": "ENST00000867091",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "protein_end": 566,
+    "gene_symbol": "BRAF",
+    "cdna_end": 2193,
+    "codons": "gTg/gAg",
+    "amino_acids": "V/E"
+   },
+   {
+    "gene_symbol": "BRAF",
+    "consequence_terms": [
+     "intron_variant"
+    ],
+    "strand": -1,
+    "transcript_id": "ENST00000867092",
+    "gene_id": "ENSG00000157764",
+    "gene_symbol_source": "HGNC",
+    "hgnc_id": "HGNC:1097",
+    "biotype": "protein_coding",
+    "impact": "MODIFIER",
+    "variant_allele": "T"
+   },
+   {
+    "strand": -1,
+    "domains": [
+     {
+      "db": "PANTHER",
+      "name": "PTHR44329"
+     },
+     {
+      "db": "Gene3D",
+      "name": 1
+     },
+     {
+      "name": "PF07714",
+      "db": "Pfam"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF56112"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00220"
+     },
+     {
+      "db": "CDD",
+      "name": "cd14062"
+     },
+     {
+      "name": "PS50011",
+      "db": "PROSITE_profiles"
+     }
+    ],
+    "protein_start": 603,
+    "gene_id": "ENSG00000157764",
+    "biotype": "protein_coding",
+    "hgnc_id": "HGNC:1097",
+    "cdna_start": 2304,
+    "sift_score": 0,
+    "transcript_id": "ENST00000912600",
+    "sift_prediction": "deleterious_low_confidence",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "protein_end": 603,
+    "gene_symbol": "BRAF",
+    "cdna_end": 2304,
+    "codons": "gTg/gAg",
+    "amino_acids": "V/E",
+    "impact": "MODERATE",
+    "gene_symbol_source": "HGNC",
+    "variant_allele": "T",
+    "cds_end": 1808,
+    "cds_start": 1808
+   },
+   {
+    "gene_symbol_source": "HGNC",
+    "impact": "MODERATE",
+    "cds_start": 1733,
+    "cds_end": 1733,
+    "variant_allele": "T",
+    "protein_end": 578,
+    "cdna_end": 2229,
+    "gene_symbol": "BRAF",
+    "sift_prediction": "deleterious_low_confidence",
+    "transcript_id": "ENST00000912601",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "amino_acids": "V/E",
+    "codons": "gTg/gAg",
+    "polyphen_score": 0.43,
+    "biotype": "protein_coding",
+    "hgnc_id": "HGNC:1097",
+    "sift_score": 0,
+    "cdna_start": 2229,
+    "strand": -1,
+    "domains": [
+     {
+      "db": "Gene3D",
+      "name": 1
+     },
+     {
+      "db": "Pfam",
+      "name": "PF07714"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50011"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR44329"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00220"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF56112"
+     },
+     {
+      "name": "cd14062",
+      "db": "CDD"
+     }
+    ],
+    "polyphen_prediction": "benign",
+    "protein_start": 578,
+    "gene_id": "ENSG00000157764"
+   },
+   {
+    "sift_score": 0,
+    "cdna_start": 2424,
+    "biotype": "protein_coding",
+    "hgnc_id": "HGNC:1097",
+    "domains": [
+     {
+      "db": "Gene3D",
+      "name": 1
+     },
+     {
+      "db": "Pfam",
+      "name": "PF07714"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50011"
+     },
+     {
+      "name": "PTHR44329",
+      "db": "PANTHER"
+     },
+     {
+      "name": "SM00220",
+      "db": "SMART"
+     },
+     {
+      "name": "SSF56112",
+      "db": "Superfamily"
+     },
+     {
+      "db": "CDD",
+      "name": "cd14062"
+     }
+    ],
+    "protein_start": 643,
+    "gene_id": "ENSG00000157764",
+    "strand": -1,
+    "cds_end": 1928,
+    "cds_start": 1928,
+    "variant_allele": "T",
+    "gene_symbol_source": "HGNC",
+    "impact": "MODERATE",
+    "amino_acids": "V/E",
+    "codons": "gTg/gAg",
+    "protein_end": 643,
+    "gene_symbol": "BRAF",
+    "cdna_end": 2424,
+    "transcript_id": "ENST00000944245",
+    "sift_prediction": "deleterious_low_confidence",
+    "consequence_terms": [
+     "missense_variant"
+    ]
+   },
+   {
+    "variant_allele": "T",
+    "cdna_start": 2121,
+    "impact": "MODIFIER",
+    "hgnc_id": "HGNC:1097",
+    "gene_symbol_source": "HGNC",
+    "biotype": "nonsense_mediated_decay",
+    "gene_id": "ENSG00000157764",
+    "consequence_terms": [
+     "3_prime_UTR_variant",
+     "NMD_transcript_variant"
+    ],
+    "transcript_id": "ENST00000995708",
+    "strand": -1,
+    "gene_symbol": "BRAF",
+    "cdna_end": 2121
+   },
+   {
+    "cdna_start": 2295,
+    "sift_score": 0,
+    "hgnc_id": "HGNC:1097",
+    "biotype": "protein_coding",
+    "gene_id": "ENSG00000157764",
+    "polyphen_prediction": "benign",
+    "domains": [
+     {
+      "db": "SMART",
+      "name": "SM00220"
+     },
+     {
+      "name": "cd14062",
+      "db": "CDD"
+     },
+     {
+      "name": "PTHR44329",
+      "db": "PANTHER"
+     },
+     {
+      "name": "PF07714",
+      "db": "Pfam"
+     },
+     {
+      "db": "Gene3D",
+      "name": 1
+     },
+     {
+      "name": "PS50011",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "SSF56112",
+      "db": "Superfamily"
+     }
+    ],
+    "protein_start": 600,
+    "strand": -1,
+    "variant_allele": "T",
+    "cds_end": 1799,
+    "cds_start": 1799,
+    "impact": "MODERATE",
+    "gene_symbol_source": "HGNC",
+    "polyphen_score": 0.43,
+    "codons": "gTg/gAg",
+    "amino_acids": "V/E",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "sift_prediction": "deleterious_low_confidence",
+    "transcript_id": "ENST00000995709",
+    "cdna_end": 2295,
+    "gene_symbol": "BRAF",
+    "protein_end": 600
+   },
+   {
+    "cdna_start": 2020,
+    "variant_allele": "T",
+    "gene_symbol_source": "HGNC",
+    "hgnc_id": "HGNC:1097",
+    "biotype": "nonsense_mediated_decay",
+    "impact": "MODIFIER",
+    "gene_id": "ENSG00000157764",
+    "cdna_end": 2020,
+    "gene_symbol": "BRAF",
+    "consequence_terms": [
+     "3_prime_UTR_variant",
+     "NMD_transcript_variant"
+    ],
+    "transcript_id": "ENST00001080709",
+    "strand": -1
+   },
+   {
+    "sift_score": 0,
+    "cdna_start": 2145,
+    "biotype": "protein_coding",
+    "hgnc_id": "HGNC:1097",
+    "polyphen_prediction": "benign",
+    "domains": [
+     {
+      "db": "Gene3D",
+      "name": 1
+     },
+     {
+      "db": "Pfam",
+      "name": "PF07714"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50011"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR44329"
+     },
+     {
+      "name": "SM00220",
+      "db": "SMART"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF56112"
+     },
+     {
+      "db": "CDD",
+      "name": "cd14062"
+     }
+    ],
+    "protein_start": 640,
+    "gene_id": "ENSG00000157764",
+    "strand": -1,
+    "cds_end": 1919,
+    "cds_start": 1919,
+    "variant_allele": "T",
+    "gene_symbol_source": "HGNC",
+    "impact": "MODERATE",
+    "amino_acids": "V/E",
+    "codons": "gTg/gAg",
+    "polyphen_score": 0.43,
+    "protein_end": 640,
+    "gene_symbol": "BRAF",
+    "cdna_end": 2145,
+    "transcript_id": "ENST00001139502",
+    "sift_prediction": "deleterious_low_confidence",
+    "consequence_terms": [
+     "missense_variant"
+    ]
+   },
+   {
+    "cdna_start": 2295,
+    "sift_score": 0,
+    "hgnc_id": "HGNC:1097",
+    "biotype": "protein_coding",
+    "gene_id": "ENSG00000157764",
+    "polyphen_prediction": "probably_damaging",
+    "protein_start": 600,
+    "domains": [
+     {
+      "name": 1,
+      "db": "Gene3D"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF07714"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS50011"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR44329"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00220"
+     },
+     {
+      "name": "SSF56112",
+      "db": "Superfamily"
+     },
+     {
+      "db": "CDD",
+      "name": "cd14062"
+     }
+    ],
+    "strand": -1,
+    "variant_allele": "T",
+    "cds_start": 1799,
+    "cds_end": 1799,
+    "impact": "MODERATE",
+    "gene_symbol_source": "HGNC",
+    "polyphen_score": 0.935,
+    "codons": "gTg/gAg",
+    "amino_acids": "V/E",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "transcript_id": "ENST00001139503",
+    "sift_prediction": "deleterious_low_confidence",
+    "gene_symbol": "BRAF",
+    "cdna_end": 2295,
+    "protein_end": 600
+   }
+  ],
+  "end": 140753336
+ },
+ "12:25245350:C:T": {
+  "end": 25245350,
+  "id": "12_25245350_C/T",
+  "assembly_name": "GRCh38",
+  "input": "12 25245350 25245350 C/T 1",
+  "transcript_consequences": [
+   {
+    "protein_start": 12,
+    "gene_symbol_source": "HGNC",
+    "sift_score": 0.04,
+    "impact": "MODERATE",
+    "cdna_start": 225,
+    "hgnc_id": "HGNC:6407",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cds_start": 35,
+    "variant_allele": "T",
+    "strand": -1,
+    "gene_id": "ENSG00000133703",
+    "transcript_id": "ENST00000256078",
+    "codons": "gGt/gAt",
+    "gene_symbol": "KRAS",
+    "biotype": "protein_coding",
+    "protein_end": 12,
+    "domains": [
+     {
+      "db": "ENSP_mappings",
+      "name": "2msc"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "2msd"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "2mse"
+     },
+     {
+      "name": "3gft",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3gft"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3gft"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3gft"
+     },
+     {
+      "name": "3gft",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "3gft"
+     },
+     {
+      "name": "4dsn",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4dso"
+     },
+     {
+      "name": "4dst",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4dsu",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4epr"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4ept"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4epv"
+     },
+     {
+      "name": "4epw",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4epx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4epy",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4l8g"
+     },
+     {
+      "name": "4ldj",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4lpk"
+     },
+     {
+      "name": "4lpk",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4lrw",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4lrw",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4luc"
+     },
+     {
+      "name": "4luc",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4lv6",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4lv6",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4lyf",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4lyf"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4lyf"
+     },
+     {
+      "name": "4lyh",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4lyh",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4lyh"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4lyj"
+     },
+     {
+      "name": "4m1o",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4m1o"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4m1o"
+     },
+     {
+      "name": "4m1s",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4m1s"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4m1s"
+     },
+     {
+      "name": "4m1t",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4m1t"
+     },
+     {
+      "name": "4m1t",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4m1w",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4m1w"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4m1w"
+     },
+     {
+      "name": "4m1y",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4m1y"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4m1y"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4m21"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4m21"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4m21"
+     },
+     {
+      "name": "4m22",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4m22",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4m22",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4nmm"
+     },
+     {
+      "name": "4obe",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4obe",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4pzy",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4pzy"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4pzz"
+     },
+     {
+      "name": "4q01",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4q01"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4q02"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4q03"
+     },
+     {
+      "name": "4ql3",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4tq9"
+     },
+     {
+      "name": "4tq9",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "4tqa",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4tqa"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "4wa7"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5f2e"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5kyk"
+     },
+     {
+      "name": "5kyk",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5kyk",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5mla"
+     },
+     {
+      "name": "5mlb",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5mlb"
+     },
+     {
+      "name": "5mlb",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5mlb"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5o2s"
+     },
+     {
+      "name": "5o2s",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5o2s",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5o2s"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5o2t"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5ocg"
+     },
+     {
+      "name": "5oco",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5oco",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5oco",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5oco"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5oco"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5oco"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5oct"
+     },
+     {
+      "name": "5oct",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5oct",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5oct"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5oct"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5oct"
+     },
+     {
+      "name": "5tar",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5tb5"
+     },
+     {
+      "name": "5tb5",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5ufe",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5ufq"
+     },
+     {
+      "name": "5ufq",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5uk9"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5uk9"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5uqw"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5uqw"
+     },
+     {
+      "name": "5us4",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5us4"
+     },
+     {
+      "name": "5usj",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5usj"
+     },
+     {
+      "name": "5usj",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5usj",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5usj"
+     },
+     {
+      "name": "5usj",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5v6s",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5v6v",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5v6v",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5v71",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5v71",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5v71"
+     },
+     {
+      "name": "5v71",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5v71"
+     },
+     {
+      "name": "5v71",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5v9l",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5v9l"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5v9l"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5v9o"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5v9u"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5v9u"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5vbm"
+     },
+     {
+      "name": "5vp7",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5vp7"
+     },
+     {
+      "name": "5vpi",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5vpi",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5vpy",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5vpy"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5vpz"
+     },
+     {
+      "name": "5vpz",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5vq0",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5vq0"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5vq1"
+     },
+     {
+      "name": "5vq1",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5vq2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5vq2"
+     },
+     {
+      "name": "5vq6",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5vq6",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5vq8",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5vq8"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5w22"
+     },
+     {
+      "name": "5w22",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5wha",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5wha",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5wha",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5wha",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5whb",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5whb"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5whb"
+     },
+     {
+      "name": "5whb",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5whd",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5whd",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5whd",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5whd"
+     },
+     {
+      "name": "5whe",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5whe",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5whe",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5whe"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5wlb"
+     },
+     {
+      "name": "5wlb",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5wpm",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "5xco",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5yxz"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "5yy1"
+     },
+     {
+      "name": "6ark",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6asa"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6ase"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6b0v"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6b0v"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6b0y"
+     },
+     {
+      "name": "6b0y",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6bof"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6bof"
+     },
+     {
+      "name": "6bp1",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6cc9"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6cch"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6ccx"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6cu6"
+     },
+     {
+      "name": "6cu6",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6cu6"
+     },
+     {
+      "name": "6e6f",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6e6f"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6e6g"
+     },
+     {
+      "name": "6epl",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6epm",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6epn"
+     },
+     {
+      "name": "6epo",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6epp",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6f76",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6f76",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6f76",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6f76"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6f76"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6f76"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6fa1"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6fa1"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6fa1"
+     },
+     {
+      "name": "6fa1",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6fa1",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6fa1",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6fa2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6fa2"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6fa2"
+     },
+     {
+      "name": "6fa2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6fa2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6fa2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6fa3"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6fa3"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6fa3"
+     },
+     {
+      "name": "6fa3",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6fa3"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6fa3"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6fa4"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6fa4"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6fa4"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6fa4"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6fa4"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6fa4"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gj5"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gj5"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gj6"
+     },
+     {
+      "name": "6gj7",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gj8"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6god"
+     },
+     {
+      "name": "6goe",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6gof",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6gog",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gog"
+     },
+     {
+      "name": "6gog",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6gog",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gog"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gog"
+     },
+     {
+      "name": "6gom",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gom"
+     },
+     {
+      "name": "6gom",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gom"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gom"
+     },
+     {
+      "name": "6gom",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gqt"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gqt"
+     },
+     {
+      "name": "6gqt",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6gqt",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6gqt",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gqt"
+     },
+     {
+      "name": "6gqw",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6gqw",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gqw"
+     },
+     {
+      "name": "6gqw",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gqw"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gqw"
+     },
+     {
+      "name": "6gqx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gqx"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gqx"
+     },
+     {
+      "name": "6gqx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gqx"
+     },
+     {
+      "name": "6gqx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gqy"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gqy"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gqy"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6gqy"
+     },
+     {
+      "name": "6gqy",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6gqy",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6h46",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6h47",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6jtn"
+     },
+     {
+      "name": "6jto",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6jtp",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6m9w"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6mbq"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6mbt"
+     },
+     {
+      "name": "6mbt",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6mbu"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6mbu"
+     },
+     {
+      "name": "6mnx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6mnx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6mnx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6mnx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6mnx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6mnx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6mqg"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6mqn"
+     },
+     {
+      "name": "6mqn",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6mqn"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6ms9"
+     },
+     {
+      "name": "6ms9",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6ms9",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6mta"
+     },
+     {
+      "name": "6mta",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6mta"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6n2j"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6n2k"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6o36"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6o36"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6o36"
+     },
+     {
+      "name": "6o46",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6o46",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6o46",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6o4y"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6o4z"
+     },
+     {
+      "name": "6o51",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6o53",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6ob2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6ob2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6ob3",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6ob3"
+     },
+     {
+      "name": "6oim",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6p0z"
+     },
+     {
+      "name": "6p0z",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6p8w",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6p8w"
+     },
+     {
+      "name": "6p8x",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6p8x",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6p8x",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6p8x",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6p8y"
+     },
+     {
+      "name": "6p8y",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6p8z",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6p8z",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6pgo",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6pgo"
+     },
+     {
+      "name": "6pgp",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6pgp",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6pq3"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6pts"
+     },
+     {
+      "name": "6ptw",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6quu",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6quu",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6quv",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6quv"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6quw"
+     },
+     {
+      "name": "6quw",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6qux",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6qux",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6t5b"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6t5u"
+     },
+     {
+      "name": "6t5v",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6tam"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6tan"
+     },
+     {
+      "name": "6usx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6usx"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6usz"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6ut0"
+     },
+     {
+      "name": "6ut0",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6ut0",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6ut0",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6v5l"
+     },
+     {
+      "name": "6v65",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6v6f"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6vc8"
+     },
+     {
+      "name": "6vc8",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6vc8"
+     },
+     {
+      "name": "6vjj",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6w4e"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6w4e"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6w4f"
+     },
+     {
+      "name": "6w4f",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6wgn",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6wgn",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6wgn",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6ws2"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6ws2"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6ws2"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6ws2"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6ws4"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6ws4"
+     },
+     {
+      "name": "6ws4",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6ws4"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6xgu"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6xgv"
+     },
+     {
+      "name": "6xha",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6xhb",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6xi7"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6yr8"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6yxw"
+     },
+     {
+      "name": "6yxw",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6zl5"
+     },
+     {
+      "name": "6zli",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6zli"
+     },
+     {
+      "name": "7a1w",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7a1x"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7a1y"
+     },
+     {
+      "name": "7a47",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7a47"
+     },
+     {
+      "name": "7a47",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7aca",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7aca",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7aca"
+     },
+     {
+      "name": "7aca",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7acf",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7acf"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7acf"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7acf"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7ach"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7ach"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7acq"
+     },
+     {
+      "name": "7acq",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7acq"
+     },
+     {
+      "name": "7c40",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7c41",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7c41"
+     },
+     {
+      "name": "7c41",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7c41",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7ew9",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7ew9",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7ew9"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7ewa"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7ewa"
+     },
+     {
+      "name": "7ewa",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7ewb"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7ewb"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7ewb"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7eyx"
+     },
+     {
+      "name": "7f0w",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7kfz",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7kfz",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7kmr",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7kyz"
+     },
+     {
+      "name": "7lc1",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7lc1"
+     },
+     {
+      "name": "7lc2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7lc2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7lgi"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7lz5"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7mdp"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7mqu"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7ny8"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7ny8"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7o70"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7o70"
+     },
+     {
+      "name": "7ok3",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7ok4",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7oo7",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7oo7",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7q9u"
+     },
+     {
+      "name": "7q9u",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7r0m"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7r0m"
+     },
+     {
+      "name": "7r0n",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7r0q",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7r0q",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7rov"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7rov"
+     },
+     {
+      "name": "7rp2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7rp3"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7rp4"
+     },
+     {
+      "name": "7rp4",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7rpz",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7rsc",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7rsc",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7rse",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7rse",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7rt1"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7rt2"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7rt3"
+     },
+     {
+      "name": "7rt4",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7rt5",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7scw"
+     },
+     {
+      "name": "7scx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7stf",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7t1f",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7t1f",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7t1f",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7t47",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7tle",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7tlg",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7tlg"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7tlk"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7tlk"
+     },
+     {
+      "name": "7u8h",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7u8h",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7u8h"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7u8h"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7vvb"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7w5r"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7w5r"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7w5r"
+     },
+     {
+      "name": "7w5r",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7w5r"
+     },
+     {
+      "name": "7w5r",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7ycc"
+     },
+     {
+      "name": "7ycc",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7ycc"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7yce"
+     },
+     {
+      "name": "7yuz",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7yv1"
+     },
+     {
+      "name": "8afb",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8afc",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8afc"
+     },
+     {
+      "name": "8afd",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8afd"
+     },
+     {
+      "name": "8afd",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8afd",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8aq5",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8aq7",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8aq7",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8azr",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8azv"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8azx"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8azy"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8azz"
+     },
+     {
+      "name": "8b00",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8b69"
+     },
+     {
+      "name": "8b69",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8b6i",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8b6i",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8b78",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8be3"
+     },
+     {
+      "name": "8be3",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8be4"
+     },
+     {
+      "name": "8be5",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8blr"
+     },
+     {
+      "name": "8cpr",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8cx5"
+     },
+     {
+      "name": "8cx5",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8dgs"
+     },
+     {
+      "name": "8dgt",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8dni",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8dnj"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8dnj"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8dnj"
+     },
+     {
+      "name": "8dnk",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8dvg"
+     },
+     {
+      "name": "8ebz",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8ecr"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8ecr"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8edy"
+     },
+     {
+      "name": "8eer",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8eie",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8epw"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8ezg"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8f0m"
+     },
+     {
+      "name": "8f0m",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8fmi"
+     },
+     {
+      "name": "8fmj",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8fmk"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8g42"
+     },
+     {
+      "name": "8g47",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8g4f",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8g4h",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8g9p"
+     },
+     {
+      "name": "8g9p",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8g9q",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8i5c"
+     },
+     {
+      "name": "8i5c",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8i5c",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8i5c",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8i5c",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8i5c",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8i5c",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8i5c"
+     },
+     {
+      "name": "8i5c",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8i5c"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8i5d"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8i5e"
+     },
+     {
+      "name": "8jgd",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8jhl"
+     },
+     {
+      "name": "8jjs",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8k4t",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8k4t"
+     },
+     {
+      "name": "8k4v",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8k4v",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8k4v",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8k4v"
+     },
+     {
+      "name": "8k50",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8k50",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8k50",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8k50",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8onv",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8pi0"
+     },
+     {
+      "name": "8piy",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8qu8",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8qug"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8qvu"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8qvu"
+     },
+     {
+      "name": "8qw6",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8qw6"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8qw7"
+     },
+     {
+      "name": "8qw7",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8r7w",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8r7w",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8r7x",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8r7x",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8rni",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8rro"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8rro"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8rro"
+     },
+     {
+      "name": "8rro",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8rro"
+     },
+     {
+      "name": "8rro",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8rro",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8rro"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8s8c"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8stm"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8stm"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8stm"
+     },
+     {
+      "name": "8stm",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8stn",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8stn"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8t4v"
+     },
+     {
+      "name": "8t4v",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8t71"
+     },
+     {
+      "name": "8t71",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8t72",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8t72",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8t72"
+     },
+     {
+      "name": "8t73",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8t73"
+     },
+     {
+      "name": "8t74",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8t75",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8t75"
+     },
+     {
+      "name": "8t75",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8t75"
+     },
+     {
+      "name": "8tbf",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8tbf",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8tbh"
+     },
+     {
+      "name": "8tbh",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8tbj",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8tbj"
+     },
+     {
+      "name": "8tbk",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8tbk",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8tbl"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8tbl"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8tbm"
+     },
+     {
+      "name": "8tbm",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8tbn",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8tbn",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8tvk"
+     },
+     {
+      "name": "8txe",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8txe"
+     },
+     {
+      "name": "8txg",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8txh"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8txh"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8txj"
+     },
+     {
+      "name": "8txk",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8ty2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8ty8",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8ty9"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8udr"
+     },
+     {
+      "name": "8un3",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8un3"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8un3"
+     },
+     {
+      "name": "8un3",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8un4"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8un5"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8un5"
+     },
+     {
+      "name": "8v39",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8v39",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8v39"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8v3a"
+     },
+     {
+      "name": "8v3a",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8vgq",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8vjz",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8vr9"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8vra"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8vrb"
+     },
+     {
+      "name": "8wte",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8wte",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8wul"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8wul"
+     },
+     {
+      "name": "8wul",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8wul",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8x6r",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8x6r"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8x6r"
+     },
+     {
+      "name": "8x6r",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8x6r"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8x6r"
+     },
+     {
+      "name": "9ax6",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9ax6",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bai"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bai"
+     },
+     {
+      "name": "9bai",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bai"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9baj"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9baj"
+     },
+     {
+      "name": "9baj",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9baj",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9bak",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bak"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bak"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bak"
+     },
+     {
+      "name": "9bfv",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9bfv",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9bfw",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bfx"
+     },
+     {
+      "name": "9bfx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9bfy",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9bfy",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9bfz",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9bfz",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bg1"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bg1"
+     },
+     {
+      "name": "9bg2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bg2"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bg4"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bg4"
+     },
+     {
+      "name": "9bg5",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bg5"
+     },
+     {
+      "name": "9bg6",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bg6"
+     },
+     {
+      "name": "9bg7",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bg7"
+     },
+     {
+      "name": "9bg9",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bg9"
+     },
+     {
+      "name": "9bga",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9bga",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9bgb",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bgb"
+     },
+     {
+      "name": "9bgc",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bgc"
+     },
+     {
+      "name": "9bho",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bho"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bhp"
+     },
+     {
+      "name": "9bhp",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9bhq",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9bhq",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9bi1",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bi1"
+     },
+     {
+      "name": "9bi2",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bi2"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bl0"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9bl0"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9c15"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9cmv"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9ct7"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9ct7"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9ct8"
+     },
+     {
+      "name": "9ct8",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9ct9",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9ct9",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9cta",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9cta"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9ctb"
+     },
+     {
+      "name": "9ctb",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9dmm"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9e3s"
+     },
+     {
+      "name": "9e3s",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9e5d"
+     },
+     {
+      "name": "9e5f",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9e9h"
+     },
+     {
+      "name": "9e9i",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9g0y"
+     },
+     {
+      "name": "9g4b",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9gbj"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9ggt"
+     },
+     {
+      "name": "9ggu",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9ggv"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9ggw"
+     },
+     {
+      "name": "9ggw",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9ggx",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9ggy",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9ggz",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9gh0",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9gh1"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9gh2"
+     },
+     {
+      "name": "9gtk",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9gtk"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9gtk"
+     },
+     {
+      "name": "9iap",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9iaw"
+     },
+     {
+      "name": "9iay",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9ib4",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9ib5",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9kpm",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9kpn",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9kpn",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9o0r",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9o0r"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9o0s"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9o55"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9qpz"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9qq0"
+     },
+     {
+      "name": "9qq1",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9u50",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9u50",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9u50",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9u5t"
+     },
+     {
+      "name": "9usb",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9usb",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9usb",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9usb",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF52540"
+     },
+     {
+      "name": "cd04138",
+      "db": "CDD"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR24070"
+     },
+     {
+      "name": "PR00449",
+      "db": "Prints"
+     },
+     {
+      "name": "SM00173",
+      "db": "SMART"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00176"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00174"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00175"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF00071"
+     },
+     {
+      "db": "Gene3D",
+      "name": 3
+     },
+     {
+      "db": "NCBIFAM",
+      "name": "TIGR00231"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51420"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51419"
+     },
+     {
+      "name": "PS51421",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "cds_end": 35,
+    "cdna_end": 225,
+    "amino_acids": "G/D",
+    "sift_prediction": "deleterious_low_confidence"
+   },
+   {
+    "protein_start": 12,
+    "gene_symbol_source": "HGNC",
+    "sift_score": 0.04,
+    "impact": "MODERATE",
+    "hgnc_id": "HGNC:6407",
+    "cdna_start": 225,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "T",
+    "strand": -1,
+    "cds_start": 35,
+    "canonical": 1,
+    "codons": "gGt/gAt",
+    "gene_id": "ENSG00000133703",
+    "transcript_id": "ENST00000311936",
+    "gene_symbol": "KRAS",
+    "biotype": "protein_coding",
+    "domains": [
+     {
+      "name": "SSF52540",
+      "db": "Superfamily"
+     },
+     {
+      "db": "Gene3D",
+      "name": 3
+     },
+     {
+      "name": "TIGR00231",
+      "db": "NCBIFAM"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF00071"
+     },
+     {
+      "name": "SM00174",
+      "db": "SMART"
+     },
+     {
+      "name": "SM00173",
+      "db": "SMART"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00175"
+     },
+     {
+      "db": "CDD",
+      "name": "cd04138"
+     },
+     {
+      "db": "Prints",
+      "name": "PR00449"
+     },
+     {
+      "name": "PTHR24070",
+      "db": "PANTHER"
+     },
+     {
+      "name": "PS51421",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51419"
+     },
+     {
+      "name": "PS51420",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "protein_end": 12,
+    "cds_end": 35,
+    "cdna_end": 225,
+    "amino_acids": "G/D",
+    "sift_prediction": "deleterious_low_confidence"
+   },
+   {
+    "domains": [
+     {
+      "db": "Gene3D",
+      "name": 3
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF00071"
+     },
+     {
+      "name": "PR00449",
+      "db": "Prints"
+     },
+     {
+      "name": "PS51421",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR24070"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF52540"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF52540"
+     }
+    ],
+    "protein_end": 12,
+    "biotype": "protein_coding",
+    "gene_symbol": "KRAS",
+    "gene_id": "ENSG00000133703",
+    "transcript_id": "ENST00000556131",
+    "codons": "gGt/gAt",
+    "sift_prediction": "tolerated_low_confidence",
+    "amino_acids": "G/D",
+    "polyphen_prediction": "benign",
+    "polyphen_score": 0.041,
+    "cdna_end": 249,
+    "cds_end": 35,
+    "cdna_start": 249,
+    "hgnc_id": "HGNC:6407",
+    "impact": "MODERATE",
+    "sift_score": 0.1,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12,
+    "variant_allele": "T",
+    "strand": -1,
+    "cds_start": 35,
+    "consequence_terms": [
+     "missense_variant"
+    ]
+   },
+   {
+    "polyphen_score": 0,
+    "cdna_end": 249,
+    "cds_end": 35,
+    "sift_prediction": "tolerated_low_confidence",
+    "amino_acids": "G/D",
+    "polyphen_prediction": "unknown",
+    "gene_symbol": "KRAS",
+    "transcript_id": "ENST00000557334",
+    "codons": "gGt/gAt",
+    "gene_id": "ENSG00000133703",
+    "domains": [
+     {
+      "db": "Prints",
+      "name": "PR00449"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00173"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF52540"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF00071"
+     },
+     {
+      "name": 3,
+      "db": "Gene3D"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR24070"
+     },
+     {
+      "name": "PS51421",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "protein_end": 12,
+    "biotype": "protein_coding",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cds_start": 35,
+    "variant_allele": "T",
+    "strand": -1,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12,
+    "cdna_start": 249,
+    "hgnc_id": "HGNC:6407",
+    "sift_score": 0.14,
+    "impact": "MODERATE"
+   },
+   {
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12,
+    "hgnc_id": "HGNC:6407",
+    "cdna_start": 236,
+    "sift_score": 0.04,
+    "impact": "MODERATE",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "T",
+    "cds_start": 35,
+    "strand": -1,
+    "gene_symbol": "KRAS",
+    "transcript_id": "ENST00000685328",
+    "gene_id": "ENSG00000133703",
+    "codons": "gGt/gAt",
+    "domains": [
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51421"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51419"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51420"
+     },
+     {
+      "db": "CDD",
+      "name": "cd04138"
+     },
+     {
+      "name": "PTHR24070",
+      "db": "PANTHER"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00174"
+     },
+     {
+      "name": "SM00173",
+      "db": "SMART"
+     },
+     {
+      "name": "SM00175",
+      "db": "SMART"
+     },
+     {
+      "name": "PR00449",
+      "db": "Prints"
+     },
+     {
+      "db": "Gene3D",
+      "name": 3
+     },
+     {
+      "name": "TIGR00231",
+      "db": "NCBIFAM"
+     },
+     {
+      "name": "PF00071",
+      "db": "Pfam"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF52540"
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     }
+    ],
+    "protein_end": 12,
+    "biotype": "protein_coding",
+    "cdna_end": 236,
+    "cds_end": 35,
+    "sift_prediction": "deleterious_low_confidence",
+    "amino_acids": "G/D"
+   },
+   {
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12,
+    "cdna_start": 204,
+    "hgnc_id": "HGNC:6407",
+    "impact": "MODERATE",
+    "sift_score": 0.06,
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "strand": -1,
+    "variant_allele": "T",
+    "cds_start": 35,
+    "gene_symbol": "KRAS",
+    "transcript_id": "ENST00000686877",
+    "gene_id": "ENSG00000133703",
+    "codons": "gGt/gAt",
+    "protein_end": 12,
+    "domains": [
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     }
+    ],
+    "biotype": "nonsense_mediated_decay",
+    "polyphen_score": 0,
+    "cdna_end": 204,
+    "cds_end": 35,
+    "sift_prediction": "tolerated_low_confidence",
+    "amino_acids": "G/D",
+    "polyphen_prediction": "unknown"
+   },
+   {
+    "sift_prediction": "tolerated_low_confidence",
+    "amino_acids": "G/D",
+    "polyphen_prediction": "benign",
+    "polyphen_score": 0.041,
+    "cdna_end": 236,
+    "cds_end": 35,
+    "protein_end": 12,
+    "domains": [
+     {
+      "name": "PTHR24070",
+      "db": "PANTHER"
+     },
+     {
+      "db": "Prints",
+      "name": "PR00449"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF00071"
+     },
+     {
+      "name": 3,
+      "db": "Gene3D"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF52540"
+     },
+     {
+      "name": "PS51421",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "biotype": "protein_coding",
+    "gene_symbol": "KRAS",
+    "transcript_id": "ENST00000686969",
+    "gene_id": "ENSG00000133703",
+    "codons": "gGt/gAt",
+    "variant_allele": "T",
+    "cds_start": 35,
+    "strand": -1,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cdna_start": 236,
+    "hgnc_id": "HGNC:6407",
+    "sift_score": 0.1,
+    "impact": "MODERATE",
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12
+   },
+   {
+    "cds_end": 35,
+    "polyphen_score": 0.308,
+    "cdna_end": 223,
+    "amino_acids": "G/D",
+    "polyphen_prediction": "benign",
+    "sift_prediction": "tolerated_low_confidence",
+    "transcript_id": "ENST00000687356",
+    "gene_id": "ENSG00000133703",
+    "codons": "gGt/gAt",
+    "gene_symbol": "KRAS",
+    "biotype": "nonsense_mediated_decay",
+    "protein_end": 12,
+    "domains": [
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     }
+    ],
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "cds_start": 35,
+    "variant_allele": "T",
+    "strand": -1,
+    "protein_start": 12,
+    "gene_symbol_source": "HGNC",
+    "impact": "MODERATE",
+    "sift_score": 0.12,
+    "cdna_start": 223,
+    "hgnc_id": "HGNC:6407"
+   },
+   {
+    "sift_prediction": "deleterious_low_confidence",
+    "amino_acids": "G/D",
+    "cdna_end": 236,
+    "cds_end": 35,
+    "domains": [
+     {
+      "db": "Gene3D",
+      "name": 3
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF00071"
+     },
+     {
+      "name": "PR00449",
+      "db": "Prints"
+     },
+     {
+      "name": "PS51419",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "PS51420",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "PS51421",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR24070"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00173"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00174"
+     },
+     {
+      "name": "SM00175",
+      "db": "SMART"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF52540"
+     },
+     {
+      "db": "NCBIFAM",
+      "name": "TIGR00231"
+     },
+     {
+      "db": "CDD",
+      "name": "cd04138"
+     },
+     {
+      "name": "cd04138",
+      "db": "CDD"
+     }
+    ],
+    "protein_end": 12,
+    "biotype": "protein_coding",
+    "gene_symbol": "KRAS",
+    "gene_id": "ENSG00000133703",
+    "transcript_id": "ENST00000688940",
+    "codons": "gGt/gAt",
+    "variant_allele": "T",
+    "strand": -1,
+    "cds_start": 35,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "hgnc_id": "HGNC:6407",
+    "cdna_start": 236,
+    "sift_score": 0.04,
+    "impact": "MODERATE",
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12
+   },
+   {
+    "polyphen_prediction": "unknown",
+    "amino_acids": "G/D",
+    "sift_prediction": "tolerated_low_confidence",
+    "cds_end": 35,
+    "cdna_end": 225,
+    "polyphen_score": 0,
+    "biotype": "nonsense_mediated_decay",
+    "protein_end": 12,
+    "domains": [
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     }
+    ],
+    "codons": "gGt/gAt",
+    "transcript_id": "ENST00000690804",
+    "gene_id": "ENSG00000133703",
+    "gene_symbol": "KRAS",
+    "cds_start": 35,
+    "variant_allele": "T",
+    "strand": -1,
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "sift_score": 0.1,
+    "impact": "MODERATE",
+    "hgnc_id": "HGNC:6407",
+    "cdna_start": 225,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12
+   },
+   {
+    "variant_allele": "T",
+    "strand": -1,
+    "consequence_terms": [
+     "intron_variant"
+    ],
+    "hgnc_id": "HGNC:6407",
+    "impact": "MODIFIER",
+    "biotype": "protein_coding",
+    "gene_symbol": "KRAS",
+    "transcript_id": "ENST00000692768",
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000133703"
+   },
+   {
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "T",
+    "strand": -1,
+    "cds_start": 35,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12,
+    "cdna_start": 249,
+    "hgnc_id": "HGNC:6407",
+    "impact": "MODERATE",
+    "sift_score": 0.03,
+    "polyphen_score": 0.653,
+    "cdna_end": 249,
+    "cds_end": 35,
+    "sift_prediction": "deleterious_low_confidence",
+    "amino_acids": "G/D",
+    "polyphen_prediction": "possibly_damaging",
+    "gene_symbol": "KRAS",
+    "transcript_id": "ENST00000693229",
+    "gene_id": "ENSG00000133703",
+    "codons": "gGt/gAt",
+    "protein_end": 12,
+    "domains": [
+     {
+      "name": 3,
+      "db": "Gene3D"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF00071"
+     },
+     {
+      "name": "SM00174",
+      "db": "SMART"
+     },
+     {
+      "name": "SM00175",
+      "db": "SMART"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00173"
+     },
+     {
+      "name": "PTHR24070",
+      "db": "PANTHER"
+     },
+     {
+      "name": "PS51421",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51419"
+     },
+     {
+      "db": "Prints",
+      "name": "PR00449"
+     },
+     {
+      "name": "SSF52540",
+      "db": "Superfamily"
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     }
+    ],
+    "biotype": "protein_coding"
+   },
+   {
+    "variant_allele": "T",
+    "strand": -1,
+    "cds_start": 35,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "sift_score": 0.04,
+    "impact": "MODERATE",
+    "hgnc_id": "HGNC:6407",
+    "cdna_start": 236,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12,
+    "amino_acids": "G/D",
+    "sift_prediction": "deleterious_low_confidence",
+    "cds_end": 35,
+    "cdna_end": 236,
+    "biotype": "protein_coding",
+    "protein_end": 12,
+    "domains": [
+     {
+      "name": "cd04138",
+      "db": "CDD"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR24070"
+     },
+     {
+      "db": "Prints",
+      "name": "PR00449"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF52540"
+     },
+     {
+      "name": "SM00174",
+      "db": "SMART"
+     },
+     {
+      "name": "SM00173",
+      "db": "SMART"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00175"
+     },
+     {
+      "name": "PS51421",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "PS51419",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51420"
+     },
+     {
+      "db": "Gene3D",
+      "name": 3
+     },
+     {
+      "db": "NCBIFAM",
+      "name": "TIGR00231"
+     },
+     {
+      "name": "PF00071",
+      "db": "Pfam"
+     }
+    ],
+    "transcript_id": "ENST00000894155",
+    "gene_id": "ENSG00000133703",
+    "codons": "gGt/gAt",
+    "gene_symbol": "KRAS"
+   },
+   {
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "T",
+    "strand": -1,
+    "cds_start": 35,
+    "protein_start": 12,
+    "gene_symbol_source": "HGNC",
+    "sift_score": 0.03,
+    "impact": "MODERATE",
+    "hgnc_id": "HGNC:6407",
+    "cdna_start": 249,
+    "cds_end": 35,
+    "cdna_end": 249,
+    "amino_acids": "G/D",
+    "sift_prediction": "deleterious_low_confidence",
+    "transcript_id": "ENST00000940422",
+    "codons": "gGt/gAt",
+    "gene_id": "ENSG00000133703",
+    "gene_symbol": "KRAS",
+    "biotype": "protein_coding",
+    "domains": [
+     {
+      "db": "Prints",
+      "name": "PR00449"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00174"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00173"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00175"
+     },
+     {
+      "name": "SSF52540",
+      "db": "Superfamily"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR24070"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51419"
+     },
+     {
+      "name": "PS51421",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF00071"
+     },
+     {
+      "db": "NCBIFAM",
+      "name": "TIGR00231"
+     },
+     {
+      "name": 3,
+      "db": "Gene3D"
+     }
+    ],
+    "protein_end": 12
+   },
+   {
+    "variant_allele": "T",
+    "strand": -1,
+    "cds_start": 35,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cdna_start": 236,
+    "hgnc_id": "HGNC:6407",
+    "sift_score": 0.04,
+    "impact": "MODERATE",
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12,
+    "sift_prediction": "deleterious_low_confidence",
+    "amino_acids": "G/D",
+    "cdna_end": 236,
+    "cds_end": 35,
+    "protein_end": 12,
+    "domains": [
+     {
+      "db": "PANTHER",
+      "name": "PTHR24070"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF00071"
+     },
+     {
+      "db": "Gene3D",
+      "name": 3
+     },
+     {
+      "name": "TIGR00231",
+      "db": "NCBIFAM"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF52540"
+     },
+     {
+      "name": "PS51420",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "PS51419",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "PS51421",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "cd04138",
+      "db": "CDD"
+     },
+     {
+      "db": "Prints",
+      "name": "PR00449"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00173"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00176"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00174"
+     },
+     {
+      "name": "SM00175",
+      "db": "SMART"
+     }
+    ],
+    "biotype": "protein_coding",
+    "gene_symbol": "KRAS",
+    "gene_id": "ENSG00000133703",
+    "transcript_id": "ENST00000982952",
+    "codons": "gGt/gAt"
+   },
+   {
+    "variant_allele": "T",
+    "cds_start": 35,
+    "strand": -1,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "impact": "MODERATE",
+    "sift_score": 0.03,
+    "cdna_start": 249,
+    "hgnc_id": "HGNC:6407",
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12,
+    "amino_acids": "G/D",
+    "sift_prediction": "deleterious_low_confidence",
+    "cds_end": 35,
+    "cdna_end": 249,
+    "biotype": "protein_coding",
+    "protein_end": 12,
+    "domains": [
+     {
+      "name": "SM00174",
+      "db": "SMART"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00173"
+     },
+     {
+      "name": "SM00175",
+      "db": "SMART"
+     },
+     {
+      "name": "SSF52540",
+      "db": "Superfamily"
+     },
+     {
+      "name": "PR00449",
+      "db": "Prints"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51419"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51421"
+     },
+     {
+      "db": "Gene3D",
+      "name": 3
+     },
+     {
+      "name": "PF00071",
+      "db": "Pfam"
+     }
+    ],
+    "codons": "gGt/gAt",
+    "transcript_id": "ENST00000982953",
+    "gene_id": "ENSG00000133703",
+    "gene_symbol": "KRAS"
+   },
+   {
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cds_start": 35,
+    "variant_allele": "T",
+    "strand": -1,
+    "protein_start": 12,
+    "gene_symbol_source": "HGNC",
+    "sift_score": 0.04,
+    "impact": "MODERATE",
+    "hgnc_id": "HGNC:6407",
+    "cdna_start": 249,
+    "cds_end": 35,
+    "cdna_end": 249,
+    "amino_acids": "G/D",
+    "sift_prediction": "deleterious_low_confidence",
+    "codons": "gGt/gAt",
+    "transcript_id": "ENST00000982954",
+    "gene_id": "ENSG00000133703",
+    "gene_symbol": "KRAS",
+    "biotype": "protein_coding",
+    "domains": [
+     {
+      "name": 3,
+      "db": "Gene3D"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF00071"
+     },
+     {
+      "name": "PR00449",
+      "db": "Prints"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51419"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51420"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51421"
+     },
+     {
+      "name": "PTHR24070",
+      "db": "PANTHER"
+     },
+     {
+      "name": "SM00173",
+      "db": "SMART"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00174"
+     },
+     {
+      "name": "SM00175",
+      "db": "SMART"
+     },
+     {
+      "name": "SM00176",
+      "db": "SMART"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF52540"
+     },
+     {
+      "name": "TIGR00231",
+      "db": "NCBIFAM"
+     },
+     {
+      "name": "cd04138",
+      "db": "CDD"
+     },
+     {
+      "name": "cd04138",
+      "db": "CDD"
+     }
+    ],
+    "protein_end": 12
+   },
+   {
+    "transcript_id": "ENST00000982955",
+    "gene_id": "ENSG00000133703",
+    "codons": "gGt/gAt",
+    "gene_symbol": "KRAS",
+    "biotype": "nonsense_mediated_decay",
+    "protein_end": 12,
+    "cds_end": 35,
+    "polyphen_score": 0.308,
+    "cdna_end": 178,
+    "amino_acids": "G/D",
+    "polyphen_prediction": "benign",
+    "sift_prediction": "tolerated_low_confidence",
+    "protein_start": 12,
+    "gene_symbol_source": "HGNC",
+    "sift_score": 0.12,
+    "impact": "MODERATE",
+    "cdna_start": 178,
+    "hgnc_id": "HGNC:6407",
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "cds_start": 35,
+    "variant_allele": "T",
+    "strand": -1
+   },
+   {
+    "cdna_end": 218,
+    "cds_end": 35,
+    "sift_prediction": "deleterious_low_confidence",
+    "amino_acids": "G/D",
+    "gene_symbol": "KRAS",
+    "transcript_id": "ENST00001023996",
+    "gene_id": "ENSG00000133703",
+    "codons": "gGt/gAt",
+    "protein_end": 12,
+    "biotype": "nonsense_mediated_decay",
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "strand": -1,
+    "variant_allele": "T",
+    "cds_start": 35,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12,
+    "hgnc_id": "HGNC:6407",
+    "cdna_start": 218,
+    "impact": "MODERATE",
+    "sift_score": 0.04
+   },
+   {
+    "biotype": "nonsense_mediated_decay",
+    "protein_end": 12,
+    "transcript_id": "ENST00001084871",
+    "gene_id": "ENSG00000133703",
+    "codons": "gGt/gAt",
+    "gene_symbol": "KRAS",
+    "polyphen_prediction": "benign",
+    "amino_acids": "G/D",
+    "sift_prediction": "tolerated_low_confidence",
+    "cds_end": 35,
+    "cdna_end": 215,
+    "polyphen_score": 0.308,
+    "sift_score": 0.12,
+    "impact": "MODERATE",
+    "hgnc_id": "HGNC:6407",
+    "cdna_start": 215,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12,
+    "variant_allele": "T",
+    "cds_start": 35,
+    "strand": -1,
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ]
+   },
+   {
+    "codons": "gGt/gAt",
+    "gene_id": "ENSG00000133703",
+    "transcript_id": "ENST00001084872",
+    "gene_symbol": "KRAS",
+    "biotype": "protein_coding",
+    "domains": [
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51421"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51419"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51420"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF52540"
+     },
+     {
+      "db": "CDD",
+      "name": "cd04138"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR24070"
+     },
+     {
+      "name": "PR00449",
+      "db": "Prints"
+     },
+     {
+      "name": "PF00071",
+      "db": "Pfam"
+     },
+     {
+      "db": "Gene3D",
+      "name": 3
+     },
+     {
+      "name": "TIGR00231",
+      "db": "NCBIFAM"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00174"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00175"
+     },
+     {
+      "name": "SM00173",
+      "db": "SMART"
+     }
+    ],
+    "protein_end": 12,
+    "cds_end": 35,
+    "cdna_end": 249,
+    "amino_acids": "G/D",
+    "sift_prediction": "deleterious_low_confidence",
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12,
+    "sift_score": 0.05,
+    "impact": "MODERATE",
+    "hgnc_id": "HGNC:6407",
+    "cdna_start": 249,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "T",
+    "cds_start": 35,
+    "strand": -1
+   },
+   {
+    "impact": "MODERATE",
+    "sift_score": 0.05,
+    "hgnc_id": "HGNC:6407",
+    "cdna_start": 223,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12,
+    "variant_allele": "T",
+    "cds_start": 35,
+    "strand": -1,
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "biotype": "nonsense_mediated_decay",
+    "protein_end": 12,
+    "transcript_id": "ENST00001084873",
+    "gene_id": "ENSG00000133703",
+    "codons": "gGt/gAt",
+    "gene_symbol": "KRAS",
+    "amino_acids": "G/D",
+    "sift_prediction": "deleterious_low_confidence",
+    "cds_end": 35,
+    "cdna_end": 223
+   },
+   {
+    "cds_end": 35,
+    "cdna_end": 116,
+    "amino_acids": "G/D",
+    "sift_prediction": "deleterious_low_confidence",
+    "transcript_id": "ENST00001102901",
+    "gene_id": "ENSG00000133703",
+    "codons": "gGt/gAt",
+    "gene_symbol": "KRAS",
+    "biotype": "protein_coding",
+    "protein_end": 12,
+    "domains": [
+     {
+      "name": "PS51420",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "PS51419",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51421"
+     },
+     {
+      "name": "cd04138",
+      "db": "CDD"
+     },
+     {
+      "name": "PF00071",
+      "db": "Pfam"
+     },
+     {
+      "name": 3,
+      "db": "Gene3D"
+     },
+     {
+      "db": "NCBIFAM",
+      "name": "TIGR00231"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF52540"
+     },
+     {
+      "db": "Prints",
+      "name": "PR00449"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00173"
+     },
+     {
+      "name": "SM00176",
+      "db": "SMART"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00174"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00175"
+     },
+     {
+      "name": "PTHR24070",
+      "db": "PANTHER"
+     }
+    ],
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "strand": -1,
+    "variant_allele": "T",
+    "cds_start": 35,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12,
+    "sift_score": 0.04,
+    "impact": "MODERATE",
+    "cdna_start": 116,
+    "hgnc_id": "HGNC:6407"
+   },
+   {
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "variant_allele": "T",
+    "cds_start": 35,
+    "strand": -1,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12,
+    "cdna_start": 116,
+    "hgnc_id": "HGNC:6407",
+    "impact": "MODERATE",
+    "sift_score": 0.12,
+    "polyphen_score": 0.308,
+    "cdna_end": 116,
+    "cds_end": 35,
+    "sift_prediction": "tolerated_low_confidence",
+    "amino_acids": "G/D",
+    "polyphen_prediction": "benign",
+    "gene_symbol": "KRAS",
+    "gene_id": "ENSG00000133703",
+    "transcript_id": "ENST00001102902",
+    "codons": "gGt/gAt",
+    "protein_end": 12,
+    "biotype": "nonsense_mediated_decay"
+   },
+   {
+    "cds_end": 35,
+    "cdna_end": 249,
+    "amino_acids": "G/D",
+    "sift_prediction": "tolerated_low_confidence",
+    "gene_id": "ENSG00000133703",
+    "transcript_id": "ENST00001106839",
+    "codons": "gGt/gAt",
+    "gene_symbol": "KRAS",
+    "biotype": "protein_coding",
+    "protein_end": 12,
+    "domains": [
+     {
+      "db": "Gene3D",
+      "name": 3
+     },
+     {
+      "name": "PF00071",
+      "db": "Pfam"
+     },
+     {
+      "name": "PR00449",
+      "db": "Prints"
+     },
+     {
+      "name": "PS51419",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51421"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR24070"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00173"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00174"
+     },
+     {
+      "name": "SM00175",
+      "db": "SMART"
+     },
+     {
+      "name": "SSF52540",
+      "db": "Superfamily"
+     },
+     {
+      "name": "TIGR00231",
+      "db": "NCBIFAM"
+     },
+     {
+      "db": "NCBIFAM",
+      "name": "TIGR00231"
+     }
+    ],
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "strand": -1,
+    "variant_allele": "T",
+    "cds_start": 35,
+    "protein_start": 12,
+    "gene_symbol_source": "HGNC",
+    "sift_score": 0.1,
+    "impact": "MODERATE",
+    "cdna_start": 249,
+    "hgnc_id": "HGNC:6407"
+   },
+   {
+    "cds_end": 35,
+    "cdna_end": 249,
+    "amino_acids": "G/D",
+    "sift_prediction": "tolerated_low_confidence",
+    "transcript_id": "ENST00001106840",
+    "gene_id": "ENSG00000133703",
+    "codons": "gGt/gAt",
+    "gene_symbol": "KRAS",
+    "biotype": "protein_coding",
+    "protein_end": 12,
+    "domains": [
+     {
+      "name": "SM00173",
+      "db": "SMART"
+     },
+     {
+      "name": "PS51421",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "PTHR24070",
+      "db": "PANTHER"
+     },
+     {
+      "name": "SSF52540",
+      "db": "Superfamily"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF00071"
+     },
+     {
+      "db": "Gene3D",
+      "name": 3
+     },
+     {
+      "db": "Prints",
+      "name": "PR00449"
+     }
+    ],
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "strand": -1,
+    "variant_allele": "T",
+    "cds_start": 35,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12,
+    "sift_score": 0.06,
+    "impact": "MODERATE",
+    "hgnc_id": "HGNC:6407",
+    "cdna_start": 249
+   },
+   {
+    "sift_prediction": "deleterious_low_confidence",
+    "amino_acids": "G/D",
+    "cdna_end": 249,
+    "cds_end": 35,
+    "protein_end": 12,
+    "domains": [
+     {
+      "db": "Superfamily",
+      "name": "SSF52540"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00173"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00176"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00174"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00175"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR24070"
+     },
+     {
+      "db": "CDD",
+      "name": "cd04138"
+     },
+     {
+      "db": "Prints",
+      "name": "PR00449"
+     },
+     {
+      "name": "PF00071",
+      "db": "Pfam"
+     },
+     {
+      "name": 3,
+      "db": "Gene3D"
+     },
+     {
+      "name": "TIGR00231",
+      "db": "NCBIFAM"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51420"
+     },
+     {
+      "name": "PS51419",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "name": "PS51421",
+      "db": "PROSITE_profiles"
+     }
+    ],
+    "biotype": "protein_coding",
+    "gene_symbol": "KRAS",
+    "gene_id": "ENSG00000133703",
+    "transcript_id": "ENST00001138253",
+    "codons": "gGt/gAt",
+    "strand": -1,
+    "variant_allele": "T",
+    "cds_start": 35,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cdna_start": 249,
+    "hgnc_id": "HGNC:6407",
+    "impact": "MODERATE",
+    "sift_score": 0.04,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12
+   },
+   {
+    "sift_prediction": "deleterious_low_confidence",
+    "amino_acids": "G/D",
+    "cdna_end": 249,
+    "cds_end": 35,
+    "domains": [
+     {
+      "db": "PANTHER",
+      "name": "PTHR24070"
+     },
+     {
+      "name": "SM00174",
+      "db": "SMART"
+     },
+     {
+      "name": "SM00173",
+      "db": "SMART"
+     },
+     {
+      "db": "SMART",
+      "name": "SM00175"
+     },
+     {
+      "db": "Superfamily",
+      "name": "SSF52540"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51421"
+     },
+     {
+      "name": "PS51419",
+      "db": "PROSITE_profiles"
+     },
+     {
+      "db": "PROSITE_profiles",
+      "name": "PS51420"
+     },
+     {
+      "name": 3,
+      "db": "Gene3D"
+     },
+     {
+      "db": "NCBIFAM",
+      "name": "TIGR00231"
+     },
+     {
+      "db": "Pfam",
+      "name": "PF00071"
+     },
+     {
+      "db": "Prints",
+      "name": "PR00449"
+     },
+     {
+      "name": "cd04138",
+      "db": "CDD"
+     }
+    ],
+    "protein_end": 12,
+    "biotype": "protein_coding",
+    "gene_symbol": "KRAS",
+    "codons": "gGt/gAt",
+    "gene_id": "ENSG00000133703",
+    "transcript_id": "ENST00001138254",
+    "variant_allele": "T",
+    "strand": -1,
+    "cds_start": 35,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cdna_start": 249,
+    "hgnc_id": "HGNC:6407",
+    "impact": "MODERATE",
+    "sift_score": 0.04,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 12
+   }
+  ],
+  "strand": 1,
+  "seq_region_name": "12",
+  "most_severe_consequence": "missense_variant",
+  "allele_string": "C/T",
+  "start": 25245350,
+  "colocated_variants": [
+   {
+    "id": "COSV55497369",
+    "clinvar_somatic_classification": "Neoplasm(oncogenicity:Oncogenic);Neoplasm(oncogenicity:Oncogenic);Neoplasm(oncogenicity:Oncogenic)",
+    "start": 25245350,
+    "phenotype_or_disease": 1,
+    "end": 25245350,
+    "seq_region_name": "12",
+    "var_synonyms": {
+     "COSMIC": [
+      "COSM521"
+     ]
+    },
+    "strand": 1,
+    "somatic": 1,
+    "allele_string": "COSMIC_MUTATION"
+   },
+   {
+    "end": 25245350,
+    "phenotype_or_disease": 1,
+    "strand": 1,
+    "var_synonyms": {
+     "COSMIC": [
+      "COSM520"
+     ]
+    },
+    "seq_region_name": "12",
+    "id": "COSV55497419",
+    "start": 25245350,
+    "clinvar_somatic_classification": "Neoplasm(oncogenicity:Oncogenic);Neoplasm(oncogenicity:Oncogenic);Neoplasm(oncogenicity:Oncogenic)",
+    "allele_string": "COSMIC_MUTATION",
+    "somatic": 1
+   },
+   {
+    "somatic": 1,
+    "allele_string": "COSMIC_MUTATION",
+    "id": "COSV55497479",
+    "clinvar_somatic_classification": "Neoplasm(oncogenicity:Oncogenic);Neoplasm(oncogenicity:Oncogenic);Neoplasm(oncogenicity:Oncogenic)",
+    "start": 25245350,
+    "phenotype_or_disease": 1,
+    "end": 25245350,
+    "seq_region_name": "12",
+    "var_synonyms": {
+     "COSMIC": [
+      "COSM522"
+     ]
+    },
+    "strand": 1
+   },
+   {
+    "clin_sig_ref_allele": "C",
+    "pubmed": [
+     26900293,
+     2278970,
+     3122217,
+     12460918,
+     16434492,
+     19075190,
+     22407852,
+     22499344,
+     25032700,
+     25157968,
+     29525983,
+     17332249,
+     21079152,
+     17384584,
+     18794081,
+     19047918,
+     22235099,
+     19029981,
+     32550823,
+     19018267,
+     21975775,
+     17704260,
+     19255327,
+     19773371,
+     22683711,
+     23406027,
+     15696205,
+     16361624,
+     16618717,
+     18316791,
+     19114683,
+     19679400,
+     20921462,
+     20921465,
+     21228335,
+     32000721,
+     16474405,
+     19794967,
+     21398618,
+     23182985,
+     7773929,
+     8439212,
+     15842656,
+     17910045,
+     19358724,
+     19881948,
+     20609353,
+     20805368,
+     20949522,
+     21169357,
+     22025163,
+     22282465,
+     22897852,
+     23014527,
+     25044103,
+     26372703,
+     33076847,
+     32175330,
+     31949278,
+     33174010,
+     37160318,
+     30463544,
+     32770181,
+     31117243,
+     31836588,
+     34737598,
+     34381078,
+     37232746,
+     27872090,
+     28708103,
+     35117297,
+     33832922,
+     34027089,
+     29721857,
+     26071483,
+     36761421,
+     34117074,
+     36866106,
+     35753820,
+     33254149,
+     35638910,
+     28611940,
+     35582142,
+     29298116,
+     37713191,
+     37384296,
+     37546424,
+     38310289,
+     37164664,
+     39001385,
+     38773265,
+     39635441,
+     39507544,
+     39488539,
+     37116140,
+     40663150,
+     40295928,
+     40119186,
+     40156426,
+     40048017,
+     26037647,
+     32079091,
+     23455880,
+     22871572,
+     24642870,
+     11668624
+    ],
+    "clin_sig": [
+     "not_provided",
+     "likely_pathogenic",
+     "pathogenic",
+     "association"
+    ],
+    "allele_string": "C/A/G/T",
+    "clin_sig_allele": "T:likely_pathogenic;T:not_provided;T:association;T:pathogenic/likely_pathogenic;G:likely_pathogenic;G:pathogenic;T:pathogenic;A:pathogenic",
+    "frequencies": {
+     "T": {
+      "gnomadg_remaining": 0,
+      "gnomadg_nfe": 2.94e-05,
+      "gnomade_sas": 0,
+      "gnomadg_sas": 0,
+      "gnomadg_eas": 0,
+      "gnomade_fin": 0,
+      "gnomade_asj": 0,
+      "gnomadg_amr": 0,
+      "gnomadg_ami": 0,
+      "gnomade_nfe": 2.7e-06,
+      "gnomadg_fin": 0,
+      "gnomadg_asj": 0,
+      "gnomadg": 1.314e-05,
+      "gnomade": 2.739e-06,
+      "gnomadg_mid": 0,
+      "gnomadg_afr": 0,
+      "gnomade_mid": 0,
+      "gnomade_amr": 0,
+      "gnomade_remaining": 1.658e-05,
+      "gnomade_eas": 0,
+      "gnomade_afr": 0
+     }
+    },
+    "id": "rs121913529",
+    "clinvar_somatic_classification": "Neoplasm(oncogenicity:Oncogenic);Neoplasm(oncogenicity:Oncogenic);Neoplasm(oncogenicity:Oncogenic)",
+    "start": 25245350,
+    "seq_region_name": "12",
+    "var_synonyms": {
+     "ClinVar": [
+      "RCV000443636",
+      "RCV000441134",
+      "RCV000434342",
+      "RCV000423968",
+      "RCV000038266",
+      "VCV000045122",
+      "RCV001374446",
+      "RCV001355876",
+      "RCV000984117",
+      "RCV003539760",
+      "RCV003455987",
+      "RCV002291496",
+      "RCV000856666",
+      "RCV000662266",
+      "RCV002508117",
+      "RCV001839445",
+      "RCV001799604",
+      "RCV003327361",
+      "RCV003322589",
+      "RCV003398604",
+      "RCV004795958",
+      "RCV004668758",
+      "RCV004668725",
+      "RCV000013413",
+      "VCV000012583",
+      "RCV000013411",
+      "VCV000012582",
+      "RCV000157944",
+      "RCV000154262",
+      "RCV000150897",
+      "RCV000150896",
+      "RCV000150895",
+      "RCV000144970",
+      "RCV000144969",
+      "RCV000029216",
+      "RCV000029215",
+      "RCV000029214",
+      "RCV000022799",
+      "RCV000443973",
+      "RCV000439750",
+      "RCV000439101",
+      "RCV000433573",
+      "RCV000428010",
+      "RCV000426369",
+      "RCV000425250",
+      "RCV000417765",
+      "RCV000548006",
+      "RCV000585801",
+      "RCV000585796",
+      "RCV000272938",
+      "RCV005251035",
+      "RCV004668724",
+      "RCV005007840",
+      "RCV004018620",
+      "RCV003996396",
+      "RCV004554600",
+      "RCV004549454"
+     ],
+     "UniProt": [
+      "VAR_006840"
+     ],
+     "OMIM": [
+      190070.0026,
+      190070.0025,
+      190070.0005,
+      190070.0006
+     ],
+     "PharmGKB": [
+      "PA166154665"
+     ]
+    },
+    "strand": 1,
+    "phenotype_or_disease": 1,
+    "end": 25245350
+   }
+  ]
+ },
+ "17:7676154:G:C": {
+  "most_severe_consequence": "missense_variant",
+  "colocated_variants": [
+   {
+    "start": 7676154,
+    "clinvar_somatic_classification": "Neoplasm(oncogenicity:Benign)",
+    "id": "CM961374",
+    "end": 7676154,
+    "phenotype_or_disease": 1,
+    "strand": 1,
+    "seq_region_name": "17",
+    "allele_string": "HGMD_MUTATION"
+   },
+   {
+    "somatic": 1,
+    "allele_string": "COSMIC_MUTATION",
+    "start": 7676154,
+    "clinvar_somatic_classification": "Neoplasm(oncogenicity:Benign)",
+    "id": "COSV52666208",
+    "strand": 1,
+    "var_synonyms": {
+     "COSMIC": [
+      "COSM250061"
+     ]
+    },
+    "seq_region_name": "17",
+    "end": 7676154,
+    "phenotype_or_disease": 1
+   },
+   {
+    "allele_string": "COSMIC_MUTATION",
+    "somatic": 1,
+    "seq_region_name": "17",
+    "var_synonyms": {
+     "COSMIC": [
+      "COSM45985"
+     ]
+    },
+    "strand": 1,
+    "phenotype_or_disease": 1,
+    "end": 7676154,
+    "id": "COSV53098660",
+    "clinvar_somatic_classification": "Neoplasm(oncogenicity:Benign)",
+    "start": 7676154
+   },
+   {
+    "clin_sig_ref_allele": "G",
+    "allele_string": "G/A/C/T",
+    "clin_sig_allele": "C:pathogenic;T:conflicting_classifications_of_pathogenicity;T:uncertain_significance;T:benign;A:uncertain_significance;A:likely_benign;T:likely_benign;C:benign",
+    "frequencies": {
+     "C": {
+      "gnomadg_sas": 0.5231,
+      "gnomadg_eas": 0.5756,
+      "gnomade_sas": 0.5066,
+      "gnomadg_amr": 0.6995,
+      "gnomade_fin": 0.7326,
+      "gnomade_asj": 0.7194,
+      "gnomadg_ami": 0.67,
+      "gnomade_nfe": 0.7477,
+      "gnomadg_fin": 0.7357,
+      "gnomadg_remaining": 0.6521,
+      "af": 0.5429,
+      "amr": 0.683,
+      "gnomadg_nfe": 0.745,
+      "gnomade_eas": 0.6049,
+      "gnomade_remaining": 0.6953,
+      "eur": 0.7147,
+      "eas": 0.5863,
+      "gnomade_afr": 0.3758,
+      "gnomadg": 0.6268,
+      "gnomadg_asj": 0.7206,
+      "gnomade_mid": 0.6035,
+      "gnomadg_mid": 0.6463,
+      "gnomadg_afr": 0.3866,
+      "gnomade": 0.7163,
+      "afr": 0.3313,
+      "sas": 0.5082,
+      "gnomade_amr": 0.7143
+     }
+    },
+    "pubmed": [
+     25741868,
+     30409984,
+     34131278,
+     23267696,
+     26451011,
+     31818908,
+     24033266,
+     24728327,
+     24944790,
+     21708280,
+     19890662,
+     21514219,
+     23946381,
+     28652652,
+     30551681,
+     34540891,
+     22879966,
+     22992668,
+     23820649,
+     27277665,
+     27716216,
+     25214541,
+     25719551,
+     20599859,
+     28827732,
+     30337837,
+     30793520,
+     30988702,
+     26690118,
+     20003265,
+     35566612,
+     26873362,
+     23757202,
+     33262486,
+     30781715,
+     24491308,
+     32287273,
+     32338278,
+     18805939,
+     18854777,
+     30616520,
+     30937706,
+     18191955,
+     23168575,
+     18298806,
+     22215955,
+     22655231,
+     24084248,
+     29193749,
+     27871254,
+     26870349,
+     16465622,
+     16857995,
+     19822020,
+     27415837,
+     27588484,
+     29484706,
+     19911060,
+     20855462,
+     25479941,
+     33941312,
+     18640487,
+     19470478,
+     21779510,
+     24654968,
+     26382048,
+     26867771,
+     30956778,
+     34618298,
+     21589938,
+     23906684,
+     18978339,
+     30139066,
+     30807515,
+     32651972,
+     28881764,
+     18547414,
+     18715757,
+     18830263,
+     19826048,
+     23072573,
+     32257953,
+     20638924,
+     20847277,
+     21897271,
+     27618021,
+     28348449,
+     32295184,
+     19426493,
+     19657586,
+     20452958,
+     21841506,
+     24820515,
+     27246533,
+     21533266,
+     24534481,
+     32535722,
+     31821471,
+     19276375,
+     18678618,
+     32708070,
+     22703879,
+     28415781,
+     29458332,
+     26900293,
+     33942220,
+     24818791,
+     27376129,
+     25203442,
+     32492903,
+     34077778,
+     21402718,
+     28324443,
+     2421803
+    ],
+    "clin_sig": [
+     "uncertain_significance",
+     "benign",
+     "likely_benign",
+     "pathogenic"
+    ],
+    "clinvar_somatic_classification": "Neoplasm(oncogenicity:Benign)",
+    "start": 7676154,
+    "id": "rs1042522",
+    "seq_region_name": "17",
+    "var_synonyms": {
+     "PharmGKB": [
+      "PA166155173"
+     ],
+     "OMIM": [
+      191170.0005
+     ],
+     "ClinVar": [
+      "RCV004950256",
+      "RCV004998321",
+      "RCV004745241",
+      "RCV004668715",
+      "RCV002225263",
+      "RCV001255631",
+      "RCV002510562",
+      "RCV002496335",
+      "RCV000013144",
+      "VCV000012351",
+      "RCV000300782",
+      "RCV000079202",
+      "RCV000144668",
+      "RCV000034639",
+      "RCV000132165",
+      "RCV001071888",
+      "VCV000864652",
+      "RCV001527080",
+      "RCV000152112",
+      "VCV000165560",
+      "RCV000164487",
+      "VCV000185120",
+      "RCV000227427"
+     ],
+     "UniProt": [
+      "VAR_005856"
+     ]
+    },
+    "strand": 1,
+    "phenotype_or_disease": 1,
+    "end": 7676154
+   }
+  ],
+  "start": 7676154,
+  "allele_string": "G/C",
+  "transcript_consequences": [
+   {
+    "impact": "MODERATE",
+    "sift_score": 0.14,
+    "hgnc_id": "HGNC:11998",
+    "cdna_start": 357,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 72,
+    "cds_start": 215,
+    "variant_allele": "C",
+    "strand": -1,
+    "canonical": 1,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "biotype": "protein_coding",
+    "protein_end": 72,
+    "domains": [
+     {
+      "name": "2gs0",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "2ly4",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6rz3",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6xre",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7xzz"
+     },
+     {
+      "name": "7xzz",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7xzz"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7xzz"
+     },
+     {
+      "name": "8r1f",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8r1g"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8r1g"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9cht"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r04"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r04"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r04"
+     },
+     {
+      "name": "9r04",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2m"
+     },
+     {
+      "name": "9r2m",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9r2m",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2m"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2p"
+     },
+     {
+      "name": "9r2p",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2p"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2p"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2q"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2q"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2q"
+     },
+     {
+      "name": "9r2q",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9r2q",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "name": "PTHR11447",
+      "db": "PANTHER"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "gene_id": "ENSG00000141510",
+    "transcript_id": "ENST00000269305",
+    "codons": "cCc/cGc",
+    "gene_symbol": "TP53",
+    "polyphen_prediction": "benign",
+    "amino_acids": "P/R",
+    "sift_prediction": "tolerated",
+    "cds_end": 215,
+    "cdna_end": 357,
+    "polyphen_score": 0.047
+   },
+   {
+    "protein_start": 72,
+    "gene_symbol_source": "HGNC",
+    "sift_score": 0.11,
+    "impact": "MODERATE",
+    "hgnc_id": "HGNC:11998",
+    "cdna_start": 215,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "C",
+    "cds_start": 215,
+    "strand": -1,
+    "gene_id": "ENSG00000141510",
+    "transcript_id": "ENST00000359597",
+    "codons": "cCc/cGc",
+    "gene_symbol": "TP53",
+    "biotype": "protein_coding",
+    "protein_end": 72,
+    "domains": [
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "PTHR11447",
+      "db": "PANTHER"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     }
+    ],
+    "cds_end": 215,
+    "cdna_end": 215,
+    "polyphen_score": 0.228,
+    "polyphen_prediction": "benign",
+    "amino_acids": "P/R",
+    "sift_prediction": "tolerated"
+   },
+   {
+    "polyphen_score": 0.382,
+    "cdna_end": 215,
+    "cds_end": 215,
+    "sift_prediction": "tolerated",
+    "amino_acids": "P/R",
+    "polyphen_prediction": "benign",
+    "gene_symbol": "TP53",
+    "transcript_id": "ENST00000413465",
+    "codons": "cCc/cGc",
+    "gene_id": "ENSG00000141510",
+    "domains": [
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "name": "PTHR11447",
+      "db": "PANTHER"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "protein_end": 72,
+    "biotype": "protein_coding",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "C",
+    "cds_start": 215,
+    "strand": -1,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 72,
+    "cdna_start": 215,
+    "hgnc_id": "HGNC:11998",
+    "sift_score": 0.06,
+    "impact": "MODERATE"
+   },
+   {
+    "strand": -1,
+    "variant_allele": "C",
+    "cds_start": 215,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "impact": "MODERATE",
+    "sift_score": 0.09,
+    "cdna_start": 405,
+    "hgnc_id": "HGNC:11998",
+    "protein_start": 72,
+    "gene_symbol_source": "HGNC",
+    "amino_acids": "P/R",
+    "polyphen_prediction": "benign",
+    "sift_prediction": "tolerated",
+    "cds_end": 215,
+    "polyphen_score": 0.133,
+    "cdna_end": 405,
+    "biotype": "protein_coding",
+    "protein_end": 72,
+    "domains": [
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR11447"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "transcript_id": "ENST00000420246",
+    "gene_id": "ENSG00000141510",
+    "codons": "cCc/cGc",
+    "gene_symbol": "TP53"
+   },
+   {
+    "gene_id": "ENSG00000141510",
+    "codons": "cCc/cGc",
+    "transcript_id": "ENST00000445888",
+    "gene_symbol": "TP53",
+    "biotype": "protein_coding",
+    "domains": [
+     {
+      "name": "2gs0",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "2ly4"
+     },
+     {
+      "name": "6rz3",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6xre",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "7xzz",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7xzz"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7xzz"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7xzz"
+     },
+     {
+      "name": "8r1f",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "8r1g",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8r1g"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9cht"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r04"
+     },
+     {
+      "name": "9r04",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r04"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r04"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2m"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2m"
+     },
+     {
+      "name": "9r2m",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2m"
+     },
+     {
+      "name": "9r2p",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2p"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2p"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2p"
+     },
+     {
+      "name": "9r2q",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9r2q",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2q"
+     },
+     {
+      "name": "9r2q",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2q"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "name": "PTHR11447",
+      "db": "PANTHER"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "protein_end": 72,
+    "cds_end": 215,
+    "cdna_end": 402,
+    "polyphen_score": 0.047,
+    "polyphen_prediction": "benign",
+    "amino_acids": "P/R",
+    "sift_prediction": "tolerated",
+    "protein_start": 72,
+    "gene_symbol_source": "HGNC",
+    "sift_score": 0.14,
+    "impact": "MODERATE",
+    "hgnc_id": "HGNC:11998",
+    "cdna_start": 402,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "strand": -1,
+    "variant_allele": "C",
+    "cds_start": 215
+   },
+   {
+    "protein_end": 72,
+    "domains": [
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR11447"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "biotype": "protein_coding",
+    "gene_symbol": "TP53",
+    "transcript_id": "ENST00000455263",
+    "gene_id": "ENSG00000141510",
+    "codons": "cCc/cGc",
+    "sift_prediction": "tolerated",
+    "amino_acids": "P/R",
+    "polyphen_prediction": "benign",
+    "polyphen_score": 0,
+    "cdna_end": 405,
+    "cds_end": 215,
+    "cdna_start": 405,
+    "hgnc_id": "HGNC:11998",
+    "sift_score": 0.1,
+    "impact": "MODERATE",
+    "protein_start": 72,
+    "gene_symbol_source": "HGNC",
+    "variant_allele": "C",
+    "cds_start": 215,
+    "strand": -1,
+    "consequence_terms": [
+     "missense_variant"
+    ]
+   },
+   {
+    "protein_start": 72,
+    "gene_symbol_source": "HGNC",
+    "impact": "MODERATE",
+    "sift_score": 0.14,
+    "cdna_start": 508,
+    "hgnc_id": "HGNC:11998",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "C",
+    "cds_start": 215,
+    "strand": -1,
+    "transcript_id": "ENST00000503591",
+    "gene_id": "ENSG00000141510",
+    "codons": "cCc/cGc",
+    "gene_symbol": "TP53",
+    "biotype": "protein_coding",
+    "protein_end": 72,
+    "domains": [
+     {
+      "db": "ENSP_mappings",
+      "name": "2gs0"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "2ly4"
+     },
+     {
+      "name": "6rz3",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "6xre",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7xzz"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7xzz"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7xzz"
+     },
+     {
+      "name": "7xzz",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8r1f"
+     },
+     {
+      "name": "8r1g",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8r1g"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9cht"
+     },
+     {
+      "name": "9r04",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9r04",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r04"
+     },
+     {
+      "name": "9r04",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9r2m",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9r2m",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2m"
+     },
+     {
+      "name": "9r2m",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9r2p",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2p"
+     },
+     {
+      "name": "9r2p",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2p"
+     },
+     {
+      "name": "9r2q",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9r2q",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2q"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2q"
+     },
+     {
+      "name": "9r2q",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "name": "PTHR11447",
+      "db": "PANTHER"
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     }
+    ],
+    "cds_end": 215,
+    "polyphen_score": 0.047,
+    "cdna_end": 508,
+    "amino_acids": "P/R",
+    "polyphen_prediction": "benign",
+    "sift_prediction": "tolerated"
+   },
+   {
+    "hgnc_id": "HGNC:11998",
+    "biotype": "protein_coding",
+    "impact": "MODIFIER",
+    "gene_symbol": "TP53",
+    "gene_id": "ENSG00000141510",
+    "transcript_id": "ENST00000504290",
+    "gene_symbol_source": "HGNC",
+    "variant_allele": "C",
+    "strand": -1,
+    "consequence_terms": [
+     "upstream_gene_variant"
+    ],
+    "distance": 661
+   },
+   {
+    "transcript_id": "ENST00000504937",
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000141510",
+    "gene_symbol": "TP53",
+    "biotype": "protein_coding",
+    "impact": "MODIFIER",
+    "hgnc_id": "HGNC:11998",
+    "distance": 661,
+    "consequence_terms": [
+     "upstream_gene_variant"
+    ],
+    "variant_allele": "C",
+    "strand": -1
+   },
+   {
+    "variant_allele": "C",
+    "strand": -1,
+    "consequence_terms": [
+     "non_coding_transcript_exon_variant"
+    ],
+    "cdna_end": 471,
+    "biotype": "retained_intron",
+    "impact": "MODIFIER",
+    "cdna_start": 471,
+    "hgnc_id": "HGNC:11998",
+    "transcript_id": "ENST00000505014",
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000141510",
+    "gene_symbol": "TP53"
+   },
+   {
+    "protein_start": 72,
+    "gene_symbol_source": "HGNC",
+    "sift_score": 0.14,
+    "impact": "MODERATE",
+    "hgnc_id": "HGNC:11998",
+    "cdna_start": 497,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "C",
+    "strand": -1,
+    "cds_start": 215,
+    "codons": "cCc/cGc",
+    "gene_id": "ENSG00000141510",
+    "transcript_id": "ENST00000508793",
+    "gene_symbol": "TP53",
+    "biotype": "protein_coding",
+    "domains": [
+     {
+      "name": "2gs0",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "2ly4"
+     },
+     {
+      "name": "6rz3",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "6xre"
+     },
+     {
+      "name": "7xzz",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7xzz"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7xzz"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "7xzz"
+     },
+     {
+      "name": "8r1f",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8r1g"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "8r1g"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9cht"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r04"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r04"
+     },
+     {
+      "name": "9r04",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9r04",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9r2m",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2m"
+     },
+     {
+      "name": "9r2m",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9r2m",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2p"
+     },
+     {
+      "name": "9r2p",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2p"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2p"
+     },
+     {
+      "name": "9r2q",
+      "db": "ENSP_mappings"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2q"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "9r2q"
+     },
+     {
+      "name": "9r2q",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "9r2q",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "name": "PTHR11447",
+      "db": "PANTHER"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     }
+    ],
+    "protein_end": 72,
+    "cds_end": 215,
+    "cdna_end": 497,
+    "polyphen_score": 0.047,
+    "polyphen_prediction": "benign",
+    "amino_acids": "P/R",
+    "sift_prediction": "tolerated"
+   },
+   {
+    "gene_id": "ENSG00000141510",
+    "gene_symbol_source": "HGNC",
+    "transcript_id": "ENST00000509690",
+    "gene_symbol": "TP53",
+    "biotype": "protein_coding",
+    "impact": "MODIFIER",
+    "hgnc_id": "HGNC:11998",
+    "consequence_terms": [
+     "intron_variant"
+    ],
+    "strand": -1,
+    "variant_allele": "C"
+   },
+   {
+    "variant_allele": "C",
+    "strand": -1,
+    "distance": 661,
+    "consequence_terms": [
+     "upstream_gene_variant"
+    ],
+    "biotype": "protein_coding",
+    "impact": "MODIFIER",
+    "hgnc_id": "HGNC:11998",
+    "gene_symbol_source": "HGNC",
+    "transcript_id": "ENST00000510385",
+    "gene_id": "ENSG00000141510",
+    "gene_symbol": "TP53"
+   },
+   {
+    "transcript_id": "ENST00000514944",
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000141510",
+    "gene_symbol": "TP53",
+    "impact": "MODIFIER",
+    "biotype": "protein_coding",
+    "hgnc_id": "HGNC:11998",
+    "consequence_terms": [
+     "intron_variant"
+    ],
+    "variant_allele": "C",
+    "strand": -1
+   },
+   {
+    "variant_allele": "C",
+    "strand": -1,
+    "distance": 1035,
+    "consequence_terms": [
+     "upstream_gene_variant"
+    ],
+    "hgnc_id": "HGNC:11998",
+    "impact": "MODIFIER",
+    "biotype": "protein_coding_CDS_not_defined",
+    "gene_symbol": "TP53",
+    "gene_id": "ENSG00000141510",
+    "gene_symbol_source": "HGNC",
+    "transcript_id": "ENST00000574684"
+   },
+   {
+    "protein_end": 72,
+    "domains": [
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "name": "PTHR11447",
+      "db": "PANTHER"
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     }
+    ],
+    "biotype": "protein_coding",
+    "gene_symbol": "TP53",
+    "gene_id": "ENSG00000141510",
+    "codons": "cCc/cGc",
+    "transcript_id": "ENST00000576024",
+    "sift_prediction": "tolerated",
+    "amino_acids": "P/R",
+    "cdna_end": 405,
+    "cds_end": 215,
+    "hgnc_id": "HGNC:11998",
+    "cdna_start": 405,
+    "impact": "MODERATE",
+    "sift_score": 0.1,
+    "protein_start": 72,
+    "gene_symbol_source": "HGNC",
+    "variant_allele": "C",
+    "cds_start": 215,
+    "strand": -1,
+    "consequence_terms": [
+     "missense_variant"
+    ]
+   },
+   {
+    "gene_symbol_source": "HGNC",
+    "protein_start": 72,
+    "sift_score": 0.12,
+    "impact": "MODERATE",
+    "hgnc_id": "HGNC:11998",
+    "cdna_start": 405,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "strand": -1,
+    "variant_allele": "C",
+    "cds_start": 215,
+    "gene_id": "ENSG00000141510",
+    "codons": "cCc/cGc",
+    "transcript_id": "ENST00000604348",
+    "gene_symbol": "TP53",
+    "biotype": "protein_coding",
+    "protein_end": 72,
+    "domains": [
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR11447"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "cds_end": 215,
+    "cdna_end": 405,
+    "polyphen_score": 0.135,
+    "polyphen_prediction": "benign",
+    "amino_acids": "P/R",
+    "sift_prediction": "tolerated"
+   },
+   {
+    "cds_end": 98,
+    "polyphen_score": 0.047,
+    "cdna_end": 465,
+    "amino_acids": "P/R",
+    "polyphen_prediction": "benign",
+    "sift_prediction": "deleterious",
+    "transcript_id": "ENST00000610292",
+    "gene_id": "ENSG00000141510",
+    "codons": "cCc/cGc",
+    "gene_symbol": "TP53",
+    "biotype": "protein_coding",
+    "protein_end": 33,
+    "domains": [
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     },
+     {
+      "name": "PTHR11447",
+      "db": "PANTHER"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     }
+    ],
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cds_start": 98,
+    "variant_allele": "C",
+    "strand": -1,
+    "protein_start": 33,
+    "gene_symbol_source": "HGNC",
+    "sift_score": 0.03,
+    "impact": "MODERATE",
+    "cdna_start": 465,
+    "hgnc_id": "HGNC:11998"
+   },
+   {
+    "gene_symbol_source": "HGNC",
+    "protein_start": 33,
+    "cdna_start": 348,
+    "hgnc_id": "HGNC:11998",
+    "sift_score": 0.08,
+    "impact": "MODERATE",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "C",
+    "strand": -1,
+    "cds_start": 98,
+    "gene_symbol": "TP53",
+    "transcript_id": "ENST00000610538",
+    "gene_id": "ENSG00000141510",
+    "codons": "cCc/cGc",
+    "protein_end": 33,
+    "domains": [
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "name": "PTHR11447",
+      "db": "PANTHER"
+     },
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     }
+    ],
+    "biotype": "protein_coding",
+    "polyphen_score": 0,
+    "cdna_end": 348,
+    "cds_end": 98,
+    "sift_prediction": "tolerated",
+    "amino_acids": "P/R",
+    "polyphen_prediction": "benign"
+   },
+   {
+    "gene_id": "ENSG00000141510",
+    "gene_symbol_source": "HGNC",
+    "transcript_id": "ENST00000610623",
+    "gene_symbol": "TP53",
+    "impact": "MODIFIER",
+    "biotype": "protein_coding",
+    "hgnc_id": "HGNC:11998",
+    "consequence_terms": [
+     "upstream_gene_variant"
+    ],
+    "distance": 661,
+    "strand": -1,
+    "variant_allele": "C"
+   },
+   {
+    "gene_symbol": "TP53",
+    "gene_symbol_source": "HGNC",
+    "transcript_id": "ENST00000618944",
+    "gene_id": "ENSG00000141510",
+    "hgnc_id": "HGNC:11998",
+    "biotype": "protein_coding",
+    "impact": "MODIFIER",
+    "distance": 661,
+    "consequence_terms": [
+     "upstream_gene_variant"
+    ],
+    "variant_allele": "C",
+    "strand": -1
+   },
+   {
+    "variant_allele": "C",
+    "strand": -1,
+    "consequence_terms": [
+     "upstream_gene_variant"
+    ],
+    "distance": 661,
+    "biotype": "protein_coding",
+    "impact": "MODIFIER",
+    "hgnc_id": "HGNC:11998",
+    "gene_symbol_source": "HGNC",
+    "gene_id": "ENSG00000141510",
+    "transcript_id": "ENST00000619186",
+    "gene_symbol": "TP53"
+   },
+   {
+    "polyphen_prediction": "benign",
+    "amino_acids": "P/R",
+    "sift_prediction": "deleterious",
+    "cds_end": 98,
+    "cdna_end": 351,
+    "polyphen_score": 0.047,
+    "biotype": "protein_coding",
+    "domains": [
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR11447"
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     }
+    ],
+    "protein_end": 33,
+    "transcript_id": "ENST00000619485",
+    "gene_id": "ENSG00000141510",
+    "codons": "cCc/cGc",
+    "gene_symbol": "TP53",
+    "strand": -1,
+    "variant_allele": "C",
+    "cds_start": 98,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "impact": "MODERATE",
+    "sift_score": 0.03,
+    "hgnc_id": "HGNC:11998",
+    "cdna_start": 351,
+    "protein_start": 33,
+    "gene_symbol_source": "HGNC"
+   },
+   {
+    "polyphen_prediction": "benign",
+    "amino_acids": "P/R",
+    "sift_prediction": "deleterious",
+    "cds_end": 98,
+    "cdna_end": 405,
+    "polyphen_score": 0.047,
+    "biotype": "protein_coding",
+    "protein_end": 33,
+    "domains": [
+     {
+      "db": "ENSP_mappings",
+      "name": "AF"
+     },
+     {
+      "name": "PTHR11447",
+      "db": "PANTHER"
+     },
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     }
+    ],
+    "codons": "cCc/cGc",
+    "gene_id": "ENSG00000141510",
+    "transcript_id": "ENST00000620739",
+    "gene_symbol": "TP53",
+    "strand": -1,
+    "variant_allele": "C",
+    "cds_start": 98,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "impact": "MODERATE",
+    "sift_score": 0.03,
+    "hgnc_id": "HGNC:11998",
+    "cdna_start": 405,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 33
+   },
+   {
+    "cdna_end": 348,
+    "polyphen_score": 0.133,
+    "cds_end": 98,
+    "sift_prediction": "tolerated",
+    "polyphen_prediction": "benign",
+    "amino_acids": "P/R",
+    "gene_symbol": "TP53",
+    "gene_id": "ENSG00000141510",
+    "codons": "cCc/cGc",
+    "transcript_id": "ENST00000622645",
+    "protein_end": 33,
+    "domains": [
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR11447"
+     },
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     }
+    ],
+    "biotype": "protein_coding",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "C",
+    "strand": -1,
+    "cds_start": 98,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 33,
+    "hgnc_id": "HGNC:11998",
+    "cdna_start": 348,
+    "sift_score": 0.08,
+    "impact": "MODERATE"
+   },
+   {
+    "gene_symbol_source": "HGNC",
+    "protein_start": 33,
+    "cdna_start": 358,
+    "hgnc_id": "HGNC:11998",
+    "sift_score": 0.01,
+    "impact": "MODERATE",
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "variant_allele": "C",
+    "strand": -1,
+    "cds_start": 98,
+    "gene_symbol": "TP53",
+    "codons": "cCc/cGc",
+    "transcript_id": "ENST00000635293",
+    "gene_id": "ENSG00000141510",
+    "protein_end": 33,
+    "domains": [
+     {
+      "name": "AF",
+      "db": "ENSP_mappings"
+     }
+    ],
+    "biotype": "nonsense_mediated_decay",
+    "polyphen_score": 0.17,
+    "cdna_end": 358,
+    "cds_end": 98,
+    "sift_prediction": "deleterious_low_confidence",
+    "amino_acids": "P/R",
+    "polyphen_prediction": "benign"
+   },
+   {
+    "cdna_end": 478,
+    "cds_end": 98,
+    "sift_prediction": "tolerated",
+    "amino_acids": "P/R",
+    "gene_symbol": "TP53",
+    "gene_id": "ENSG00000141510",
+    "codons": "cCc/cGc",
+    "transcript_id": "ENST00000714356",
+    "domains": [
+     {
+      "db": "PANTHER",
+      "name": "PTHR11447"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     }
+    ],
+    "protein_end": 33,
+    "biotype": "protein_coding",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "C",
+    "cds_start": 98,
+    "strand": -1,
+    "protein_start": 33,
+    "gene_symbol_source": "HGNC",
+    "cdna_start": 478,
+    "hgnc_id": "HGNC:11998",
+    "impact": "MODERATE",
+    "sift_score": 0.05
+   },
+   {
+    "protein_end": 72,
+    "domains": [
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "name": "PTHR11447",
+      "db": "PANTHER"
+     }
+    ],
+    "biotype": "protein_coding",
+    "gene_symbol": "TP53",
+    "gene_id": "ENSG00000141510",
+    "transcript_id": "ENST00000714357",
+    "codons": "cCc/cGc",
+    "sift_prediction": "tolerated",
+    "polyphen_prediction": "benign",
+    "amino_acids": "P/R",
+    "cdna_end": 285,
+    "polyphen_score": 0.047,
+    "cds_end": 215,
+    "hgnc_id": "HGNC:11998",
+    "cdna_start": 285,
+    "sift_score": 0.14,
+    "impact": "MODERATE",
+    "protein_start": 72,
+    "gene_symbol_source": "HGNC",
+    "variant_allele": "C",
+    "strand": -1,
+    "cds_start": 215,
+    "consequence_terms": [
+     "missense_variant"
+    ]
+   },
+   {
+    "consequence_terms": [
+     "3_prime_UTR_variant",
+     "NMD_transcript_variant"
+    ],
+    "cdna_end": 335,
+    "strand": -1,
+    "variant_allele": "C",
+    "transcript_id": "ENST00000714358",
+    "gene_id": "ENSG00000141510",
+    "gene_symbol_source": "HGNC",
+    "gene_symbol": "TP53",
+    "biotype": "nonsense_mediated_decay",
+    "impact": "MODIFIER",
+    "cdna_start": 335,
+    "hgnc_id": "HGNC:11998"
+   },
+   {
+    "gene_symbol_source": "HGNC",
+    "protein_start": 72,
+    "impact": "MODERATE",
+    "sift_score": 0.14,
+    "cdna_start": 332,
+    "hgnc_id": "HGNC:11998",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cds_start": 215,
+    "variant_allele": "C",
+    "strand": -1,
+    "gene_id": "ENSG00000141510",
+    "transcript_id": "ENST00000714359",
+    "codons": "cCc/cGc",
+    "gene_symbol": "TP53",
+    "biotype": "protein_coding",
+    "domains": [
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR11447"
+     }
+    ],
+    "protein_end": 72,
+    "cds_end": 215,
+    "polyphen_score": 0.047,
+    "cdna_end": 332,
+    "amino_acids": "P/R",
+    "polyphen_prediction": "benign",
+    "sift_prediction": "tolerated"
+   },
+   {
+    "gene_symbol": "TP53",
+    "codons": "cCc/cGc",
+    "gene_id": "ENSG00000141510",
+    "transcript_id": "ENST00000714408",
+    "protein_end": 72,
+    "domains": [
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR11447"
+     }
+    ],
+    "biotype": "protein_coding",
+    "cdna_end": 405,
+    "cds_end": 215,
+    "sift_prediction": "tolerated",
+    "amino_acids": "P/R",
+    "gene_symbol_source": "HGNC",
+    "protein_start": 72,
+    "hgnc_id": "HGNC:11998",
+    "cdna_start": 405,
+    "impact": "MODERATE",
+    "sift_score": 0.07,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "C",
+    "strand": -1,
+    "cds_start": 215
+   },
+   {
+    "cdna_end": 405,
+    "cds_end": 215,
+    "sift_prediction": "tolerated",
+    "amino_acids": "P/R",
+    "gene_symbol": "TP53",
+    "gene_id": "ENSG00000141510",
+    "codons": "cCc/cGc",
+    "transcript_id": "ENST00000714409",
+    "protein_end": 72,
+    "domains": [
+     {
+      "db": "PANTHER",
+      "name": "PTHR11447"
+     },
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     }
+    ],
+    "biotype": "protein_coding",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "C",
+    "strand": -1,
+    "cds_start": 215,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 72,
+    "hgnc_id": "HGNC:11998",
+    "cdna_start": 405,
+    "sift_score": 0.09,
+    "impact": "MODERATE"
+   },
+   {
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cds_start": 215,
+    "variant_allele": "C",
+    "strand": -1,
+    "protein_start": 72,
+    "gene_symbol_source": "HGNC",
+    "impact": "MODERATE",
+    "sift_score": 0.14,
+    "hgnc_id": "HGNC:11998",
+    "cdna_start": 310,
+    "cds_end": 215,
+    "cdna_end": 310,
+    "polyphen_score": 0.047,
+    "polyphen_prediction": "benign",
+    "amino_acids": "P/R",
+    "sift_prediction": "tolerated",
+    "transcript_id": "ENST00000905353",
+    "gene_id": "ENSG00000141510",
+    "codons": "cCc/cGc",
+    "gene_symbol": "TP53",
+    "biotype": "protein_coding",
+    "domains": [
+     {
+      "db": "PANTHER",
+      "name": "PTHR11447"
+     },
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     }
+    ],
+    "protein_end": 72
+   },
+   {
+    "cds_end": 215,
+    "polyphen_score": 0.047,
+    "cdna_end": 359,
+    "amino_acids": "P/R",
+    "polyphen_prediction": "benign",
+    "sift_prediction": "tolerated",
+    "gene_id": "ENSG00000141510",
+    "transcript_id": "ENST00000923566",
+    "codons": "cCc/cGc",
+    "gene_symbol": "TP53",
+    "biotype": "protein_coding",
+    "protein_end": 72,
+    "domains": [
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "name": "PTHR11447",
+      "db": "PANTHER"
+     }
+    ],
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "cds_start": 215,
+    "variant_allele": "C",
+    "strand": -1,
+    "gene_symbol_source": "HGNC",
+    "protein_start": 72,
+    "impact": "MODERATE",
+    "sift_score": 0.14,
+    "cdna_start": 359,
+    "hgnc_id": "HGNC:11998"
+   },
+   {
+    "gene_symbol_source": "HGNC",
+    "protein_start": 72,
+    "hgnc_id": "HGNC:11998",
+    "cdna_start": 494,
+    "sift_score": 0.14,
+    "impact": "MODERATE",
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "strand": -1,
+    "variant_allele": "C",
+    "cds_start": 215,
+    "gene_symbol": "TP53",
+    "codons": "cCc/cGc",
+    "transcript_id": "ENST00000923567",
+    "gene_id": "ENSG00000141510",
+    "protein_end": 72,
+    "domains": [
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "db": "MobiDB_lite",
+      "name": "mobidb"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR11447"
+     }
+    ],
+    "biotype": "protein_coding",
+    "cdna_end": 494,
+    "polyphen_score": 0.047,
+    "cds_end": 215,
+    "sift_prediction": "tolerated",
+    "polyphen_prediction": "benign",
+    "amino_acids": "P/R"
+   },
+   {
+    "sift_score": 0.14,
+    "impact": "MODERATE",
+    "cdna_start": 399,
+    "hgnc_id": "HGNC:11998",
+    "gene_symbol_source": "HGNC",
+    "protein_start": 72,
+    "variant_allele": "C",
+    "cds_start": 215,
+    "strand": -1,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "biotype": "protein_coding",
+    "protein_end": 72,
+    "domains": [
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR11447"
+     }
+    ],
+    "transcript_id": "ENST00000923568",
+    "gene_id": "ENSG00000141510",
+    "codons": "cCc/cGc",
+    "gene_symbol": "TP53",
+    "amino_acids": "P/R",
+    "polyphen_prediction": "benign",
+    "sift_prediction": "tolerated",
+    "cds_end": 215,
+    "polyphen_score": 0.047,
+    "cdna_end": 399
+   },
+   {
+    "gene_symbol_source": "HGNC",
+    "protein_start": 72,
+    "cdna_start": 398,
+    "hgnc_id": "HGNC:11998",
+    "impact": "MODERATE",
+    "sift_score": 0.14,
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "C",
+    "strand": -1,
+    "cds_start": 215,
+    "gene_symbol": "TP53",
+    "transcript_id": "ENST00000923569",
+    "gene_id": "ENSG00000141510",
+    "codons": "cCc/cGc",
+    "domains": [
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "db": "PANTHER",
+      "name": "PTHR11447"
+     }
+    ],
+    "protein_end": 72,
+    "biotype": "protein_coding",
+    "polyphen_score": 0.047,
+    "cdna_end": 398,
+    "cds_end": 215,
+    "sift_prediction": "tolerated",
+    "amino_acids": "P/R",
+    "polyphen_prediction": "benign"
+   },
+   {
+    "consequence_terms": [
+     "missense_variant"
+    ],
+    "variant_allele": "C",
+    "strand": -1,
+    "cds_start": 215,
+    "protein_start": 72,
+    "gene_symbol_source": "HGNC",
+    "impact": "MODERATE",
+    "sift_score": 0.14,
+    "hgnc_id": "HGNC:11998",
+    "cdna_start": 405,
+    "cds_end": 215,
+    "cdna_end": 405,
+    "amino_acids": "P/R",
+    "sift_prediction": "tolerated",
+    "gene_id": "ENSG00000141510",
+    "transcript_id": "ENST00000949117",
+    "codons": "cCc/cGc",
+    "gene_symbol": "TP53",
+    "biotype": "protein_coding",
+    "protein_end": 72,
+    "domains": [
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "name": "mobidb",
+      "db": "MobiDB_lite"
+     },
+     {
+      "name": "PTHR11447",
+      "db": "PANTHER"
+     }
+    ]
+   },
+   {
+    "variant_allele": "C",
+    "strand": -1,
+    "cds_start": 215,
+    "consequence_terms": [
+     "missense_variant",
+     "NMD_transcript_variant"
+    ],
+    "sift_score": 0.09,
+    "impact": "MODERATE",
+    "cdna_start": 297,
+    "hgnc_id": "HGNC:11998",
+    "gene_symbol_source": "HGNC",
+    "protein_start": 72,
+    "amino_acids": "P/R",
+    "polyphen_prediction": "benign",
+    "sift_prediction": "tolerated",
+    "cds_end": 215,
+    "polyphen_score": 0.133,
+    "cdna_end": 297,
+    "biotype": "nonsense_mediated_decay",
+    "protein_end": 72,
+    "transcript_id": "ENST00001075976",
+    "gene_id": "ENSG00000141510",
+    "codons": "cCc/cGc",
+    "gene_symbol": "TP53"
+   }
+  ],
+  "input": "17 7676154 7676154 G/C 1",
+  "assembly_name": "GRCh38",
+  "id": "17_7676154_G/C",
+  "end": 7676154,
+  "seq_region_name": "17",
+  "strand": 1
+ }
+}

@@ -1,8 +1,14 @@
 .oncokb_token
 .kernel.json
 
-data/
-saved_models/
+# ignore the big training data, but keep the small serving lookups + cache
+data/*
+!data/variant_recurrence.parquet
+!data/gene_stats.parquet
+!data/vep_cache.json
+# ignore training scratch, but keep the deployed model
+saved_models/*
+!saved_models/xgb_driver.json
 lightning_logs/
 .pt_tmp/
 

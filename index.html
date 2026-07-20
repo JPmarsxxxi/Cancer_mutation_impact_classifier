@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cancer Driver Mutation Classifier</title>
+<style>
+  :root{
+    --bg:#0c1526; --card:#eef3fb; --line:#c4d6ec; --line2:#d7e2f1;
+    --ink:#1b2740; --inkmuted:#6f7d92; --text:#e9eef8; --muted:#93a3c0; --accent:#4d8bff;
+    --hi:#c0603f; --mid:#b98a3c; --lo:#4f9a86; --mono:ui-monospace,'Cascadia Code',Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;color:var(--text);
+    background:radial-gradient(1100px 640px at 50% -6%,#17294a 0%,#0c1526 62%) fixed;
+    font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    display:flex;justify-content:center;padding:44px 18px}
+  .wrap{width:100%;max-width:600px;position:relative;z-index:1}
+
+  /* generated vector-art background (SVG dots + gradient blobs) */
+  .bgart{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+
+  /* TITLE -> <h1> */
+  h1{font-size:25px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+    text-align:center;margin:0 0 26px;line-height:1.25;color:var(--text)}
+  .hl-driver{color:#5f9e8b}   /* green, matches the helix strand */
+  .hl-mut{color:#a855f7}      /* neon purple, matches the accent dots */
+
+  /* each INPUT BAR -> <input> */
+  .bar{width:100%;background:var(--card);border:1.5px solid var(--line);border-radius:11px;
+    color:var(--ink);font-family:var(--mono);font-size:16px;padding:15px 16px;outline:none;
+    margin-bottom:14px;transition:.15s}
+  .bar::placeholder{color:var(--inkmuted);font-family:inherit;letter-spacing:.01em}
+  .bar:focus{border-color:var(--accent);box-shadow:0 0 0 4px rgba(47,107,255,.13)}
+
+  /* last input row: [clear] [input] [submit] */
+  .actionrow{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+  .actionrow .bar{margin-bottom:0;flex:1}
+  .clear,.submit{flex:none;display:flex;align-items:center;justify-content:center;
+    cursor:pointer;border:1.5px solid var(--line);background:var(--card);transition:.15s}
+  .clear{width:44px;height:44px;border-radius:50%;color:var(--inkmuted);font-size:18px}
+  .clear:hover{border-color:var(--hi);color:var(--hi)}
+  .submit{width:52px;height:44px;border-radius:11px;background:var(--accent);border-color:var(--accent);
+    color:#fff;font-size:22px}
+  .submit:hover{filter:brightness(1.06)}
+  .submit:disabled{opacity:.5;cursor:progress}
+
+  /* big RESULT CARD -> <div class="result"> */
+  .result{background:var(--card);border:1.5px solid var(--line);border-radius:13px;
+    padding:22px;min-height:120px;margin-top:6px;color:var(--ink)}
+  .placeholder{color:var(--inkmuted);font-size:14px;display:flex;align-items:center;
+    justify-content:center;height:76px;text-align:center}
+  .rhead{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+  .gene{font-size:21px;font-weight:800}
+  .chg{font-family:var(--mono);color:var(--inkmuted);font-size:14px}
+  .score{font-family:var(--mono);font-size:36px;font-weight:800;margin:12px 0 6px}
+  .track{height:9px;border-radius:6px;background:#e7ecf3;overflow:hidden}
+  .fill{height:100%;border-radius:6px;transition:width .5s ease}
+  .tag{font-size:13px;color:var(--inkmuted);margin-top:9px}
+  .why{margin-top:18px}
+  .why h3{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--inkmuted);margin:0 0 8px}
+  .reason{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line2)}
+  .reason .name{flex:1;font-size:14px}
+  .reason .val{font-family:var(--mono);font-size:12.5px;background:#f1f4f9;border:1px solid var(--line2);
+    padding:2px 8px;border-radius:6px}
+  .reason .push{font-family:var(--mono);font-size:12.5px;color:var(--accent);font-weight:600}
+  .err{color:var(--hi);font-size:14px;text-align:center;padding:24px 0}
+
+  /* EXAMPLES -> divider + chips */
+  .exwrap{margin-top:30px}
+  .divider{position:relative;text-align:center;border-top:1.5px solid var(--line);margin-bottom:16px}
+  .divider span{position:relative;top:-11px;background:var(--bg);padding:0 14px;
+    font-size:11px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+  .chips{display:flex;flex-wrap:wrap;gap:9px;justify-content:center}
+  .chip{background:var(--card);border:1.5px solid var(--line);border-radius:22px;
+    padding:8px 15px;font-size:13px;color:var(--ink);cursor:pointer;transition:.15s}
+  .chip:hover{border-color:var(--accent);color:var(--accent)}
+  @media(max-width:430px){.chg{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Cancer <span class="hl-driver">Driver</span><br><span class="hl-mut">Mutation</span> Classifier</h1>
+
+  <input class="bar" id="chrom" placeholder="Chromosome (e.g. 7)">
+  <input class="bar" id="pos"   placeholder="Position, GRCh38 (e.g. 140753336)">
+  <input class="bar" id="ref"   placeholder="Reference allele (e.g. A)">
+
+  <div class="actionrow">
+    <div class="clear" id="clear" title="Clear">&#10005;</div>
+    <input class="bar" id="alt" placeholder="Alternate allele (e.g. T)">
+    <button class="submit" id="go" title="Classify">&#10003;</button>
+  </div>
+
+  <div class="result" id="out">
+    <div class="placeholder">Enter a variant and hit &#10003; to score it.</div>
+  </div>
+
+  <div class="exwrap">
+    <div class="divider"><span>Examples</span></div>
+    <div class="chips" id="chips"></div>
+  </div>
+
+</div>
+
+<script>
+const EXAMPLES = [
+  {name:'BRAF V600E', c:'7',  p:'140753336', r:'A', a:'T'},
+  {name:'KRAS G12D',  c:'12', p:'25245350',  r:'C', a:'T'},
+  {name:'TP53 P72R',  c:'17', p:'7676154',   r:'G', a:'C'},
+];
+const $ = id => document.getElementById(id);
+
+EXAMPLES.forEach(e => {
+  const b = document.createElement('div');
+  b.className = 'chip'; b.textContent = e.name;
+  b.onclick = () => { $('chrom').value=e.c; $('pos').value=e.p; $('ref').value=e.r; $('alt').value=e.a; classify(); };
+  $('chips').appendChild(b);
+});
+
+function fmt(v){
+  if (v === null || v === undefined) return '—';
+  if (typeof v === 'number') return Number.isInteger(v) ? v : v.toFixed(3);
+  return v;
+}
+function verdict(s){
+  if (s >= 0.8) return {t:'strong driver signal', c:'var(--hi)'};
+  if (s >= 0.5) return {t:'likely driver',         c:'var(--mid)'};
+  if (s >= 0.2) return {t:'uncertain',             c:'var(--muted)'};
+  return          {t:'likely passenger',           c:'var(--lo)'};
+}
+
+function clearAll(){
+  ['chrom','pos','ref','alt'].forEach(id => $(id).value = '');
+  $('out').innerHTML = '<div class="placeholder">Enter a variant and hit ✓ to score it.</div>';
+  $('chrom').focus();
+}
+
+async function classify(){
+  const body = {chrom:$('chrom').value, pos:$('pos').value, ref:$('ref').value, alt:$('alt').value};
+  $('go').disabled = true;
+  $('out').innerHTML = '<div class="placeholder">Annotating &amp; scoring…</div>';
+  try{
+    const res = await fetch('/predict', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)});
+    const d = await res.json();
+    if (!res.ok){ $('out').innerHTML = `<div class="err">${d.error || 'Something went wrong.'}</div>`; return; }
+    render(d);
+  }catch(e){
+    $('out').innerHTML = '<div class="err">Could not reach the server.</div>';
+  }finally{ $('go').disabled = false; }
+}
+
+function render(d){
+  const v = verdict(d.score), pct = Math.round(d.score*100);
+  const reasons = (d.reasons && d.reasons.length)
+    ? d.reasons.map(x => `<div class="reason"><span class="name">${x.feature}</span>
+        <span class="val">${fmt(x.value)}</span><span class="push">+${x.push}</span></div>`).join('')
+    : '<div class="tag">No strong driver signals for this variant.</div>';
+  $('out').innerHTML = `
+    <div class="rhead"><span class="gene">${d.gene || '—'}</span>
+      <span class="chg">${d.aa || ''} @ ${d.ppos ?? '—'}</span></div>
+    <div class="score" style="color:${v.c}">${d.score.toFixed(3)}</div>
+    <div class="track"><div class="fill" style="width:${pct}%;background:${v.c}"></div></div>
+    <div class="tag">${v.t} &middot; higher = more driver-like</div>
+    <div class="why"><h3>Why</h3>${reasons}</div>`;
+}
+
+// ---- generated background: plexus DNA network (helix + scatter, blue/green-gray + a few purple neon) ----
+function buildArt(){
+  const NS = 'http://www.w3.org/2000/svg', W = 1000, H = 1000;
+  const BLUE = '#3f86e0', GREEN = '#5f9e8b', LINK = '#7f9cc0', PURPLE = '#a855f7';
+  const rnd = (a, b) => a + Math.random()*(b-a);
+  const nodes = [];
+
+  // 1) a double helix winding down a gentle diagonal -> the dense focal structure
+  const P0 = [170, -50], P1 = [830, 1050];
+  const dx = P1[0]-P0[0], dy = P1[1]-P0[1], Ln = Math.hypot(dx, dy);
+  const nx = -dy/Ln, ny = dx/Ln, HN = 120, TURNS = 5, A = 135;
+  const jit = () => (Math.random()-0.5)*22;            // wobble so it isn't a clean ribbon
+  for (let i = 0; i <= HN; i++){
+    const t = i/HN, bx = P0[0]+dx*t, by = P0[1]+dy*t;
+    const th = t*TURNS*Math.PI*2, s = Math.sin(th), depth = Math.cos(th);
+    // drop ~30% of points -> the central stream breaks into fragments
+    if (Math.random() < 0.7) nodes.push({x:bx+nx*A*s+jit(), y:by+ny*A*s+jit(), c:BLUE,  r:1.5+(depth+1)*1.1});
+    if (Math.random() < 0.7) nodes.push({x:bx-nx*A*s+jit(), y:by-ny*A*s+jit(), c:GREEN, r:1.5+(1-depth)*1.1});
+  }
+  // 2) scattered nodes so the web envelops the WHOLE page (thinner, but never empty)
+  for (let i = 0; i < 210; i++)
+    nodes.push({x:rnd(-20,W+20), y:rnd(-20,H+20), c:Math.random()<0.5?BLUE:GREEN, r:rnd(1,2.3)});
+  // extra nodes hugging the LEFT and RIGHT edges so the web reaches the sides
+  for (let i = 0; i < 55; i++){
+    nodes.push({x:rnd(-30,175), y:rnd(-20,H+20), c:Math.random()<0.5?BLUE:GREEN, r:rnd(1,2.3)});
+    nodes.push({x:rnd(W-175,W+30), y:rnd(-20,H+20), c:Math.random()<0.5?BLUE:GREEN, r:rnd(1,2.3)});
+  }
+
+  // 3) plexus: link every pair of nodes that are close, fading with distance
+  const D = 82; let links = '';
+  for (let i = 0; i < nodes.length; i++)
+    for (let j = i+1; j < nodes.length; j++){
+      const d = Math.hypot(nodes[i].x-nodes[j].x, nodes[i].y-nodes[j].y);
+      if (d < D)
+        links += `<line x1="${nodes[i].x.toFixed(1)}" y1="${nodes[i].y.toFixed(1)}" x2="${nodes[j].x.toFixed(1)}" y2="${nodes[j].y.toFixed(1)}" stroke="${LINK}" stroke-width="0.7" opacity="${((1-d/D)*0.45).toFixed(2)}"/>`;
+    }
+
+  // 4) the node dots
+  let dots = '';
+  nodes.forEach(n => { dots += `<circle cx="${n.x.toFixed(1)}" cy="${n.y.toFixed(1)}" r="${n.r.toFixed(1)}" fill="${n.c}"/>`; });
+
+  // 5) a FEW purple neon dots (glow = faint halo + bright core), on visible nodes only
+  const vis = nodes.filter(n => n.x>90 && n.x<W-90 && n.y>90 && n.y<H-90);
+  let neon = '';
+  for (let k = 0; k < 6; k++){
+    const n = vis[(Math.random()*vis.length)|0];
+    neon += `<circle cx="${n.x.toFixed(1)}" cy="${n.y.toFixed(1)}" r="10" fill="${PURPLE}" opacity="0.20"/>
+             <circle cx="${n.x.toFixed(1)}" cy="${n.y.toFixed(1)}" r="3.1" fill="${PURPLE}"/>`;
+  }
+
+  const svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('class','bgart');
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.setAttribute('preserveAspectRatio','xMidYMid slice');
+  svg.innerHTML = `<g opacity="0.72">${links}${dots}</g><g opacity="0.95">${neon}</g>`;
+  document.body.prepend(svg);
+}
+buildArt();
+
+$('go').onclick = classify;
+$('clear').onclick = clearAll;
+document.addEventListener('keydown', e => { if (e.key === 'Enter') classify(); });
+</script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+{
+  "features": [
+    "Variant_Classification",
+    "Variant_Type",
+    "IMPACT",
+    "Consequence",
+    "SIFT_label",
+    "PolyPhen_label",
+    "substitution_type",
+    "SIFT_score",
+    "PolyPhen_score",
+    "indel_length",
+    "has_domain",
+    "is_transition",
+    "variant_recurrence",
+    "gene_mut_count",
+    "gene_truncating_frac",
+    "gene_hotspot_frac"
+  ],
+  "cat_features": [
+    "Variant_Classification",
+    "Variant_Type",
+    "IMPACT",
+    "Consequence",
+    "SIFT_label",
+    "PolyPhen_label",
+    "substitution_type"
+  ],
+  "num_features": [
+    "SIFT_score",
+    "PolyPhen_score",
+    "indel_length",
+    "has_domain",
+    "is_transition",
+    "variant_recurrence",
+    "gene_mut_count",
+    "gene_truncating_frac",
+    "gene_hotspot_frac"
+  ],
+  "cat_categories": {
+    "Variant_Classification": [
+      "3'Flank",
+      "3'UTR",
+      "5'Flank",
+      "5'UTR",
+      "Frame_Shift_Del",
+      "Frame_Shift_Ins",
+      "In_Frame_Del",
+      "In_Frame_Ins",
+      "Intron",
+      "Missense_Mutation",
+      "Nonsense_Mutation",
+      "Nonstop_Mutation",
+      "RNA",
+      "Silent",
+      "Splice_Site",
+      "Translation_Start_Site"
+    ],
+    "Variant_Type": [
+      "DEL",
+      "INS",
+      "ONP",
+      "SNP",
+      "TNP"
+    ],
+    "IMPACT": [
+      "HIGH",
+      "LOW",
+      "MODERATE",
+      "MODIFIER"
+    ],
+    "Consequence": [
+      "3_prime_UTR_variant",
+      "5_prime_UTR_variant",
+      "coding_sequence_variant",
+      "downstream_gene_variant",
+      "frameshift_variant",
+      "incomplete_terminal_codon_variant",
+      "inframe_deletion",
+      "inframe_insertion",
+      "intron_variant",
+      "mature_miRNA_variant",
+      "missense_variant",
+      "non_coding_transcript_exon_variant",
+      "non_coding_transcript_variant",
+      "protein_altering_variant",
+      "splice_acceptor_variant",
+      "splice_donor_variant",
+      "splice_region_variant",
+      "start_lost",
+      "stop_gained",
+      "stop_lost",
+      "stop_retained_variant",
+      "synonymous_variant",
+      "transcript_ablation",
+      "upstream_gene_variant"
+    ],
+    "SIFT_label": [
+      "deleterious",
+      "tolerated"
+    ],
+    "PolyPhen_label": [
+      "benign",
+      "possibly_damaging",
+      "probably_damaging",
+      "unknown"
+    ],
+    "substitution_type": [
+      "C>A",
+      "C>G",
+      "C>T",
+      "T>A",
+      "T>C",
+      "T>G"
+    ]
+  },
+  "note": "missing values handled natively by XGBoost; no imputation needed"
+}
